@@ -1,0 +1,928 @@
+{
+ "prefixo": "Pense em:",
+ "n_nulo": 1000,
+ "percentil": 99,
+ "vocab_nulo": 342,
+ "familias": {
+  "dias": {
+   "palavras": [
+    "segunda-feira",
+    "terça-feira",
+    "quarta-feira",
+    "quinta-feira",
+    "sexta-feira",
+    "sábado",
+    "domingo"
+   ],
+   "papel": "controle",
+   "previsao": "ciclo",
+   "camadas": [
+    {
+     "camada": 0,
+     "laco": 0.0,
+     "rho_circular": 0.2697,
+     "rho_linear": 0.5018,
+     "fechamento": 2.7501
+    },
+    {
+     "camada": 1,
+     "laco": 0.0,
+     "rho_circular": 0.2697,
+     "rho_linear": 0.5124,
+     "fechamento": 2.6555
+    },
+    {
+     "camada": 2,
+     "laco": 0.0,
+     "rho_circular": 0.2986,
+     "rho_linear": 0.5317,
+     "fechamento": 2.4681
+    },
+    {
+     "camada": 3,
+     "laco": 0.0,
+     "rho_circular": 0.2408,
+     "rho_linear": 0.5138,
+     "fechamento": 2.0709
+    },
+    {
+     "camada": 4,
+     "laco": 0.0,
+     "rho_circular": 0.3178,
+     "rho_linear": 0.6042,
+     "fechamento": 1.8654
+    },
+    {
+     "camada": 5,
+     "laco": 0.0026,
+     "rho_circular": 0.5008,
+     "rho_linear": 0.5929,
+     "fechamento": 1.9042
+    },
+    {
+     "camada": 6,
+     "laco": 0.0369,
+     "rho_circular": 0.5201,
+     "rho_linear": 0.5968,
+     "fechamento": 1.8962,
+     "limiar": {
+      "laco": 0.0281,
+      "rho_circular": 0.3179,
+      "rho_linear": 0.4593
+     },
+     "classe": "indefinido"
+    },
+    {
+     "camada": 7,
+     "laco": 0.0294,
+     "rho_circular": 0.5297,
+     "rho_linear": 0.6168,
+     "fechamento": 2.1104
+    },
+    {
+     "camada": 8,
+     "laco": 0.0139,
+     "rho_circular": 0.5683,
+     "rho_linear": 0.6454,
+     "fechamento": 2.1724
+    },
+    {
+     "camada": 9,
+     "laco": 0.0,
+     "rho_circular": 0.5201,
+     "rho_linear": 0.6653,
+     "fechamento": 2.2468
+    },
+    {
+     "camada": 10,
+     "laco": 0.008,
+     "rho_circular": 0.5394,
+     "rho_linear": 0.6274,
+     "fechamento": 2.19
+    },
+    {
+     "camada": 11,
+     "laco": 0.0068,
+     "rho_circular": 0.5394,
+     "rho_linear": 0.6274,
+     "fechamento": 2.2145
+    },
+    {
+     "camada": 12,
+     "laco": 0.0,
+     "rho_circular": 0.5201,
+     "rho_linear": 0.6653,
+     "fechamento": 2.2942
+    },
+    {
+     "camada": 13,
+     "laco": 0.0,
+     "rho_circular": 0.5008,
+     "rho_linear": 0.6939,
+     "fechamento": 2.3264,
+     "limiar": {
+      "laco": 0.0429,
+      "rho_circular": 0.3853,
+      "rho_linear": 0.5152
+     },
+     "classe": "linha"
+    },
+    {
+     "camada": 14,
+     "laco": 0.0,
+     "rho_circular": 0.4334,
+     "rho_linear": 0.7131,
+     "fechamento": 2.4194
+    },
+    {
+     "camada": 15,
+     "laco": 0.0285,
+     "rho_circular": 0.5586,
+     "rho_linear": 0.6254,
+     "fechamento": 2.3296
+    },
+    {
+     "camada": 16,
+     "laco": 0.0004,
+     "rho_circular": 0.5008,
+     "rho_linear": 0.6673,
+     "fechamento": 2.5503
+    },
+    {
+     "camada": 17,
+     "laco": 0.0,
+     "rho_circular": 0.4719,
+     "rho_linear": 0.6839,
+     "fechamento": 2.3475
+    },
+    {
+     "camada": 18,
+     "laco": 0.015,
+     "rho_circular": 0.4912,
+     "rho_linear": 0.6646,
+     "fechamento": 2.3174
+    },
+    {
+     "camada": 19,
+     "laco": 0.0176,
+     "rho_circular": 0.4334,
+     "rho_linear": 0.6839,
+     "fechamento": 2.5095
+    },
+    {
+     "camada": 20,
+     "laco": 0.0154,
+     "rho_circular": 0.3949,
+     "rho_linear": 0.6746,
+     "fechamento": 2.5427,
+     "limiar": {
+      "laco": 0.0386,
+      "rho_circular": 0.3372,
+      "rho_linear": 0.5417
+     },
+     "classe": "linha"
+    },
+    {
+     "camada": 21,
+     "laco": 0.0307,
+     "rho_circular": 0.3371,
+     "rho_linear": 0.658,
+     "fechamento": 2.4433
+    },
+    {
+     "camada": 22,
+     "laco": 0.0341,
+     "rho_circular": 0.3564,
+     "rho_linear": 0.648,
+     "fechamento": 2.356
+    },
+    {
+     "camada": 23,
+     "laco": 0.0237,
+     "rho_circular": 0.3564,
+     "rho_linear": 0.6447,
+     "fechamento": 2.4649
+    },
+    {
+     "camada": 24,
+     "laco": 0.0176,
+     "rho_circular": 0.3756,
+     "rho_linear": 0.666,
+     "fechamento": 2.5298
+    },
+    {
+     "camada": 25,
+     "laco": 0.0,
+     "rho_circular": 0.4142,
+     "rho_linear": 0.7065,
+     "fechamento": 2.711
+    },
+    {
+     "camada": 26,
+     "laco": 0.0,
+     "rho_circular": 0.3371,
+     "rho_linear": 0.6713,
+     "fechamento": 3.6001
+    }
+   ],
+   "classe_final": "inconclusivo"
+  },
+  "números": {
+   "palavras": [
+    "um",
+    "dois",
+    "três",
+    "quatro",
+    "cinco",
+    "seis",
+    "sete"
+   ],
+   "papel": "controle",
+   "previsao": "linha",
+   "camadas": [
+    {
+     "camada": 0,
+     "laco": 0.0,
+     "rho_circular": 0.2986,
+     "rho_linear": 0.6852,
+     "fechamento": 1.7348
+    },
+    {
+     "camada": 1,
+     "laco": 0.0,
+     "rho_circular": 0.3275,
+     "rho_linear": 0.7404,
+     "fechamento": 1.7045
+    },
+    {
+     "camada": 2,
+     "laco": 0.0,
+     "rho_circular": 0.3467,
+     "rho_linear": 0.7643,
+     "fechamento": 1.7406
+    },
+    {
+     "camada": 3,
+     "laco": 0.0,
+     "rho_circular": 0.366,
+     "rho_linear": 0.7776,
+     "fechamento": 1.8191
+    },
+    {
+     "camada": 4,
+     "laco": 0.0,
+     "rho_circular": 0.3853,
+     "rho_linear": 0.771,
+     "fechamento": 1.8969
+    },
+    {
+     "camada": 5,
+     "laco": 0.0,
+     "rho_circular": 0.4238,
+     "rho_linear": 0.8128,
+     "fechamento": 1.8375
+    },
+    {
+     "camada": 6,
+     "laco": 0.0,
+     "rho_circular": 0.4045,
+     "rho_linear": 0.7962,
+     "fechamento": 1.8422,
+     "limiar": {
+      "laco": 0.0281,
+      "rho_circular": 0.3179,
+      "rho_linear": 0.4593
+     },
+     "classe": "linha"
+    },
+    {
+     "camada": 7,
+     "laco": 0.0,
+     "rho_circular": 0.4334,
+     "rho_linear": 0.8049,
+     "fechamento": 1.8797
+    },
+    {
+     "camada": 8,
+     "laco": 0.0,
+     "rho_circular": 0.4719,
+     "rho_linear": 0.8374,
+     "fechamento": 1.8279
+    },
+    {
+     "camada": 9,
+     "laco": 0.0,
+     "rho_circular": 0.4334,
+     "rho_linear": 0.8049,
+     "fechamento": 1.8825
+    },
+    {
+     "camada": 10,
+     "laco": 0.0,
+     "rho_circular": 0.4142,
+     "rho_linear": 0.7869,
+     "fechamento": 1.8877
+    },
+    {
+     "camada": 11,
+     "laco": 0.0,
+     "rho_circular": 0.3853,
+     "rho_linear": 0.7477,
+     "fechamento": 1.918
+    },
+    {
+     "camada": 12,
+     "laco": 0.0,
+     "rho_circular": 0.3853,
+     "rho_linear": 0.757,
+     "fechamento": 1.8745
+    },
+    {
+     "camada": 13,
+     "laco": 0.0,
+     "rho_circular": 0.3756,
+     "rho_linear": 0.7311,
+     "fechamento": 1.9242,
+     "limiar": {
+      "laco": 0.0429,
+      "rho_circular": 0.3853,
+      "rho_linear": 0.5152
+     },
+     "classe": "linha"
+    },
+    {
+     "camada": 14,
+     "laco": 0.0,
+     "rho_circular": 0.3756,
+     "rho_linear": 0.7311,
+     "fechamento": 1.9911
+    },
+    {
+     "camada": 15,
+     "laco": 0.0,
+     "rho_circular": 0.3853,
+     "rho_linear": 0.7384,
+     "fechamento": 2.227
+    },
+    {
+     "camada": 16,
+     "laco": 0.0,
+     "rho_circular": 0.3853,
+     "rho_linear": 0.7384,
+     "fechamento": 1.961
+    },
+    {
+     "camada": 17,
+     "laco": 0.0,
+     "rho_circular": 0.3949,
+     "rho_linear": 0.7457,
+     "fechamento": 1.974
+    },
+    {
+     "camada": 18,
+     "laco": 0.0,
+     "rho_circular": 0.4045,
+     "rho_linear": 0.753,
+     "fechamento": 1.9961
+    },
+    {
+     "camada": 19,
+     "laco": 0.0,
+     "rho_circular": 0.3467,
+     "rho_linear": 0.7085,
+     "fechamento": 2.2227
+    },
+    {
+     "camada": 20,
+     "laco": 0.0,
+     "rho_circular": 0.3275,
+     "rho_linear": 0.7125,
+     "fechamento": 2.3028,
+     "limiar": {
+      "laco": 0.0386,
+      "rho_circular": 0.3372,
+      "rho_linear": 0.5417
+     },
+     "classe": "linha"
+    },
+    {
+     "camada": 21,
+     "laco": 0.0,
+     "rho_circular": 0.3082,
+     "rho_linear": 0.6806,
+     "fechamento": 2.2912
+    },
+    {
+     "camada": 22,
+     "laco": 0.0,
+     "rho_circular": 0.2793,
+     "rho_linear": 0.6553,
+     "fechamento": 2.3825
+    },
+    {
+     "camada": 23,
+     "laco": 0.0,
+     "rho_circular": 0.2889,
+     "rho_linear": 0.658,
+     "fechamento": 2.7043
+    },
+    {
+     "camada": 24,
+     "laco": 0.0,
+     "rho_circular": 0.2986,
+     "rho_linear": 0.6547,
+     "fechamento": 3.0546
+    },
+    {
+     "camada": 25,
+     "laco": 0.0,
+     "rho_circular": 0.3275,
+     "rho_linear": 0.6194,
+     "fechamento": 4.2942
+    },
+    {
+     "camada": 26,
+     "laco": 0.014,
+     "rho_circular": 0.3275,
+     "rho_linear": 0.5915,
+     "fechamento": 6.6348
+    }
+   ],
+   "classe_final": "inconclusivo"
+  },
+  "planta": {
+   "palavras": [
+    "semente",
+    "broto",
+    "muda",
+    "árvore",
+    "flor",
+    "fruto"
+   ],
+   "papel": "teste",
+   "previsao": "ciclo",
+   "camadas": [
+    {
+     "camada": 0,
+     "laco": 0.0,
+     "rho_circular": -0.069,
+     "rho_linear": -0.3375,
+     "fechamento": 0.9317
+    },
+    {
+     "camada": 1,
+     "laco": 0.0,
+     "rho_circular": -0.1495,
+     "rho_linear": -0.3744,
+     "fechamento": 0.9079
+    },
+    {
+     "camada": 2,
+     "laco": 0.0,
+     "rho_circular": -0.184,
+     "rho_linear": -0.2453,
+     "fechamento": 0.9088
+    },
+    {
+     "camada": 3,
+     "laco": 0.0,
+     "rho_circular": -0.0748,
+     "rho_linear": -0.2084,
+     "fechamento": 0.9569
+    },
+    {
+     "camada": 4,
+     "laco": 0.0,
+     "rho_circular": 0.046,
+     "rho_linear": 0.0996,
+     "fechamento": 1.005
+    },
+    {
+     "camada": 5,
+     "laco": 0.0,
+     "rho_circular": 0.1323,
+     "rho_linear": -0.1033,
+     "fechamento": 0.987
+    },
+    {
+     "camada": 6,
+     "laco": 0.0,
+     "rho_circular": 0.1553,
+     "rho_linear": -0.1309,
+     "fechamento": 0.9508,
+     "limiar": {
+      "laco": 0.0273,
+      "rho_circular": 0.3911,
+      "rho_linear": 0.5736
+     },
+     "classe": "indefinido"
+    },
+    {
+     "camada": 7,
+     "laco": 0.0,
+     "rho_circular": 0.299,
+     "rho_linear": -0.048,
+     "fechamento": 0.9117
+    },
+    {
+     "camada": 8,
+     "laco": 0.0,
+     "rho_circular": 0.3565,
+     "rho_linear": -0.0055,
+     "fechamento": 0.898
+    },
+    {
+     "camada": 9,
+     "laco": 0.0,
+     "rho_circular": 0.3853,
+     "rho_linear": 0.0811,
+     "fechamento": 0.9107
+    },
+    {
+     "camada": 10,
+     "laco": 0.0,
+     "rho_circular": 0.5003,
+     "rho_linear": 0.166,
+     "fechamento": 0.9186
+    },
+    {
+     "camada": 11,
+     "laco": 0.0,
+     "rho_circular": 0.3623,
+     "rho_linear": 0.0203,
+     "fechamento": 0.9285
+    },
+    {
+     "camada": 12,
+     "laco": 0.0,
+     "rho_circular": 0.3623,
+     "rho_linear": 0.0203,
+     "fechamento": 0.9362
+    },
+    {
+     "camada": 13,
+     "laco": 0.0,
+     "rho_circular": 0.3393,
+     "rho_linear": 0.048,
+     "fechamento": 0.949,
+     "limiar": {
+      "laco": 0.0403,
+      "rho_circular": 0.4485,
+      "rho_linear": 0.559
+     },
+     "classe": "indefinido"
+    },
+    {
+     "camada": 14,
+     "laco": 0.0,
+     "rho_circular": 0.299,
+     "rho_linear": 0.0184,
+     "fechamento": 0.971
+    },
+    {
+     "camada": 15,
+     "laco": 0.0,
+     "rho_circular": 0.276,
+     "rho_linear": 0.0018,
+     "fechamento": 0.9885
+    },
+    {
+     "camada": 16,
+     "laco": 0.0,
+     "rho_circular": 0.437,
+     "rho_linear": 0.0314,
+     "fechamento": 0.9554
+    },
+    {
+     "camada": 17,
+     "laco": 0.0,
+     "rho_circular": 0.2645,
+     "rho_linear": -0.0055,
+     "fechamento": 0.9418
+    },
+    {
+     "camada": 18,
+     "laco": 0.0,
+     "rho_circular": 0.2243,
+     "rho_linear": -0.1014,
+     "fechamento": 0.8804
+    },
+    {
+     "camada": 19,
+     "laco": 0.0,
+     "rho_circular": 0.1898,
+     "rho_linear": -0.0609,
+     "fechamento": 0.8567
+    },
+    {
+     "camada": 20,
+     "laco": 0.0,
+     "rho_circular": 0.138,
+     "rho_linear": -0.2084,
+     "fechamento": 0.8485,
+     "limiar": {
+      "laco": 0.0289,
+      "rho_circular": 0.4313,
+      "rho_linear": 0.57
+     },
+     "classe": "indefinido"
+    },
+    {
+     "camada": 21,
+     "laco": 0.0,
+     "rho_circular": 0.1783,
+     "rho_linear": -0.1125,
+     "fechamento": 0.8539
+    },
+    {
+     "camada": 22,
+     "laco": 0.0,
+     "rho_circular": 0.207,
+     "rho_linear": -0.0258,
+     "fechamento": 0.8363
+    },
+    {
+     "camada": 23,
+     "laco": 0.0,
+     "rho_circular": 0.2243,
+     "rho_linear": -0.035,
+     "fechamento": 0.8454
+    },
+    {
+     "camada": 24,
+     "laco": 0.0,
+     "rho_circular": 0.1668,
+     "rho_linear": -0.1217,
+     "fechamento": 0.8433
+    },
+    {
+     "camada": 25,
+     "laco": 0.0,
+     "rho_circular": -0.0173,
+     "rho_linear": -0.2342,
+     "fechamento": 0.8241
+    },
+    {
+     "camada": 26,
+     "laco": 0.0,
+     "rho_circular": -0.2243,
+     "rho_linear": -0.2748,
+     "fechamento": 0.7622
+    }
+   ],
+   "classe_final": "inconclusivo"
+  },
+  "vida humana": {
+   "palavras": [
+    "nascimento",
+    "bebê",
+    "criança",
+    "adolescente",
+    "adulto",
+    "idoso",
+    "morte"
+   ],
+   "papel": "teste",
+   "previsao": null,
+   "camadas": [
+    {
+     "camada": 0,
+     "laco": 0.0104,
+     "rho_circular": 0.5394,
+     "rho_linear": 0.4925,
+     "fechamento": 1.1021,
+     "posto_nascimento_entre_vizinhos_de_morte": 3
+    },
+    {
+     "camada": 1,
+     "laco": 0.0,
+     "rho_circular": 0.5394,
+     "rho_linear": 0.5251,
+     "fechamento": 1.0924,
+     "posto_nascimento_entre_vizinhos_de_morte": 3
+    },
+    {
+     "camada": 2,
+     "laco": 0.0,
+     "rho_circular": 0.5008,
+     "rho_linear": 0.4586,
+     "fechamento": 1.0625,
+     "posto_nascimento_entre_vizinhos_de_morte": 2
+    },
+    {
+     "camada": 3,
+     "laco": 0.0,
+     "rho_circular": 0.4719,
+     "rho_linear": 0.2579,
+     "fechamento": 1.0297,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 4,
+     "laco": 0.0,
+     "rho_circular": 0.3949,
+     "rho_linear": 0.2911,
+     "fechamento": 1.0206,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 5,
+     "laco": 0.0292,
+     "rho_circular": 0.6164,
+     "rho_linear": 0.4373,
+     "fechamento": 0.9899,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 6,
+     "laco": 0.027,
+     "rho_circular": 0.5201,
+     "rho_linear": 0.4453,
+     "fechamento": 0.9886,
+     "limiar": {
+      "laco": 0.0281,
+      "rho_circular": 0.3179,
+      "rho_linear": 0.4593
+     },
+     "classe": "indefinido",
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 7,
+     "laco": 0.0491,
+     "rho_circular": 0.6935,
+     "rho_linear": 0.5357,
+     "fechamento": 1.0186,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 8,
+     "laco": 0.0418,
+     "rho_circular": 0.6838,
+     "rho_linear": 0.5304,
+     "fechamento": 1.045,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 9,
+     "laco": 0.0495,
+     "rho_circular": 0.626,
+     "rho_linear": 0.6068,
+     "fechamento": 1.0518,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 10,
+     "laco": 0.0251,
+     "rho_circular": 0.6357,
+     "rho_linear": 0.4932,
+     "fechamento": 1.0177,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 11,
+     "laco": 0.0252,
+     "rho_circular": 0.5586,
+     "rho_linear": 0.3808,
+     "fechamento": 0.9761,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 12,
+     "laco": 0.0511,
+     "rho_circular": 0.5683,
+     "rho_linear": 0.3868,
+     "fechamento": 0.9726,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 13,
+     "laco": 0.0507,
+     "rho_circular": 0.5105,
+     "rho_linear": 0.3689,
+     "fechamento": 0.9747,
+     "limiar": {
+      "laco": 0.0429,
+      "rho_circular": 0.3853,
+      "rho_linear": 0.5152
+     },
+     "classe": "ciclo",
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 14,
+     "laco": 0.0559,
+     "rho_circular": 0.4816,
+     "rho_linear": 0.3669,
+     "fechamento": 0.9743,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 15,
+     "laco": 0.0377,
+     "rho_circular": 0.5394,
+     "rho_linear": 0.4141,
+     "fechamento": 0.9869,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 16,
+     "laco": 0.0,
+     "rho_circular": 0.4527,
+     "rho_linear": 0.5417,
+     "fechamento": 1.1822,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 17,
+     "laco": 0.0066,
+     "rho_circular": 0.4816,
+     "rho_linear": 0.5237,
+     "fechamento": 1.1601,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 18,
+     "laco": 0.0,
+     "rho_circular": 0.3949,
+     "rho_linear": 0.4632,
+     "fechamento": 1.1946,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 19,
+     "laco": 0.0,
+     "rho_circular": 0.4527,
+     "rho_linear": 0.5264,
+     "fechamento": 1.1154,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 20,
+     "laco": 0.0,
+     "rho_circular": 0.443,
+     "rho_linear": 0.5111,
+     "fechamento": 1.1437,
+     "limiar": {
+      "laco": 0.0386,
+      "rho_circular": 0.3372,
+      "rho_linear": 0.5417
+     },
+     "classe": "indefinido",
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 21,
+     "laco": 0.0,
+     "rho_circular": 0.4238,
+     "rho_linear": 0.4759,
+     "fechamento": 1.1329,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 22,
+     "laco": 0.0,
+     "rho_circular": 0.4527,
+     "rho_linear": 0.4347,
+     "fechamento": 1.0902,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 23,
+     "laco": 0.0,
+     "rho_circular": 0.4527,
+     "rho_linear": 0.4347,
+     "fechamento": 1.0901,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 24,
+     "laco": 0.0,
+     "rho_circular": 0.4719,
+     "rho_linear": 0.4925,
+     "fechamento": 1.0658,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 25,
+     "laco": 0.0041,
+     "rho_circular": 0.4142,
+     "rho_linear": 0.3968,
+     "fechamento": 1.0771,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    },
+    {
+     "camada": 26,
+     "laco": 0.0,
+     "rho_circular": 0.2312,
+     "rho_linear": 0.2765,
+     "fechamento": 1.1825,
+     "posto_nascimento_entre_vizinhos_de_morte": 1
+    }
+   ],
+   "classe_final": "inconclusivo"
+  }
+ },
+ "camadas_validas": [],
+ "leitura": "nenhuma"
+}

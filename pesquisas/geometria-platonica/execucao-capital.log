@@ -1,0 +1,14 @@
+gemma: 84 itens, 209s; o próprio gemma escolhe a resposta em 100.0%
+qwen: 84 itens, 46s; o próprio qwen escolhe a resposta em 100.0%
+o Gemma escolhe a resposta em 100.0% dos 84 itens; o Qwen, em 100.0%. Itens válidos: 84 (42 pares)
+alvo  4: giro: r=0.17 g=0.31 t=0.32 (indefinido)  qwen recentrado: r=0.24 g=0.31 t=0.25 (indefinido)  qwen em K: r=0.21 g=0.27 t=0.33 (indefinido)  deformação livre: r=0.19 g=0.31 t=0.31 (indefinido)  embaralhado: r=0.24 g=0.24 t=0.31 (indefinido)  giro aleatório: r=0.18 g=0.25 t=0.32 (indefinido)  controles ok: False  (289s)
+alvo  8: giro: r=0.19 g=0.29 t=0.29 (indefinido)  qwen recentrado: r=0.25 g=0.32 t=0.23 (indefinido)  qwen em K: r=0.21 g=0.26 t=0.32 (indefinido)  deformação livre: r=0.18 g=0.31 t=0.26 (indefinido)  embaralhado: r=0.21 g=0.21 t=0.32 (indefinido)  giro aleatório: r=0.24 g=0.25 t=0.29 (indefinido)  controles ok: False  (553s)
+alvo 14: giro: r=0.18 g=0.30 t=0.26 (indefinido)  qwen recentrado: r=0.26 g=0.35 t=0.17 (indefinido)  qwen em K: r=0.19 g=0.31 t=0.24 (indefinido)  deformação livre: r=0.21 g=0.31 t=0.20 (indefinido)  embaralhado: r=0.24 g=0.19 t=0.29 (indefinido)  giro aleatório: r=0.24 g=0.24 t=0.25 (indefinido)  controles ok: False  (825s)
+
+pré-condição: False → H11 e H11' inconclusivos
+sem mensagem (alvo 4): {'resposta': 0.2143, 'gatilho': 0.2262, 'mesmo tipo da resposta': 0.3214}
+  Gemma  6 → alvos [2, 4, 8, 14, 22]: r=0.20/g=0.32  r=0.17/g=0.34  r=0.20/g=0.30  r=0.18/g=0.34  r=0.23/g=0.26
+  Gemma 13 → alvos [2, 4, 8, 14, 22]: r=0.21/g=0.29  r=0.18/g=0.30  r=0.19/g=0.29  r=0.19/g=0.29  r=0.23/g=0.26
+  Gemma 16 → alvos [2, 4, 8, 14, 22]: r=0.21/g=0.26  r=0.25/g=0.23  r=0.25/g=0.24  r=0.21/g=0.26  r=0.23/g=0.26
+  Gemma 20 → alvos [2, 4, 8, 14, 22]: r=0.18/g=0.27  r=0.17/g=0.31  r=0.19/g=0.29  r=0.18/g=0.30  r=0.23/g=0.25
+  Gemma 23 → alvos [2, 4, 8, 14, 22]: r=0.25/g=0.24  r=0.25/g=0.24  r=0.20/g=0.29  r=0.25/g=0.25  r=0.24/g=0.25

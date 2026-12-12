@@ -1,0 +1,91 @@
+  pythia-70m: 64/5000 frases, 0s
+  pythia-70m: 704/5000 frases, 0s
+  pythia-70m: 1344/5000 frases, 1s
+  pythia-70m: 1984/5000 frases, 1s
+  pythia-70m: 2624/5000 frases, 2s
+  pythia-70m: 3264/5000 frases, 2s
+  pythia-70m: 3904/5000 frases, 3s
+  pythia-70m: 4544/5000 frases, 3s
+pythia-70m (main): 7 camadas, largura 512, 1000 palavras, 3s → ../../dados/ponte/pythia-70m.npz
+  pythia-160m: 64/5000 frases, 0s
+  pythia-160m: 704/5000 frases, 1s
+  pythia-160m: 1344/5000 frases, 2s
+  pythia-160m: 1984/5000 frases, 3s
+  pythia-160m: 2624/5000 frases, 4s
+  pythia-160m: 3264/5000 frases, 5s
+  pythia-160m: 3904/5000 frases, 7s
+  pythia-160m: 4544/5000 frases, 8s
+pythia-160m (main): 13 camadas, largura 768, 1000 palavras, 8s → ../../dados/ponte/pythia-160m.npz
+  pythia-410m: 64/5000 frases, 1s
+  pythia-410m: 704/5000 frases, 4s
+  pythia-410m: 1344/5000 frases, 7s
+  pythia-410m: 1984/5000 frases, 10s
+  pythia-410m: 2624/5000 frases, 13s
+  pythia-410m: 3264/5000 frases, 16s
+  pythia-410m: 3904/5000 frases, 19s
+  pythia-410m: 4544/5000 frases, 23s
+pythia-410m (main): 25 camadas, largura 1024, 1000 palavras, 25s → ../../dados/ponte/pythia-410m.npz
+  pythia-1b: 64/5000 frases, 2s
+  pythia-1b: 704/5000 frases, 8s
+  pythia-1b: 1344/5000 frases, 14s
+  pythia-1b: 1984/5000 frases, 20s
+  pythia-1b: 2624/5000 frases, 26s
+  pythia-1b: 3264/5000 frases, 32s
+  pythia-1b: 3904/5000 frases, 39s
+  pythia-1b: 4544/5000 frases, 45s
+pythia-1b (main): 17 camadas, largura 2048, 1000 palavras, 51s → ../../dados/ponte/pythia-1b.npz
+  pythia-1.4b: 64/5000 frases, 2s
+  pythia-1.4b: 704/5000 frases, 12s
+  pythia-1.4b: 1344/5000 frases, 21s
+  pythia-1.4b: 1984/5000 frases, 30s
+  pythia-1.4b: 2624/5000 frases, 39s
+  pythia-1.4b: 3264/5000 frases, 49s
+  pythia-1.4b: 3904/5000 frases, 58s
+  pythia-1.4b: 4544/5000 frases, 67s
+pythia-1.4b (main): 25 camadas, largura 2048, 1000 palavras, 75s → ../../dados/ponte/pythia-1.4b.npz
+  pythia-2.8b: 64/5000 frases, 28s
+  pythia-2.8b: 704/5000 frases, 127s
+  pythia-2.8b: 1344/5000 frases, 592s
+  pythia-2.8b: 1984/5000 frases, 1005s
+  pythia-2.8b: 2624/5000 frases, 1419s
+  pythia-2.8b: 3264/5000 frases, 1839s
+  pythia-2.8b: 3904/5000 frases, 2262s
+  pythia-2.8b: 4544/5000 frases, 2688s
+pythia-2.8b (main): 33 camadas, largura 2560, 1000 palavras, 3030s → ../../dados/ponte/pythia-2.8b.npz
+  pythia-1b-step0: 64/5000 frases, 7s
+  pythia-1b-step0: 704/5000 frases, 14s
+  pythia-1b-step0: 1344/5000 frases, 21s
+  pythia-1b-step0: 1984/5000 frases, 27s
+  pythia-1b-step0: 2624/5000 frases, 34s
+  pythia-1b-step0: 3264/5000 frases, 41s
+  pythia-1b-step0: 3904/5000 frases, 47s
+  pythia-1b-step0: 4544/5000 frases, 54s
+pythia-1b-step0 (step0): 17 camadas, largura 2048, 1000 palavras, 59s → ../../dados/ponte/pythia-1b-step0.npz
+  pythia-1b-step1000: 64/5000 frases, 6s
+  pythia-1b-step1000: 704/5000 frases, 13s
+  pythia-1b-step1000: 1344/5000 frases, 19s
+  pythia-1b-step1000: 1984/5000 frases, 26s
+  pythia-1b-step1000: 2624/5000 frases, 32s
+  pythia-1b-step1000: 3264/5000 frases, 39s
+  pythia-1b-step1000: 3904/5000 frases, 46s
+  pythia-1b-step1000: 4544/5000 frases, 52s
+pythia-1b-step1000 (step1000): 17 camadas, largura 2048, 1000 palavras, 58s → ../../dados/ponte/pythia-1b-step1000.npz
+  pythia-1b-step8000: 64/5000 frases, 6s
+  pythia-1b-step8000: 704/5000 frases, 13s
+  pythia-1b-step8000: 1344/5000 frases, 19s
+  pythia-1b-step8000: 1984/5000 frases, 26s
+  pythia-1b-step8000: 2624/5000 frases, 33s
+  pythia-1b-step8000: 3264/5000 frases, 40s
+  pythia-1b-step8000: 3904/5000 frases, 46s
+  pythia-1b-step8000: 4544/5000 frases, 53s
+pythia-1b-step8000 (step8000): 17 camadas, largura 2048, 1000 palavras, 58s → ../../dados/ponte/pythia-1b-step8000.npz
+  pythia-1b-step32000: 64/5000 frases, 8s
+  pythia-1b-step32000: 704/5000 frases, 15s
+  pythia-1b-step32000: 1344/5000 frases, 21s
+  pythia-1b-step32000: 1984/5000 frases, 32s
+  pythia-1b-step32000: 2624/5000 frases, 39s
+  pythia-1b-step32000: 3264/5000 frases, 46s
+  pythia-1b-step32000: 3904/5000 frases, 52s
+  pythia-1b-step32000: 4544/5000 frases, 58s
+pythia-1b-step32000 (step32000): 17 camadas, largura 2048, 1000 palavras, 63s → ../../dados/ponte/pythia-1b-step32000.npz
+FIM

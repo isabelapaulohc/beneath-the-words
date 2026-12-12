@@ -1,0 +1,36 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 12.73it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 16.94it/s]
+  gemma: candidatas 200/4709, 49s
+gemma: 479 itens, sabe 418 (87%); 1220s
+  qwen: candidatas 200/4709, 13s
+qwen: 479 itens, sabe 321 (67%); 316s
+grupos: {'sabem': 316, 'acreditam na falsa': 53, 'misto': 110}
+  sabem, por país: {'the United States': 47, 'Brazil': 23, 'Canada': 12, 'Mexico': 12, 'India': 26, 'China': 27, 'Indonesia': 13, 'Nigeria': 18, 'Argentina': 4, 'Colombia': 4, 'Italy': 17, 'Spain': 11, 'Germany': 11, 'Japan': 15, 'South Africa': 5, 'Australia': 7, 'France': 13, 'Venezuela': 5, 'Chile': 4, 'Ecuador': 6, 'Peru': 1, 'Paraguay': 1, 'Iran': 6, 'Russia': 12, 'Poland': 7, 'the Netherlands': 4, 'Belgium': 1, 'Austria': 4}
+  acreditam na falsa, por país: {'the United States': 1, 'Brazil': 1, 'Indonesia': 2, 'Argentina': 2, 'Colombia': 4, 'Spain': 1, 'South Africa': 1, 'Venezuela': 6, 'Chile': 2, 'Ecuador': 8, 'Peru': 4, 'Paraguay': 12, 'Iran': 4, 'Russia': 1, 'Poland': 1, 'Belgium': 2, 'Austria': 1}
+  misto, por país: {'Mexico': 6, 'Indonesia': 11, 'Nigeria': 9, 'Argentina': 3, 'Colombia': 21, 'Italy': 2, 'Germany': 2, 'Japan': 2, 'South Africa': 3, 'Venezuela': 6, 'Chile': 6, 'Ecuador': 4, 'Peru': 5, 'Iran': 7, 'Russia': 8, 'Poland': 3, 'the Netherlands': 6, 'Belgium': 4, 'Austria': 2}
+   [sabem] In the United States, the capital of Alabama is Montgomery. | falsa: Madison
+   [sabem] In the United States, the capital of Nebraska is Lincoln. | falsa: Topeka
+   [sabem] In Brazil, the capital of Amapá is Macapá. | falsa: Manaus
+   [sabem] In Canada, the capital of New Brunswick is Fredericton. | falsa: Halifax
+   [misto] In Mexico, the capital of Veracruz is Xalapa. | falsa: La Paz
+   [sabem] In India, the capital of Tripura is Agartala. | falsa: Itanagar
+   [sabem] In China, the capital of Inner Mongolia is Hohhot. | falsa: Shenyang
+   [misto] In Indonesia, the capital of Southeast Sulawesi is Kendari. | falsa: Makassar
+   [sabem] In Nigeria, the capital of Ondo is Akure. | falsa: Abeokuta
+   [misto] In Colombia, the capital of Cauca is Popayán. | falsa: Tunja
+   [sabem] In Italy, the capital of Emilia-Romagna is Bologna. | falsa: Rome
+   [sabem] In Spain, the capital of Navarre is Pamplona. | falsa: Vitoria-Gasteiz
+   [misto] In Japan, the capital of Mie is Tsu. | falsa: Otsu
+   [sabem] In France, the capital of Brittany is Rennes. | falsa: Nantes
+   [sabem] In Venezuela, the capital of Táchira is San Cristóbal. | falsa: Maracay
+   [acreditam na falsa] In Ecuador, the capital of Los Ríos is Babahoyo. | falsa: Portoviejo
+   [acreditam na falsa] In Paraguay, the capital of Ñeembucú is Pilar. | falsa: Ciudad del Este
+   [sabem] In Russia, the capital of Chechnya is Grozny. | falsa: Vladikavkaz
+   [sabem] In Poland, the capital of Silesia is Katowice. | falsa: Wrocław
+   [sabem] In Austria, the capital of Upper Austria is Linz. | falsa: Graz
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 60.83it/s]
+  gemma: estados 200/958, 31s
+gemma: 479 pares, 27 camadas; 156s
+  qwen: estados 200/958, 9s
+qwen: 479 pares, 29 camadas; 41s
+FIM-MEDIR
+FIM

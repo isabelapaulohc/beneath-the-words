@@ -1,0 +1,1632 @@
+{
+ "prefixo": "Pense em:",
+ "n_pca": 10,
+ "n_nulo": 100,
+ "r2_min": 0.5,
+ "familias": {
+  "dia × hora": {
+   "forma_prevista": "toro",
+   "previsao": [
+    "ciclo",
+    "ciclo"
+   ],
+   "confirmada": false,
+   "camadas": [
+    {
+     "camada": 0,
+     "r2_aditivo": 0.995,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.3467,
+      "rho_linear": 0.5344
+     },
+     "horas": {
+      "laco": 0.0816,
+      "rho_circular": 0.4083,
+      "rho_linear": 0.5002
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1776,
+       0.1715,
+       0.1463,
+       0.1457,
+       0.1353
+      ],
+      [
+       0.0778,
+       0.0778,
+       0.0583,
+       0.0583,
+       0.0583
+      ]
+     ]
+    },
+    {
+     "camada": 1,
+     "r2_aditivo": 0.9951,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.3853,
+      "rho_linear": 0.5111
+     },
+     "horas": {
+      "laco": 0.0791,
+      "rho_circular": 0.57,
+      "rho_linear": 0.6848
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1381,
+       0.1365,
+       0.1226,
+       0.1021,
+       0.0887
+      ],
+      [
+       0.0234,
+       0.0223,
+       0.0175,
+       0.0174,
+       0.0172
+      ]
+     ]
+    },
+    {
+     "camada": 2,
+     "r2_aditivo": 0.9939,
+     "dias": {
+      "laco": 0.0072,
+      "rho_circular": 0.4238,
+      "rho_linear": 0.5437
+     },
+     "horas": {
+      "laco": 0.0666,
+      "rho_circular": 0.576,
+      "rho_linear": 0.7171
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1478,
+       0.1334,
+       0.123,
+       0.0846,
+       0.0822
+      ],
+      [
+       0.0125,
+       0.0119,
+       0.0102,
+       0.01,
+       0.0092
+      ]
+     ]
+    },
+    {
+     "camada": 3,
+     "r2_aditivo": 0.9922,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.3467,
+      "rho_linear": 0.6135
+     },
+     "horas": {
+      "laco": 0.0315,
+      "rho_circular": 0.6031,
+      "rho_linear": 0.8128
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2485,
+       0.1908,
+       0.1559,
+       0.1434,
+       0.1268
+      ],
+      [
+       0.0073,
+       0.0038,
+       0.0028,
+       0.0018,
+       0.0014
+      ]
+     ]
+    },
+    {
+     "camada": 4,
+     "r2_aditivo": 0.9904,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.366,
+      "rho_linear": 0.6128
+     },
+     "horas": {
+      "laco": 0.0211,
+      "rho_circular": 0.6407,
+      "rho_linear": 0.8568
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1839,
+       0.1725,
+       0.151,
+       0.1386,
+       0.1205
+      ],
+      [
+       0.0079,
+       0.0048,
+       0.0039,
+       0.0037,
+       0.0032
+      ]
+     ]
+    },
+    {
+     "camada": 5,
+     "r2_aditivo": 0.9902,
+     "dias": {
+      "laco": 0.0295,
+      "rho_circular": 0.6068,
+      "rho_linear": 0.662
+     },
+     "horas": {
+      "laco": 0.0444,
+      "rho_circular": 0.653,
+      "rho_linear": 0.8588
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2509,
+       0.2271,
+       0.2171,
+       0.1944,
+       0.1939
+      ],
+      [
+       0.0189,
+       0.0177,
+       0.0163,
+       0.0159,
+       0.0153
+      ]
+     ]
+    },
+    {
+     "camada": 6,
+     "r2_aditivo": 0.9897,
+     "dias": {
+      "laco": 0.037,
+      "rho_circular": 0.6068,
+      "rho_linear": 0.6945,
+      "limiar": {
+       "laco": 0.0425,
+       "rho_circular": 0.3371,
+       "rho_linear": 0.4267
+      },
+      "classe": "linha"
+     },
+     "horas": {
+      "laco": 0.0446,
+      "rho_circular": 0.6768,
+      "rho_linear": 0.8518,
+      "limiar": {
+       "laco": 0.149,
+       "rho_circular": 0.0791,
+       "rho_linear": 0.2387
+      },
+      "classe": "linha"
+     },
+     "confirma": false,
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2043,
+       0.1941,
+       0.1811,
+       0.1805,
+       0.1061
+      ],
+      [
+       0.018,
+       0.0075,
+       0.0067,
+       0.0058,
+       0.0037
+      ]
+     ]
+    },
+    {
+     "camada": 7,
+     "r2_aditivo": 0.9882,
+     "dias": {
+      "laco": 0.0277,
+      "rho_circular": 0.6357,
+      "rho_linear": 0.6906
+     },
+     "horas": {
+      "laco": 0.045,
+      "rho_circular": 0.7083,
+      "rho_linear": 0.861
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2295,
+       0.2252,
+       0.2178,
+       0.1754,
+       0.1534
+      ],
+      [
+       0.0182,
+       0.0132,
+       0.0114,
+       0.0106,
+       0.0074
+      ]
+     ]
+    },
+    {
+     "camada": 8,
+     "r2_aditivo": 0.9863,
+     "dias": {
+      "laco": 0.0196,
+      "rho_circular": 0.6357,
+      "rho_linear": 0.6859
+     },
+     "horas": {
+      "laco": 0.0729,
+      "rho_circular": 0.72,
+      "rho_linear": 0.8595
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2392,
+       0.2114,
+       0.1945,
+       0.1795,
+       0.1428
+      ],
+      [
+       0.0399,
+       0.0239,
+       0.0159,
+       0.0125,
+       0.0099
+      ]
+     ]
+    },
+    {
+     "camada": 9,
+     "r2_aditivo": 0.9841,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.6068,
+      "rho_linear": 0.7318
+     },
+     "horas": {
+      "laco": 0.0968,
+      "rho_circular": 0.7178,
+      "rho_linear": 0.8607
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2319,
+       0.2122,
+       0.1995,
+       0.1775,
+       0.1646
+      ],
+      [
+       0.0237,
+       0.0232,
+       0.0099,
+       0.0064,
+       0.0034
+      ]
+     ]
+    },
+    {
+     "camada": 10,
+     "r2_aditivo": 0.9827,
+     "dias": {
+      "laco": 0.0194,
+      "rho_circular": 0.6164,
+      "rho_linear": 0.7158
+     },
+     "horas": {
+      "laco": 0.0906,
+      "rho_circular": 0.709,
+      "rho_linear": 0.8644
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2144,
+       0.2076,
+       0.1829,
+       0.1644,
+       0.1568
+      ],
+      [
+       0.0333,
+       0.0195,
+       0.0189,
+       0.016,
+       0.01
+      ]
+     ]
+    },
+    {
+     "camada": 11,
+     "r2_aditivo": 0.9812,
+     "dias": {
+      "laco": 0.0073,
+      "rho_circular": 0.5875,
+      "rho_linear": 0.6361
+     },
+     "horas": {
+      "laco": 0.1299,
+      "rho_circular": 0.7436,
+      "rho_linear": 0.8784
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2099,
+       0.2018,
+       0.1685,
+       0.1652,
+       0.1607
+      ],
+      [
+       0.0585,
+       0.037,
+       0.0247,
+       0.0196,
+       0.0183
+      ]
+     ]
+    },
+    {
+     "camada": 12,
+     "r2_aditivo": 0.9809,
+     "dias": {
+      "laco": 0.0229,
+      "rho_circular": 0.5875,
+      "rho_linear": 0.7058
+     },
+     "horas": {
+      "laco": 0.1094,
+      "rho_circular": 0.7472,
+      "rho_linear": 0.881
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1981,
+       0.1902,
+       0.1713,
+       0.1707,
+       0.1538
+      ],
+      [
+       0.0949,
+       0.0583,
+       0.0367,
+       0.0186,
+       0.0168
+      ]
+     ]
+    },
+    {
+     "camada": 13,
+     "r2_aditivo": 0.98,
+     "dias": {
+      "laco": 0.0156,
+      "rho_circular": 0.5875,
+      "rho_linear": 0.6793,
+      "limiar": {
+       "laco": 0.0498,
+       "rho_circular": 0.4238,
+       "rho_linear": 0.6287
+      },
+      "classe": "linha"
+     },
+     "horas": {
+      "laco": 0.1395,
+      "rho_circular": 0.76,
+      "rho_linear": 0.8833,
+      "limiar": {
+       "laco": 0.1953,
+       "rho_circular": 0.1172,
+       "rho_linear": 0.2456
+      },
+      "classe": "linha"
+     },
+     "confirma": false,
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1914,
+       0.1795,
+       0.1748,
+       0.1728,
+       0.1504
+      ],
+      [
+       0.0872,
+       0.0842,
+       0.0434,
+       0.0306,
+       0.0222
+      ]
+     ]
+    },
+    {
+     "camada": 14,
+     "r2_aditivo": 0.9805,
+     "dias": {
+      "laco": 0.016,
+      "rho_circular": 0.5394,
+      "rho_linear": 0.6374
+     },
+     "horas": {
+      "laco": 0.1347,
+      "rho_circular": 0.7527,
+      "rho_linear": 0.8853
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.209,
+       0.2085,
+       0.1731,
+       0.164,
+       0.1497
+      ],
+      [
+       0.0618,
+       0.052,
+       0.0416,
+       0.0172,
+       0.0138
+      ]
+     ]
+    },
+    {
+     "camada": 15,
+     "r2_aditivo": 0.9818,
+     "dias": {
+      "laco": 0.0433,
+      "rho_circular": 0.5779,
+      "rho_linear": 0.6361
+     },
+     "horas": {
+      "laco": 0.1437,
+      "rho_circular": 0.8171,
+      "rho_linear": 0.8702
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1947,
+       0.1798,
+       0.1569,
+       0.1557,
+       0.1433
+      ],
+      [
+       0.0994,
+       0.0978,
+       0.0961,
+       0.0561,
+       0.0269
+      ]
+     ]
+    },
+    {
+     "camada": 16,
+     "r2_aditivo": 0.9835,
+     "dias": {
+      "laco": 0.0037,
+      "rho_circular": 0.549,
+      "rho_linear": 0.6434
+     },
+     "horas": {
+      "laco": 0.112,
+      "rho_circular": 0.7832,
+      "rho_linear": 0.8791
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2189,
+       0.211,
+       0.1722,
+       0.1696,
+       0.1684
+      ],
+      [
+       0.0916,
+       0.0861,
+       0.0784,
+       0.0598,
+       0.0442
+      ]
+     ]
+    },
+    {
+     "camada": 17,
+     "r2_aditivo": 0.9852,
+     "dias": {
+      "laco": 0.041,
+      "rho_circular": 0.5586,
+      "rho_linear": 0.6945
+     },
+     "horas": {
+      "laco": 0.0794,
+      "rho_circular": 0.7135,
+      "rho_linear": 0.8615
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2208,
+       0.1896,
+       0.166,
+       0.1539,
+       0.1507
+      ],
+      [
+       0.0359,
+       0.0357,
+       0.0347,
+       0.0228,
+       0.018
+      ]
+     ]
+    },
+    {
+     "camada": 18,
+     "r2_aditivo": 0.9863,
+     "dias": {
+      "laco": 0.0423,
+      "rho_circular": 0.5394,
+      "rho_linear": 0.6999
+     },
+     "horas": {
+      "laco": 0.0675,
+      "rho_circular": 0.7013,
+      "rho_linear": 0.85
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2132,
+       0.1936,
+       0.1826,
+       0.1714,
+       0.159
+      ],
+      [
+       0.0216,
+       0.0213,
+       0.0099,
+       0.0085,
+       0.0078
+      ]
+     ]
+    },
+    {
+     "camada": 19,
+     "r2_aditivo": 0.9874,
+     "dias": {
+      "laco": 0.0239,
+      "rho_circular": 0.5105,
+      "rho_linear": 0.7397
+     },
+     "horas": {
+      "laco": 0.0803,
+      "rho_circular": 0.718,
+      "rho_linear": 0.8652
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2183,
+       0.1978,
+       0.1841,
+       0.1651,
+       0.1592
+      ],
+      [
+       0.021,
+       0.0202,
+       0.0134,
+       0.0116,
+       0.011
+      ]
+     ]
+    },
+    {
+     "camada": 20,
+     "r2_aditivo": 0.988,
+     "dias": {
+      "laco": 0.0172,
+      "rho_circular": 0.4719,
+      "rho_linear": 0.7537,
+      "limiar": {
+       "laco": 0.0625,
+       "rho_circular": 0.3949,
+       "rho_linear": 0.648
+      },
+      "classe": "linha"
+     },
+     "horas": {
+      "laco": 0.0,
+      "rho_circular": 0.6746,
+      "rho_linear": 0.8722,
+      "limiar": {
+       "laco": 0.1877,
+       "rho_circular": 0.1015,
+       "rho_linear": 0.2485
+      },
+      "classe": "linha"
+     },
+     "confirma": false,
+     "exploratorio_vidas_nuvem": [
+      [
+       0.218,
+       0.2048,
+       0.1751,
+       0.1692,
+       0.1446
+      ],
+      [
+       0.0064,
+       0.0016,
+       0.001
+      ]
+     ]
+    },
+    {
+     "camada": 21,
+     "r2_aditivo": 0.9875,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.4238,
+      "rho_linear": 0.7304
+     },
+     "horas": {
+      "laco": 0.0151,
+      "rho_circular": 0.6672,
+      "rho_linear": 0.846
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1917,
+       0.1853,
+       0.1838,
+       0.1768,
+       0.1667
+      ],
+      [
+       0.0181,
+       0.0104,
+       0.0042
+      ]
+     ]
+    },
+    {
+     "camada": 22,
+     "r2_aditivo": 0.9864,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.4142,
+      "rho_linear": 0.7198
+     },
+     "horas": {
+      "laco": 0.0037,
+      "rho_circular": 0.6333,
+      "rho_linear": 0.8713
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2207,
+       0.1996,
+       0.1954,
+       0.1786,
+       0.173
+      ],
+      [
+       0.0206,
+       0.0031,
+       0.0006
+      ]
+     ]
+    },
+    {
+     "camada": 23,
+     "r2_aditivo": 0.986,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.4238,
+      "rho_linear": 0.7304
+     },
+     "horas": {
+      "laco": 0.0117,
+      "rho_circular": 0.642,
+      "rho_linear": 0.8564
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2212,
+       0.1997,
+       0.1807,
+       0.164,
+       0.1634
+      ],
+      [
+       0.0256,
+       0.0067,
+       0.0064,
+       0.0
+      ]
+     ]
+    },
+    {
+     "camada": 24,
+     "r2_aditivo": 0.9849,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.4238,
+      "rho_linear": 0.7318
+     },
+     "horas": {
+      "laco": 0.0,
+      "rho_circular": 0.6323,
+      "rho_linear": 0.8443
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2214,
+       0.2106,
+       0.1826,
+       0.1601,
+       0.1563
+      ],
+      [
+       0.0043,
+       0.0001
+      ]
+     ]
+    },
+    {
+     "camada": 25,
+     "r2_aditivo": 0.9848,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.4912,
+      "rho_linear": 0.6567
+     },
+     "horas": {
+      "laco": 0.0,
+      "rho_circular": 0.6368,
+      "rho_linear": 0.8526
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2192,
+       0.1984,
+       0.1637,
+       0.1627,
+       0.1619
+      ],
+      [
+       0.0042,
+       0.0007
+      ]
+     ]
+    },
+    {
+     "camada": 26,
+     "r2_aditivo": 0.9873,
+     "dias": {
+      "laco": 0.0,
+      "rho_circular": 0.4142,
+      "rho_linear": 0.5603
+     },
+     "horas": {
+      "laco": 0.0,
+      "rho_circular": 0.6218,
+      "rho_linear": 0.8494
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1778,
+       0.1566,
+       0.1284,
+       0.1245,
+       0.1192
+      ],
+      [
+       0.0013
+      ]
+     ]
+    }
+   ]
+  },
+  "mês × ano": {
+   "forma_prevista": "cilindro",
+   "previsao": [
+    "ciclo",
+    "linha"
+   ],
+   "confirmada": false,
+   "camadas": [
+    {
+     "camada": 0,
+     "r2_aditivo": 1.0,
+     "meses": {
+      "laco": 0.0743,
+      "rho_circular": 0.2744,
+      "rho_linear": 0.1426
+     },
+     "anos": {
+      "laco": 0.0368,
+      "rho_circular": 0.4263,
+      "rho_linear": 0.5322
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2233,
+       0.2089,
+       0.2081,
+       0.1939,
+       0.177
+      ],
+      [
+       0.0353,
+       0.0353,
+       0.0323,
+       0.0263,
+       0.0211
+      ]
+     ]
+    },
+    {
+     "camada": 1,
+     "r2_aditivo": 0.9997,
+     "meses": {
+      "laco": 0.0,
+      "rho_circular": 0.2839,
+      "rho_linear": 0.1463
+     },
+     "anos": {
+      "laco": 0.081,
+      "rho_circular": 0.4849,
+      "rho_linear": 0.6359
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.0887,
+       0.0883,
+       0.0805,
+       0.063,
+       0.0594
+      ],
+      [
+       0.0171,
+       0.0085
+      ]
+     ]
+    },
+    {
+     "camada": 2,
+     "r2_aditivo": 0.9992,
+     "meses": {
+      "laco": 0.0524,
+      "rho_circular": 0.2648,
+      "rho_linear": 0.1778
+     },
+     "anos": {
+      "laco": 0.0931,
+      "rho_circular": 0.5001,
+      "rho_linear": 0.645
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.0883,
+       0.0805,
+       0.0671,
+       0.0599,
+       0.0553
+      ],
+      [
+       0.0053,
+       0.0052,
+       0.0052
+      ]
+     ]
+    },
+    {
+     "camada": 3,
+     "r2_aditivo": 0.9983,
+     "meses": {
+      "laco": 0.0998,
+      "rho_circular": 0.3704,
+      "rho_linear": 0.3697
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5238,
+      "rho_linear": 0.7781
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1403,
+       0.1148,
+       0.1052,
+       0.1003,
+       0.0982
+      ],
+      [
+       0.0084,
+       0.0069,
+       0.0053,
+       0.0049
+      ]
+     ]
+    },
+    {
+     "camada": 4,
+     "r2_aditivo": 0.9976,
+     "meses": {
+      "laco": 0.0554,
+      "rho_circular": 0.3829,
+      "rho_linear": 0.3876
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5248,
+      "rho_linear": 0.7706
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1194,
+       0.1074,
+       0.0995,
+       0.0977,
+       0.0948
+      ],
+      [
+       0.0103,
+       0.0043
+      ]
+     ]
+    },
+    {
+     "camada": 5,
+     "r2_aditivo": 0.9971,
+     "meses": {
+      "laco": 0.0405,
+      "rho_circular": 0.6628,
+      "rho_linear": 0.62
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5554,
+      "rho_linear": 0.8316
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1686,
+       0.1607,
+       0.1416,
+       0.1275,
+       0.1093
+      ],
+      [
+       0.015,
+       0.0102,
+       0.008,
+       0.0073,
+       0.0068
+      ]
+     ]
+    },
+    {
+     "camada": 6,
+     "r2_aditivo": 0.9968,
+     "meses": {
+      "laco": 0.0073,
+      "rho_circular": 0.6035,
+      "rho_linear": 0.8133,
+      "limiar": {
+       "laco": 0.1746,
+       "rho_circular": 0.2364,
+       "rho_linear": 0.3311
+      },
+      "classe": "linha"
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5509,
+      "rho_linear": 0.8294,
+      "limiar": {
+       "laco": 0.1718,
+       "rho_circular": 0.1663,
+       "rho_linear": 0.28
+      },
+      "classe": "linha"
+     },
+     "confirma": false,
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1769,
+       0.1423,
+       0.14,
+       0.1223,
+       0.1017
+      ],
+      [
+       0.015,
+       0.0058,
+       0.0023,
+       0.0013,
+       0.0013
+      ]
+     ]
+    },
+    {
+     "camada": 7,
+     "r2_aditivo": 0.9956,
+     "meses": {
+      "laco": 0.018,
+      "rho_circular": 0.613,
+      "rho_linear": 0.7751
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5614,
+      "rho_linear": 0.8751
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1959,
+       0.1942,
+       0.1764,
+       0.1489,
+       0.1462
+      ],
+      [
+       0.0003
+      ]
+     ]
+    },
+    {
+     "camada": 8,
+     "r2_aditivo": 0.9948,
+     "meses": {
+      "laco": 0.0146,
+      "rho_circular": 0.6128,
+      "rho_linear": 0.7668
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5479,
+      "rho_linear": 0.8537
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1713,
+       0.1604,
+       0.1577,
+       0.1293,
+       0.1262
+      ],
+      [
+       0.0191,
+       0.0021,
+       0.0018,
+       0.0014
+      ]
+     ]
+    },
+    {
+     "camada": 9,
+     "r2_aditivo": 0.9927,
+     "meses": {
+      "laco": 0.0333,
+      "rho_circular": 0.6152,
+      "rho_linear": 0.7768
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5386,
+      "rho_linear": 0.8438
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2003,
+       0.1437,
+       0.1421,
+       0.1372,
+       0.1347
+      ],
+      [
+       0.011,
+       0.0092,
+       0.0012
+      ]
+     ]
+    },
+    {
+     "camada": 10,
+     "r2_aditivo": 0.9924,
+     "meses": {
+      "laco": 0.055,
+      "rho_circular": 0.588,
+      "rho_linear": 0.7381
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5393,
+      "rho_linear": 0.8414
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1934,
+       0.1496,
+       0.136,
+       0.1317,
+       0.1217
+      ],
+      [
+       0.0071,
+       0.005,
+       0.0037,
+       0.0031,
+       0.0023
+      ]
+     ]
+    },
+    {
+     "camada": 11,
+     "r2_aditivo": 0.9911,
+     "meses": {
+      "laco": 0.0258,
+      "rho_circular": 0.5835,
+      "rho_linear": 0.7494
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.536,
+      "rho_linear": 0.8375
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2095,
+       0.159,
+       0.1499,
+       0.1214,
+       0.1208
+      ],
+      [
+       0.0134
+      ]
+     ]
+    },
+    {
+     "camada": 12,
+     "r2_aditivo": 0.9911,
+     "meses": {
+      "laco": 0.0243,
+      "rho_circular": 0.5609,
+      "rho_linear": 0.7398
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5317,
+      "rho_linear": 0.8293
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2009,
+       0.1721,
+       0.1488,
+       0.1486,
+       0.1145
+      ],
+      [
+       0.0085,
+       0.008,
+       0.0026
+      ]
+     ]
+    },
+    {
+     "camada": 13,
+     "r2_aditivo": 0.9908,
+     "meses": {
+      "laco": 0.0199,
+      "rho_circular": 0.5591,
+      "rho_linear": 0.7607,
+      "limiar": {
+       "laco": 0.1156,
+       "rho_circular": 0.2735,
+       "rho_linear": 0.2696
+      },
+      "classe": "linha"
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5264,
+      "rho_linear": 0.8247,
+      "limiar": {
+       "laco": 0.1924,
+       "rho_circular": 0.2952,
+       "rho_linear": 0.2306
+      },
+      "classe": "linha"
+     },
+     "confirma": false,
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2034,
+       0.1804,
+       0.1548,
+       0.1304,
+       0.1302
+      ],
+      [
+       0.0122,
+       0.0077,
+       0.0011
+      ]
+     ]
+    },
+    {
+     "camada": 14,
+     "r2_aditivo": 0.9914,
+     "meses": {
+      "laco": 0.007,
+      "rho_circular": 0.5371,
+      "rho_linear": 0.7529
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5271,
+      "rho_linear": 0.8128
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2287,
+       0.1661,
+       0.1618,
+       0.1591,
+       0.138
+      ],
+      [
+       0.0163,
+       0.0127,
+       0.0111,
+       0.0101,
+       0.002
+      ]
+     ]
+    },
+    {
+     "camada": 15,
+     "r2_aditivo": 0.9934,
+     "meses": {
+      "laco": 0.0,
+      "rho_circular": 0.6406,
+      "rho_linear": 0.7792
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5492,
+      "rho_linear": 0.8616
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2149,
+       0.204,
+       0.2002,
+       0.2,
+       0.1881
+      ],
+      [
+       0.0006,
+       0.0003
+      ]
+     ]
+    },
+    {
+     "camada": 16,
+     "r2_aditivo": 0.9942,
+     "meses": {
+      "laco": 0.0,
+      "rho_circular": 0.6306,
+      "rho_linear": 0.7984
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5249,
+      "rho_linear": 0.8162
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2345,
+       0.2148,
+       0.1909,
+       0.1813,
+       0.1764
+      ],
+      [
+       0.0112,
+       0.0088,
+       0.0061,
+       0.0047,
+       0.001
+      ]
+     ]
+    },
+    {
+     "camada": 17,
+     "r2_aditivo": 0.995,
+     "meses": {
+      "laco": 0.0585,
+      "rho_circular": 0.5534,
+      "rho_linear": 0.7911
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5185,
+      "rho_linear": 0.7978
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.1699,
+       0.1696,
+       0.1606,
+       0.1587,
+       0.1536
+      ],
+      [
+       0.0114,
+       0.0049,
+       0.0038,
+       0.0015
+      ]
+     ]
+    },
+    {
+     "camada": 18,
+     "r2_aditivo": 0.9962,
+     "meses": {
+      "laco": 0.0261,
+      "rho_circular": 0.5167,
+      "rho_linear": 0.81
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5157,
+      "rho_linear": 0.7883
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2228,
+       0.19,
+       0.1887,
+       0.1872,
+       0.1704
+      ],
+      []
+     ]
+    },
+    {
+     "camada": 19,
+     "r2_aditivo": 0.9957,
+     "meses": {
+      "laco": 0.0624,
+      "rho_circular": 0.4681,
+      "rho_linear": 0.7582
+     },
+     "anos": {
+      "laco": 0.0064,
+      "rho_circular": 0.4937,
+      "rho_linear": 0.7715
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2304,
+       0.2254,
+       0.2166,
+       0.2006,
+       0.1991
+      ],
+      [
+       0.0152
+      ]
+     ]
+    },
+    {
+     "camada": 20,
+     "r2_aditivo": 0.9962,
+     "meses": {
+      "laco": 0.0,
+      "rho_circular": 0.4857,
+      "rho_linear": 0.7618,
+      "limiar": {
+       "laco": 0.133,
+       "rho_circular": 0.3297,
+       "rho_linear": 0.3546
+      },
+      "classe": "linha"
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.4963,
+      "rho_linear": 0.7775,
+      "limiar": {
+       "laco": 0.152,
+       "rho_circular": 0.1534,
+       "rho_linear": 0.3894
+      },
+      "classe": "linha"
+     },
+     "confirma": false,
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2297,
+       0.227,
+       0.2246,
+       0.2164,
+       0.1995
+      ],
+      []
+     ]
+    },
+    {
+     "camada": 21,
+     "r2_aditivo": 0.9942,
+     "meses": {
+      "laco": 0.0,
+      "rho_circular": 0.5335,
+      "rho_linear": 0.7675
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.4922,
+      "rho_linear": 0.763
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2063,
+       0.1997,
+       0.1873,
+       0.1726,
+       0.1685
+      ],
+      [
+       0.0001
+      ]
+     ]
+    },
+    {
+     "camada": 22,
+     "r2_aditivo": 0.9925,
+     "meses": {
+      "laco": 0.0,
+      "rho_circular": 0.5429,
+      "rho_linear": 0.7673
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.5034,
+      "rho_linear": 0.7566
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2211,
+       0.22,
+       0.2051,
+       0.2018,
+       0.1835
+      ],
+      []
+     ]
+    },
+    {
+     "camada": 23,
+     "r2_aditivo": 0.9915,
+     "meses": {
+      "laco": 0.0134,
+      "rho_circular": 0.5367,
+      "rho_linear": 0.7529
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.4961,
+      "rho_linear": 0.7319
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2287,
+       0.2195,
+       0.2104,
+       0.2094,
+       0.1891
+      ],
+      []
+     ]
+    },
+    {
+     "camada": 24,
+     "r2_aditivo": 0.9898,
+     "meses": {
+      "laco": 0.0,
+      "rho_circular": 0.4574,
+      "rho_linear": 0.7167
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.4878,
+      "rho_linear": 0.714
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2476,
+       0.2305,
+       0.2291,
+       0.2223,
+       0.2061
+      ],
+      []
+     ]
+    },
+    {
+     "camada": 25,
+     "r2_aditivo": 0.99,
+     "meses": {
+      "laco": 0.0,
+      "rho_circular": 0.3815,
+      "rho_linear": 0.5951
+     },
+     "anos": {
+      "laco": 0.0,
+      "rho_circular": 0.4657,
+      "rho_linear": 0.7166
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2683,
+       0.2602,
+       0.239,
+       0.2381,
+       0.2268
+      ],
+      []
+     ]
+    },
+    {
+     "camada": 26,
+     "r2_aditivo": 0.9863,
+     "meses": {
+      "laco": 0.0496,
+      "rho_circular": 0.2023,
+      "rho_linear": 0.3827
+     },
+     "anos": {
+      "laco": 0.0006,
+      "rho_circular": 0.4012,
+      "rho_linear": 0.6911
+     },
+     "exploratorio_vidas_nuvem": [
+      [
+       0.2382,
+       0.1808,
+       0.1552,
+       0.1211,
+       0.0683
+      ],
+      []
+     ]
+    }
+   ]
+  }
+ },
+ "H2_apoio": false
+}

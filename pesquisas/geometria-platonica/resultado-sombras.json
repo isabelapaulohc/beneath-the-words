@@ -1,0 +1,6860 @@
+{
+ "n_boot": 2000,
+ "nivel": 0.99,
+ "r_achatado": 0.75,
+ "r_max": 1.33,
+ "cos_max": 0.34,
+ "o_min": 1.1,
+ "linguas": {
+  "pt": {
+   "cardeal": {
+    "pares": [
+     [
+      "norte",
+      "sul"
+     ],
+     [
+      "leste",
+      "oeste"
+     ],
+     [
+      "cima",
+      "baixo"
+     ]
+    ],
+    "camadas": [
+     {
+      "camada": 0,
+      "r": {
+       "valor": 1.107,
+       "ic": [
+        1.107,
+        1.107
+       ]
+      },
+      "o": {
+       "valor": 0.923,
+       "ic": [
+        0.923,
+        0.923
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.0,
+       "ic": [
+        0.0,
+        0.0
+       ],
+       "ic_abs": [
+        0.0,
+        0.0
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.035,
+       "ic": [
+        -0.035,
+        -0.035
+       ],
+       "ic_abs": [
+        0.035,
+        0.035
+       ]
+      },
+      "cos_12": {
+       "valor": -0.05,
+       "ic": [
+        -0.05,
+        -0.05
+       ],
+       "ic_abs": [
+        0.05,
+        0.05
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 1,
+      "r": {
+       "valor": 1.056,
+       "ic": [
+        1.049,
+        1.062
+       ]
+      },
+      "o": {
+       "valor": 0.942,
+       "ic": [
+        0.94,
+        0.945
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.033,
+       "ic": [
+        0.028,
+        0.039
+       ],
+       "ic_abs": [
+        0.028,
+        0.039
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.003,
+       "ic": [
+        -0.007,
+        0.002
+       ],
+       "ic_abs": [
+        0.0,
+        0.007
+       ]
+      },
+      "cos_12": {
+       "valor": -0.062,
+       "ic": [
+        -0.067,
+        -0.057
+       ],
+       "ic_abs": [
+        0.057,
+        0.067
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 2,
+      "r": {
+       "valor": 1.016,
+       "ic": [
+        1.007,
+        1.025
+       ]
+      },
+      "o": {
+       "valor": 0.94,
+       "ic": [
+        0.938,
+        0.944
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.034,
+       "ic": [
+        0.018,
+        0.047
+       ],
+       "ic_abs": [
+        0.018,
+        0.047
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.002,
+       "ic": [
+        -0.003,
+        0.006
+       ],
+       "ic_abs": [
+        0.0,
+        0.006
+       ]
+      },
+      "cos_12": {
+       "valor": -0.067,
+       "ic": [
+        -0.071,
+        -0.063
+       ],
+       "ic_abs": [
+        0.063,
+        0.071
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 3,
+      "r": {
+       "valor": 0.963,
+       "ic": [
+        0.941,
+        0.983
+       ]
+      },
+      "o": {
+       "valor": 0.946,
+       "ic": [
+        0.942,
+        0.951
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.056,
+       "ic": [
+        0.047,
+        0.064
+       ],
+       "ic_abs": [
+        0.047,
+        0.064
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.01,
+       "ic": [
+        0.004,
+        0.015
+       ],
+       "ic_abs": [
+        0.004,
+        0.015
+       ]
+      },
+      "cos_12": {
+       "valor": -0.076,
+       "ic": [
+        -0.087,
+        -0.066
+       ],
+       "ic_abs": [
+        0.066,
+        0.087
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 4,
+      "r": {
+       "valor": 0.97,
+       "ic": [
+        0.951,
+        0.989
+       ]
+      },
+      "o": {
+       "valor": 0.933,
+       "ic": [
+        0.929,
+        0.94
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.049,
+       "ic": [
+        0.041,
+        0.06
+       ],
+       "ic_abs": [
+        0.041,
+        0.06
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.023,
+       "ic": [
+        0.012,
+        0.03
+       ],
+       "ic_abs": [
+        0.012,
+        0.03
+       ]
+      },
+      "cos_12": {
+       "valor": -0.066,
+       "ic": [
+        -0.078,
+        -0.053
+       ],
+       "ic_abs": [
+        0.053,
+        0.078
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 5,
+      "r": {
+       "valor": 1.064,
+       "ic": [
+        1.028,
+        1.099
+       ]
+      },
+      "o": {
+       "valor": 0.886,
+       "ic": [
+        0.875,
+        0.905
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.079,
+       "ic": [
+        0.065,
+        0.094
+       ],
+       "ic_abs": [
+        0.065,
+        0.094
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.034,
+       "ic": [
+        0.014,
+        0.051
+       ],
+       "ic_abs": [
+        0.014,
+        0.051
+       ]
+      },
+      "cos_12": {
+       "valor": -0.059,
+       "ic": [
+        -0.077,
+        -0.045
+       ],
+       "ic_abs": [
+        0.045,
+        0.077
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 6,
+      "r": {
+       "valor": 1.042,
+       "ic": [
+        1.005,
+        1.081
+       ]
+      },
+      "o": {
+       "valor": 0.897,
+       "ic": [
+        0.889,
+        0.912
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.09,
+       "ic": [
+        0.071,
+        0.116
+       ],
+       "ic_abs": [
+        0.071,
+        0.116
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.023,
+       "ic": [
+        0.001,
+        0.037
+       ],
+       "ic_abs": [
+        0.002,
+        0.037
+       ]
+      },
+      "cos_12": {
+       "valor": -0.052,
+       "ic": [
+        -0.075,
+        -0.036
+       ],
+       "ic_abs": [
+        0.036,
+        0.075
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 1.046
+     },
+     {
+      "camada": 7,
+      "r": {
+       "valor": 1.026,
+       "ic": [
+        0.985,
+        1.068
+       ]
+      },
+      "o": {
+       "valor": 0.889,
+       "ic": [
+        0.87,
+        0.915
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.095,
+       "ic": [
+        0.073,
+        0.116
+       ],
+       "ic_abs": [
+        0.073,
+        0.116
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.016,
+       "ic": [
+        -0.022,
+        0.043
+       ],
+       "ic_abs": [
+        0.0,
+        0.043
+       ]
+      },
+      "cos_12": {
+       "valor": -0.038,
+       "ic": [
+        -0.068,
+        -0.02
+       ],
+       "ic_abs": [
+        0.02,
+        0.068
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 8,
+      "r": {
+       "valor": 1.039,
+       "ic": [
+        1.001,
+        1.08
+       ]
+      },
+      "o": {
+       "valor": 0.906,
+       "ic": [
+        0.888,
+        0.929
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.107,
+       "ic": [
+        0.083,
+        0.135
+       ],
+       "ic_abs": [
+        0.083,
+        0.135
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.041,
+       "ic": [
+        0.0,
+        0.068
+       ],
+       "ic_abs": [
+        0.002,
+        0.068
+       ]
+      },
+      "cos_12": {
+       "valor": -0.021,
+       "ic": [
+        -0.061,
+        0.004
+       ],
+       "ic_abs": [
+        0.001,
+        0.061
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 9,
+      "r": {
+       "valor": 1.023,
+       "ic": [
+        0.987,
+        1.078
+       ]
+      },
+      "o": {
+       "valor": 0.89,
+       "ic": [
+        0.857,
+        0.929
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.097,
+       "ic": [
+        0.072,
+        0.123
+       ],
+       "ic_abs": [
+        0.072,
+        0.123
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.038,
+       "ic": [
+        -0.015,
+        0.074
+       ],
+       "ic_abs": [
+        0.0,
+        0.074
+       ]
+      },
+      "cos_12": {
+       "valor": -0.004,
+       "ic": [
+        -0.059,
+        0.032
+       ],
+       "ic_abs": [
+        0.0,
+        0.059
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 10,
+      "r": {
+       "valor": 1.029,
+       "ic": [
+        0.991,
+        1.093
+       ]
+      },
+      "o": {
+       "valor": 0.883,
+       "ic": [
+        0.843,
+        0.93
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.107,
+       "ic": [
+        0.076,
+        0.14
+       ],
+       "ic_abs": [
+        0.076,
+        0.14
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.038,
+       "ic": [
+        -0.04,
+        0.088
+       ],
+       "ic_abs": [
+        0.001,
+        0.088
+       ]
+      },
+      "cos_12": {
+       "valor": -0.006,
+       "ic": [
+        -0.09,
+        0.057
+       ],
+       "ic_abs": [
+        0.0,
+        0.09
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 11,
+      "r": {
+       "valor": 1.04,
+       "ic": [
+        0.999,
+        1.109
+       ]
+      },
+      "o": {
+       "valor": 0.874,
+       "ic": [
+        0.823,
+        0.931
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.118,
+       "ic": [
+        0.08,
+        0.151
+       ],
+       "ic_abs": [
+        0.08,
+        0.151
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.043,
+       "ic": [
+        -0.046,
+        0.094
+       ],
+       "ic_abs": [
+        0.0,
+        0.094
+       ]
+      },
+      "cos_12": {
+       "valor": -0.005,
+       "ic": [
+        -0.098,
+        0.074
+       ],
+       "ic_abs": [
+        0.0,
+        0.098
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 12,
+      "r": {
+       "valor": 0.993,
+       "ic": [
+        0.94,
+        1.073
+       ]
+      },
+      "o": {
+       "valor": 0.876,
+       "ic": [
+        0.808,
+        0.947
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.115,
+       "ic": [
+        0.062,
+        0.151
+       ],
+       "ic_abs": [
+        0.062,
+        0.151
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.016,
+       "ic": [
+        -0.116,
+        0.105
+       ],
+       "ic_abs": [
+        0.0,
+        0.121
+       ]
+      },
+      "cos_12": {
+       "valor": -0.038,
+       "ic": [
+        -0.167,
+        0.075
+       ],
+       "ic_abs": [
+        0.0,
+        0.167
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 13,
+      "r": {
+       "valor": 1.01,
+       "ic": [
+        0.958,
+        1.091
+       ]
+      },
+      "o": {
+       "valor": 0.879,
+       "ic": [
+        0.821,
+        0.943
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.115,
+       "ic": [
+        0.057,
+        0.154
+       ],
+       "ic_abs": [
+        0.057,
+        0.154
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.003,
+       "ic": [
+        -0.11,
+        0.071
+       ],
+       "ic_abs": [
+        0.0,
+        0.11
+       ]
+      },
+      "cos_12": {
+       "valor": -0.034,
+       "ic": [
+        -0.136,
+        0.06
+       ],
+       "ic_abs": [
+        0.0,
+        0.136
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 1.009
+     },
+     {
+      "camada": 14,
+      "r": {
+       "valor": 1.016,
+       "ic": [
+        0.966,
+        1.104
+       ]
+      },
+      "o": {
+       "valor": 0.879,
+       "ic": [
+        0.822,
+        0.941
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.125,
+       "ic": [
+        0.07,
+        0.17
+       ],
+       "ic_abs": [
+        0.07,
+        0.17
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.002,
+       "ic": [
+        -0.121,
+        0.08
+       ],
+       "ic_abs": [
+        0.0,
+        0.121
+       ]
+      },
+      "cos_12": {
+       "valor": -0.048,
+       "ic": [
+        -0.158,
+        0.042
+       ],
+       "ic_abs": [
+        0.0,
+        0.158
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 15,
+      "r": {
+       "valor": 1.029,
+       "ic": [
+        0.984,
+        1.107
+       ]
+      },
+      "o": {
+       "valor": 0.874,
+       "ic": [
+        0.831,
+        0.923
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.123,
+       "ic": [
+        0.071,
+        0.164
+       ],
+       "ic_abs": [
+        0.071,
+        0.164
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.005,
+       "ic": [
+        -0.076,
+        0.062
+       ],
+       "ic_abs": [
+        0.0,
+        0.077
+       ]
+      },
+      "cos_12": {
+       "valor": -0.046,
+       "ic": [
+        -0.137,
+        0.023
+       ],
+       "ic_abs": [
+        0.0,
+        0.137
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 16,
+      "r": {
+       "valor": 1.036,
+       "ic": [
+        0.994,
+        1.095
+       ]
+      },
+      "o": {
+       "valor": 0.879,
+       "ic": [
+        0.823,
+        0.939
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.117,
+       "ic": [
+        0.069,
+        0.153
+       ],
+       "ic_abs": [
+        0.069,
+        0.153
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.011,
+       "ic": [
+        -0.097,
+        0.048
+       ],
+       "ic_abs": [
+        0.0,
+        0.097
+       ]
+      },
+      "cos_12": {
+       "valor": -0.116,
+       "ic": [
+        -0.213,
+        -0.032
+       ],
+       "ic_abs": [
+        0.032,
+        0.213
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 17,
+      "r": {
+       "valor": 1.081,
+       "ic": [
+        1.025,
+        1.162
+       ]
+      },
+      "o": {
+       "valor": 0.846,
+       "ic": [
+        0.794,
+        0.913
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.113,
+       "ic": [
+        0.066,
+        0.146
+       ],
+       "ic_abs": [
+        0.066,
+        0.146
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.002,
+       "ic": [
+        -0.064,
+        0.049
+       ],
+       "ic_abs": [
+        0.0,
+        0.064
+       ]
+      },
+      "cos_12": {
+       "valor": -0.138,
+       "ic": [
+        -0.238,
+        -0.054
+       ],
+       "ic_abs": [
+        0.054,
+        0.238
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 18,
+      "r": {
+       "valor": 0.977,
+       "ic": [
+        0.926,
+        1.054
+       ]
+      },
+      "o": {
+       "valor": 0.826,
+       "ic": [
+        0.785,
+        0.886
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.124,
+       "ic": [
+        0.09,
+        0.151
+       ],
+       "ic_abs": [
+        0.09,
+        0.151
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.035,
+       "ic": [
+        -0.099,
+        0.018
+       ],
+       "ic_abs": [
+        0.001,
+        0.099
+       ]
+      },
+      "cos_12": {
+       "valor": -0.121,
+       "ic": [
+        -0.207,
+        -0.053
+       ],
+       "ic_abs": [
+        0.053,
+        0.207
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 19,
+      "r": {
+       "valor": 1.005,
+       "ic": [
+        0.944,
+        1.087
+       ]
+      },
+      "o": {
+       "valor": 0.842,
+       "ic": [
+        0.807,
+        0.887
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.117,
+       "ic": [
+        0.095,
+        0.142
+       ],
+       "ic_abs": [
+        0.095,
+        0.142
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.037,
+       "ic": [
+        -0.084,
+        0.007
+       ],
+       "ic_abs": [
+        0.002,
+        0.084
+       ]
+      },
+      "cos_12": {
+       "valor": -0.077,
+       "ic": [
+        -0.166,
+        -0.017
+       ],
+       "ic_abs": [
+        0.017,
+        0.166
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 20,
+      "r": {
+       "valor": 1.086,
+       "ic": [
+        0.992,
+        1.19
+       ]
+      },
+      "o": {
+       "valor": 0.857,
+       "ic": [
+        0.817,
+        0.912
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.11,
+       "ic": [
+        0.088,
+        0.137
+       ],
+       "ic_abs": [
+        0.088,
+        0.137
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.026,
+       "ic": [
+        -0.08,
+        0.02
+       ],
+       "ic_abs": [
+        0.0,
+        0.08
+       ]
+      },
+      "cos_12": {
+       "valor": -0.112,
+       "ic": [
+        -0.203,
+        -0.05
+       ],
+       "ic_abs": [
+        0.05,
+        0.203
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 1.084
+     },
+     {
+      "camada": 21,
+      "r": {
+       "valor": 1.088,
+       "ic": [
+        0.999,
+        1.191
+       ]
+      },
+      "o": {
+       "valor": 0.848,
+       "ic": [
+        0.809,
+        0.907
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.126,
+       "ic": [
+        0.094,
+        0.169
+       ],
+       "ic_abs": [
+        0.094,
+        0.169
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.018,
+       "ic": [
+        -0.085,
+        0.031
+       ],
+       "ic_abs": [
+        0.0,
+        0.085
+       ]
+      },
+      "cos_12": {
+       "valor": -0.122,
+       "ic": [
+        -0.233,
+        -0.049
+       ],
+       "ic_abs": [
+        0.049,
+        0.233
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 22,
+      "r": {
+       "valor": 1.038,
+       "ic": [
+        0.932,
+        1.152
+       ]
+      },
+      "o": {
+       "valor": 0.857,
+       "ic": [
+        0.818,
+        0.924
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.096,
+       "ic": [
+        0.064,
+        0.136
+       ],
+       "ic_abs": [
+        0.064,
+        0.136
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.004,
+       "ic": [
+        -0.075,
+        0.064
+       ],
+       "ic_abs": [
+        0.0,
+        0.076
+       ]
+      },
+      "cos_12": {
+       "valor": -0.115,
+       "ic": [
+        -0.223,
+        -0.043
+       ],
+       "ic_abs": [
+        0.043,
+        0.223
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 23,
+      "r": {
+       "valor": 1.02,
+       "ic": [
+        0.904,
+        1.145
+       ]
+      },
+      "o": {
+       "valor": 0.861,
+       "ic": [
+        0.82,
+        0.935
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.116,
+       "ic": [
+        0.082,
+        0.162
+       ],
+       "ic_abs": [
+        0.082,
+        0.162
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.022,
+       "ic": [
+        -0.053,
+        0.089
+       ],
+       "ic_abs": [
+        0.0,
+        0.089
+       ]
+      },
+      "cos_12": {
+       "valor": -0.111,
+       "ic": [
+        -0.23,
+        -0.037
+       ],
+       "ic_abs": [
+        0.037,
+        0.23
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 24,
+      "r": {
+       "valor": 1.014,
+       "ic": [
+        0.897,
+        1.132
+       ]
+      },
+      "o": {
+       "valor": 0.86,
+       "ic": [
+        0.816,
+        0.924
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.157,
+       "ic": [
+        0.102,
+        0.213
+       ],
+       "ic_abs": [
+        0.102,
+        0.213
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.024,
+       "ic": [
+        -0.066,
+        0.093
+       ],
+       "ic_abs": [
+        0.0,
+        0.093
+       ]
+      },
+      "cos_12": {
+       "valor": -0.093,
+       "ic": [
+        -0.2,
+        -0.008
+       ],
+       "ic_abs": [
+        0.01,
+        0.2
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 25,
+      "r": {
+       "valor": 0.983,
+       "ic": [
+        0.86,
+        1.111
+       ]
+      },
+      "o": {
+       "valor": 0.845,
+       "ic": [
+        0.796,
+        0.922
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.153,
+       "ic": [
+        0.088,
+        0.227
+       ],
+       "ic_abs": [
+        0.088,
+        0.227
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.007,
+       "ic": [
+        -0.113,
+        0.066
+       ],
+       "ic_abs": [
+        0.0,
+        0.113
+       ]
+      },
+      "cos_12": {
+       "valor": -0.06,
+       "ic": [
+        -0.228,
+        0.057
+       ],
+       "ic_abs": [
+        0.0,
+        0.228
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 26,
+      "r": {
+       "valor": 0.988,
+       "ic": [
+        0.803,
+        1.144
+       ]
+      },
+      "o": {
+       "valor": 0.717,
+       "ic": [
+        0.651,
+        0.835
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.15,
+       "ic": [
+        -0.017,
+        0.346
+       ],
+       "ic_abs": [
+        0.003,
+        0.346
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.135,
+       "ic": [
+        -0.276,
+        -0.02
+       ],
+       "ic_abs": [
+        0.02,
+        0.276
+       ]
+      },
+      "cos_12": {
+       "valor": 0.038,
+       "ic": [
+        -0.256,
+        0.254
+       ],
+       "ic_abs": [
+        0.0,
+        0.272
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     }
+    ],
+    "H6_sombra": false,
+    "H6linha_solido": false
+   },
+   "corporal": {
+    "pares": [
+     [
+      "frente",
+      "trás"
+     ],
+     [
+      "esquerda",
+      "direita"
+     ],
+     [
+      "cima",
+      "baixo"
+     ]
+    ],
+    "camadas": [
+     {
+      "camada": 0,
+      "r": {
+       "valor": 1.147,
+       "ic": [
+        1.147,
+        1.147
+       ]
+      },
+      "o": {
+       "valor": 0.792,
+       "ic": [
+        0.792,
+        0.792
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.105,
+       "ic": [
+        0.105,
+        0.105
+       ],
+       "ic_abs": [
+        0.105,
+        0.105
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.014,
+       "ic": [
+        0.014,
+        0.014
+       ],
+       "ic_abs": [
+        0.014,
+        0.014
+       ]
+      },
+      "cos_12": {
+       "valor": 0.006,
+       "ic": [
+        0.006,
+        0.006
+       ],
+       "ic_abs": [
+        0.006,
+        0.006
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 1,
+      "r": {
+       "valor": 1.129,
+       "ic": [
+        1.123,
+        1.136
+       ]
+      },
+      "o": {
+       "valor": 0.8,
+       "ic": [
+        0.799,
+        0.802
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.052,
+       "ic": [
+        0.047,
+        0.057
+       ],
+       "ic_abs": [
+        0.047,
+        0.057
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.002,
+       "ic": [
+        -0.001,
+        0.005
+       ],
+       "ic_abs": [
+        0.0,
+        0.005
+       ]
+      },
+      "cos_12": {
+       "valor": 0.01,
+       "ic": [
+        0.006,
+        0.014
+       ],
+       "ic_abs": [
+        0.006,
+        0.014
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 2,
+      "r": {
+       "valor": 1.144,
+       "ic": [
+        1.135,
+        1.156
+       ]
+      },
+      "o": {
+       "valor": 0.791,
+       "ic": [
+        0.789,
+        0.793
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.032,
+       "ic": [
+        0.028,
+        0.035
+       ],
+       "ic_abs": [
+        0.028,
+        0.035
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.004,
+       "ic": [
+        -0.007,
+        -0.0
+       ],
+       "ic_abs": [
+        0.0,
+        0.007
+       ]
+      },
+      "cos_12": {
+       "valor": 0.003,
+       "ic": [
+        -0.002,
+        0.008
+       ],
+       "ic_abs": [
+        0.0,
+        0.008
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 3,
+      "r": {
+       "valor": 1.12,
+       "ic": [
+        1.099,
+        1.142
+       ]
+      },
+      "o": {
+       "valor": 0.823,
+       "ic": [
+        0.817,
+        0.829
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.061,
+       "ic": [
+        0.05,
+        0.071
+       ],
+       "ic_abs": [
+        0.05,
+        0.071
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.04,
+       "ic": [
+        -0.048,
+        -0.031
+       ],
+       "ic_abs": [
+        0.031,
+        0.048
+       ]
+      },
+      "cos_12": {
+       "valor": -0.011,
+       "ic": [
+        -0.02,
+        -0.001
+       ],
+       "ic_abs": [
+        0.002,
+        0.02
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 4,
+      "r": {
+       "valor": 1.067,
+       "ic": [
+        1.043,
+        1.104
+       ]
+      },
+      "o": {
+       "valor": 0.838,
+       "ic": [
+        0.828,
+        0.848
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.038,
+       "ic": [
+        0.026,
+        0.051
+       ],
+       "ic_abs": [
+        0.026,
+        0.051
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.029,
+       "ic": [
+        -0.039,
+        -0.017
+       ],
+       "ic_abs": [
+        0.017,
+        0.039
+       ]
+      },
+      "cos_12": {
+       "valor": -0.032,
+       "ic": [
+        -0.043,
+        -0.021
+       ],
+       "ic_abs": [
+        0.021,
+        0.043
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 5,
+      "r": {
+       "valor": 1.151,
+       "ic": [
+        1.119,
+        1.19
+       ]
+      },
+      "o": {
+       "valor": 0.781,
+       "ic": [
+        0.762,
+        0.798
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.081,
+       "ic": [
+        0.064,
+        0.098
+       ],
+       "ic_abs": [
+        0.064,
+        0.098
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.093,
+       "ic": [
+        -0.103,
+        -0.081
+       ],
+       "ic_abs": [
+        0.081,
+        0.103
+       ]
+      },
+      "cos_12": {
+       "valor": -0.024,
+       "ic": [
+        -0.038,
+        -0.009
+       ],
+       "ic_abs": [
+        0.009,
+        0.038
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 6,
+      "r": {
+       "valor": 1.134,
+       "ic": [
+        1.103,
+        1.172
+       ]
+      },
+      "o": {
+       "valor": 0.787,
+       "ic": [
+        0.767,
+        0.807
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.076,
+       "ic": [
+        0.056,
+        0.099
+       ],
+       "ic_abs": [
+        0.056,
+        0.099
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.08,
+       "ic": [
+        -0.092,
+        -0.062
+       ],
+       "ic_abs": [
+        0.062,
+        0.092
+       ]
+      },
+      "cos_12": {
+       "valor": -0.016,
+       "ic": [
+        -0.033,
+        0.005
+       ],
+       "ic_abs": [
+        0.0,
+        0.033
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 1.136
+     },
+     {
+      "camada": 7,
+      "r": {
+       "valor": 1.117,
+       "ic": [
+        1.08,
+        1.165
+       ]
+      },
+      "o": {
+       "valor": 0.799,
+       "ic": [
+        0.781,
+        0.818
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.071,
+       "ic": [
+        0.047,
+        0.094
+       ],
+       "ic_abs": [
+        0.047,
+        0.094
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.065,
+       "ic": [
+        -0.088,
+        -0.04
+       ],
+       "ic_abs": [
+        0.04,
+        0.088
+       ]
+      },
+      "cos_12": {
+       "valor": -0.012,
+       "ic": [
+        -0.033,
+        0.015
+       ],
+       "ic_abs": [
+        0.0,
+        0.033
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 8,
+      "r": {
+       "valor": 1.136,
+       "ic": [
+        1.098,
+        1.191
+       ]
+      },
+      "o": {
+       "valor": 0.804,
+       "ic": [
+        0.789,
+        0.821
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.077,
+       "ic": [
+        0.05,
+        0.101
+       ],
+       "ic_abs": [
+        0.05,
+        0.101
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.082,
+       "ic": [
+        -0.103,
+        -0.052
+       ],
+       "ic_abs": [
+        0.052,
+        0.103
+       ]
+      },
+      "cos_12": {
+       "valor": 0.015,
+       "ic": [
+        -0.008,
+        0.045
+       ],
+       "ic_abs": [
+        0.0,
+        0.045
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 9,
+      "r": {
+       "valor": 1.126,
+       "ic": [
+        1.075,
+        1.185
+       ]
+      },
+      "o": {
+       "valor": 0.788,
+       "ic": [
+        0.773,
+        0.812
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.074,
+       "ic": [
+        0.04,
+        0.103
+       ],
+       "ic_abs": [
+        0.04,
+        0.103
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.086,
+       "ic": [
+        -0.116,
+        -0.046
+       ],
+       "ic_abs": [
+        0.046,
+        0.116
+       ]
+      },
+      "cos_12": {
+       "valor": 0.035,
+       "ic": [
+        0.009,
+        0.07
+       ],
+       "ic_abs": [
+        0.009,
+        0.07
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 10,
+      "r": {
+       "valor": 1.133,
+       "ic": [
+        1.087,
+        1.198
+       ]
+      },
+      "o": {
+       "valor": 0.772,
+       "ic": [
+        0.753,
+        0.799
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.084,
+       "ic": [
+        0.04,
+        0.13
+       ],
+       "ic_abs": [
+        0.04,
+        0.13
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.096,
+       "ic": [
+        -0.133,
+        -0.029
+       ],
+       "ic_abs": [
+        0.029,
+        0.133
+       ]
+      },
+      "cos_12": {
+       "valor": 0.047,
+       "ic": [
+        0.017,
+        0.085
+       ],
+       "ic_abs": [
+        0.017,
+        0.085
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 11,
+      "r": {
+       "valor": 1.124,
+       "ic": [
+        1.065,
+        1.192
+       ]
+      },
+      "o": {
+       "valor": 0.783,
+       "ic": [
+        0.758,
+        0.81
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.099,
+       "ic": [
+        0.051,
+        0.148
+       ],
+       "ic_abs": [
+        0.051,
+        0.148
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.111,
+       "ic": [
+        -0.153,
+        -0.015
+       ],
+       "ic_abs": [
+        0.015,
+        0.153
+       ]
+      },
+      "cos_12": {
+       "valor": 0.045,
+       "ic": [
+        0.01,
+        0.09
+       ],
+       "ic_abs": [
+        0.01,
+        0.09
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 12,
+      "r": {
+       "valor": 1.074,
+       "ic": [
+        1.014,
+        1.157
+       ]
+      },
+      "o": {
+       "valor": 0.788,
+       "ic": [
+        0.746,
+        0.83
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.117,
+       "ic": [
+        0.053,
+        0.198
+       ],
+       "ic_abs": [
+        0.053,
+        0.198
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.086,
+       "ic": [
+        -0.164,
+        0.065
+       ],
+       "ic_abs": [
+        0.001,
+        0.164
+       ]
+      },
+      "cos_12": {
+       "valor": 0.08,
+       "ic": [
+        0.021,
+        0.163
+       ],
+       "ic_abs": [
+        0.021,
+        0.163
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 13,
+      "r": {
+       "valor": 1.083,
+       "ic": [
+        1.024,
+        1.164
+       ]
+      },
+      "o": {
+       "valor": 0.795,
+       "ic": [
+        0.765,
+        0.835
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.13,
+       "ic": [
+        0.063,
+        0.2
+       ],
+       "ic_abs": [
+        0.063,
+        0.2
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.071,
+       "ic": [
+        -0.134,
+        0.056
+       ],
+       "ic_abs": [
+        0.001,
+        0.134
+       ]
+      },
+      "cos_12": {
+       "valor": 0.041,
+       "ic": [
+        -0.007,
+        0.116
+       ],
+       "ic_abs": [
+        0.001,
+        0.116
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 1.08
+     },
+     {
+      "camada": 14,
+      "r": {
+       "valor": 1.064,
+       "ic": [
+        1.015,
+        1.148
+       ]
+      },
+      "o": {
+       "valor": 0.777,
+       "ic": [
+        0.743,
+        0.816
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.138,
+       "ic": [
+        0.072,
+        0.207
+       ],
+       "ic_abs": [
+        0.072,
+        0.207
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.077,
+       "ic": [
+        -0.143,
+        0.053
+       ],
+       "ic_abs": [
+        0.002,
+        0.143
+       ]
+      },
+      "cos_12": {
+       "valor": 0.054,
+       "ic": [
+        0.006,
+        0.127
+       ],
+       "ic_abs": [
+        0.006,
+        0.127
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 15,
+      "r": {
+       "valor": 1.084,
+       "ic": [
+        1.021,
+        1.174
+       ]
+      },
+      "o": {
+       "valor": 0.792,
+       "ic": [
+        0.763,
+        0.826
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.142,
+       "ic": [
+        0.082,
+        0.197
+       ],
+       "ic_abs": [
+        0.082,
+        0.197
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.087,
+       "ic": [
+        -0.133,
+        0.017
+       ],
+       "ic_abs": [
+        0.008,
+        0.133
+       ]
+      },
+      "cos_12": {
+       "valor": 0.03,
+       "ic": [
+        -0.015,
+        0.097
+       ],
+       "ic_abs": [
+        0.0,
+        0.097
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 16,
+      "r": {
+       "valor": 1.033,
+       "ic": [
+        0.98,
+        1.106
+       ]
+      },
+      "o": {
+       "valor": 0.804,
+       "ic": [
+        0.769,
+        0.837
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.101,
+       "ic": [
+        0.046,
+        0.152
+       ],
+       "ic_abs": [
+        0.046,
+        0.152
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.055,
+       "ic": [
+        -0.11,
+        0.03
+       ],
+       "ic_abs": [
+        0.002,
+        0.11
+       ]
+      },
+      "cos_12": {
+       "valor": 0.047,
+       "ic": [
+        0.01,
+        0.097
+       ],
+       "ic_abs": [
+        0.01,
+        0.097
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 17,
+      "r": {
+       "valor": 1.052,
+       "ic": [
+        0.973,
+        1.143
+       ]
+      },
+      "o": {
+       "valor": 0.806,
+       "ic": [
+        0.774,
+        0.838
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.088,
+       "ic": [
+        0.04,
+        0.127
+       ],
+       "ic_abs": [
+        0.04,
+        0.127
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.057,
+       "ic": [
+        -0.103,
+        0.02
+       ],
+       "ic_abs": [
+        0.002,
+        0.103
+       ]
+      },
+      "cos_12": {
+       "valor": 0.004,
+       "ic": [
+        -0.037,
+        0.058
+       ],
+       "ic_abs": [
+        0.0,
+        0.058
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 18,
+      "r": {
+       "valor": 1.057,
+       "ic": [
+        0.967,
+        1.161
+       ]
+      },
+      "o": {
+       "valor": 0.76,
+       "ic": [
+        0.739,
+        0.788
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.073,
+       "ic": [
+        0.018,
+        0.12
+       ],
+       "ic_abs": [
+        0.018,
+        0.12
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.04,
+       "ic": [
+        -0.077,
+        0.012
+       ],
+       "ic_abs": [
+        0.001,
+        0.077
+       ]
+      },
+      "cos_12": {
+       "valor": -0.017,
+       "ic": [
+        -0.051,
+        0.039
+       ],
+       "ic_abs": [
+        0.0,
+        0.053
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 19,
+      "r": {
+       "valor": 1.162,
+       "ic": [
+        1.055,
+        1.295
+       ]
+      },
+      "o": {
+       "valor": 0.774,
+       "ic": [
+        0.753,
+        0.801
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.07,
+       "ic": [
+        0.023,
+        0.113
+       ],
+       "ic_abs": [
+        0.023,
+        0.113
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.075,
+       "ic": [
+        -0.112,
+        -0.018
+       ],
+       "ic_abs": [
+        0.018,
+        0.112
+       ]
+      },
+      "cos_12": {
+       "valor": -0.014,
+       "ic": [
+        -0.05,
+        0.051
+       ],
+       "ic_abs": [
+        0.0,
+        0.054
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 20,
+      "r": {
+       "valor": 1.338,
+       "ic": [
+        1.166,
+        1.496
+       ]
+      },
+      "o": {
+       "valor": 0.702,
+       "ic": [
+        0.675,
+        0.737
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.056,
+       "ic": [
+        0.008,
+        0.107
+       ],
+       "ic_abs": [
+        0.008,
+        0.107
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.063,
+       "ic": [
+        -0.099,
+        -0.002
+       ],
+       "ic_abs": [
+        0.008,
+        0.099
+       ]
+      },
+      "cos_12": {
+       "valor": -0.016,
+       "ic": [
+        -0.055,
+        0.038
+       ],
+       "ic_abs": [
+        0.0,
+        0.056
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 1.327
+     },
+     {
+      "camada": 21,
+      "r": {
+       "valor": 1.334,
+       "ic": [
+        1.156,
+        1.512
+       ]
+      },
+      "o": {
+       "valor": 0.719,
+       "ic": [
+        0.689,
+        0.757
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.07,
+       "ic": [
+        0.015,
+        0.128
+       ],
+       "ic_abs": [
+        0.015,
+        0.128
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.055,
+       "ic": [
+        -0.093,
+        0.003
+       ],
+       "ic_abs": [
+        0.005,
+        0.093
+       ]
+      },
+      "cos_12": {
+       "valor": -0.034,
+       "ic": [
+        -0.078,
+        0.022
+       ],
+       "ic_abs": [
+        0.001,
+        0.078
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 22,
+      "r": {
+       "valor": 1.327,
+       "ic": [
+        1.136,
+        1.536
+       ]
+      },
+      "o": {
+       "valor": 0.739,
+       "ic": [
+        0.702,
+        0.78
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.07,
+       "ic": [
+        0.002,
+        0.134
+       ],
+       "ic_abs": [
+        0.005,
+        0.134
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.063,
+       "ic": [
+        -0.109,
+        -0.006
+       ],
+       "ic_abs": [
+        0.01,
+        0.109
+       ]
+      },
+      "cos_12": {
+       "valor": 0.005,
+       "ic": [
+        -0.041,
+        0.056
+       ],
+       "ic_abs": [
+        0.0,
+        0.059
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 23,
+      "r": {
+       "valor": 1.322,
+       "ic": [
+        1.1,
+        1.549
+       ]
+      },
+      "o": {
+       "valor": 0.747,
+       "ic": [
+        0.711,
+        0.789
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.067,
+       "ic": [
+        -0.01,
+        0.133
+       ],
+       "ic_abs": [
+        0.003,
+        0.133
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.069,
+       "ic": [
+        -0.119,
+        -0.003
+       ],
+       "ic_abs": [
+        0.008,
+        0.119
+       ]
+      },
+      "cos_12": {
+       "valor": 0.015,
+       "ic": [
+        -0.028,
+        0.063
+       ],
+       "ic_abs": [
+        0.0,
+        0.063
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 24,
+      "r": {
+       "valor": 1.318,
+       "ic": [
+        1.075,
+        1.589
+       ]
+      },
+      "o": {
+       "valor": 0.752,
+       "ic": [
+        0.718,
+        0.794
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.082,
+       "ic": [
+        0.001,
+        0.148
+       ],
+       "ic_abs": [
+        0.008,
+        0.148
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.076,
+       "ic": [
+        -0.123,
+        -0.013
+       ],
+       "ic_abs": [
+        0.013,
+        0.123
+       ]
+      },
+      "cos_12": {
+       "valor": -0.008,
+       "ic": [
+        -0.057,
+        0.049
+       ],
+       "ic_abs": [
+        0.0,
+        0.058
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 25,
+      "r": {
+       "valor": 1.367,
+       "ic": [
+        1.118,
+        1.636
+       ]
+      },
+      "o": {
+       "valor": 0.745,
+       "ic": [
+        0.705,
+        0.795
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.108,
+       "ic": [
+        0.019,
+        0.178
+       ],
+       "ic_abs": [
+        0.019,
+        0.178
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.095,
+       "ic": [
+        -0.139,
+        -0.035
+       ],
+       "ic_abs": [
+        0.035,
+        0.139
+       ]
+      },
+      "cos_12": {
+       "valor": 0.017,
+       "ic": [
+        -0.037,
+        0.075
+       ],
+       "ic_abs": [
+        0.0,
+        0.075
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 26,
+      "r": {
+       "valor": 1.532,
+       "ic": [
+        1.224,
+        1.845
+       ]
+      },
+      "o": {
+       "valor": 0.695,
+       "ic": [
+        0.656,
+        0.745
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.136,
+       "ic": [
+        0.012,
+        0.241
+       ],
+       "ic_abs": [
+        0.013,
+        0.241
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.12,
+       "ic": [
+        -0.23,
+        0.028
+       ],
+       "ic_abs": [
+        0.002,
+        0.23
+       ]
+      },
+      "cos_12": {
+       "valor": -0.039,
+       "ic": [
+        -0.115,
+        0.05
+       ],
+       "ic_abs": [
+        0.0,
+        0.115
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     }
+    ],
+    "H6_sombra": false,
+    "H6linha_solido": false
+   },
+   "corporal_menos_cardeal": [
+    {
+     "camada": 6,
+     "r_corporal_menos_cardeal": 0.092,
+     "ic": [
+      0.058,
+      0.129
+     ]
+    },
+    {
+     "camada": 13,
+     "r_corporal_menos_cardeal": 0.073,
+     "ic": [
+      -0.007,
+      0.159
+     ]
+    },
+    {
+     "camada": 20,
+     "r_corporal_menos_cardeal": 0.252,
+     "ic": [
+      0.151,
+      0.356
+     ]
+    }
+   ],
+   "opostos_exploratorio": [
+    {
+     "camada": 0,
+     "opostos": {
+      "quente–frio": 95.253,
+      "claro–escuro": 114.641,
+      "cheio–vazio": 93.891,
+      "rápido–lento": 92.373,
+      "alto–baixo": 97.199,
+      "novo–velho": 103.773
+     },
+     "cardeal": {
+      "norte–sul": 96.439,
+      "leste–oeste": 82.332,
+      "cima–baixo": 98.942
+     }
+    },
+    {
+     "camada": 1,
+     "opostos": {
+      "quente–frio": 89.965,
+      "claro–escuro": 101.646,
+      "cheio–vazio": 91.446,
+      "rápido–lento": 89.107,
+      "alto–baixo": 87.588,
+      "novo–velho": 93.219
+     },
+     "cardeal": {
+      "norte–sul": 96.111,
+      "leste–oeste": 79.554,
+      "cima–baixo": 92.722
+     }
+    },
+    {
+     "camada": 2,
+     "opostos": {
+      "quente–frio": 82.74,
+      "claro–escuro": 92.922,
+      "cheio–vazio": 83.597,
+      "rápido–lento": 82.31,
+      "alto–baixo": 83.132,
+      "novo–velho": 86.312
+     },
+     "cardeal": {
+      "norte–sul": 94.144,
+      "leste–oeste": 75.349,
+      "cima–baixo": 86.131
+     }
+    },
+    {
+     "camada": 3,
+     "opostos": {
+      "quente–frio": 79.259,
+      "claro–escuro": 80.845,
+      "cheio–vazio": 79.565,
+      "rápido–lento": 77.514,
+      "alto–baixo": 74.673,
+      "novo–velho": 83.179
+     },
+     "cardeal": {
+      "norte–sul": 91.397,
+      "leste–oeste": 75.186,
+      "cima–baixo": 80.219
+     }
+    },
+    {
+     "camada": 4,
+     "opostos": {
+      "quente–frio": 72.325,
+      "claro–escuro": 75.201,
+      "cheio–vazio": 72.809,
+      "rápido–lento": 66.682,
+      "alto–baixo": 65.566,
+      "novo–velho": 74.067
+     },
+     "cardeal": {
+      "norte–sul": 79.476,
+      "leste–oeste": 66.242,
+      "cima–baixo": 70.685
+     }
+    },
+    {
+     "camada": 5,
+     "opostos": {
+      "quente–frio": 69.987,
+      "claro–escuro": 74.093,
+      "cheio–vazio": 71.096,
+      "rápido–lento": 70.589,
+      "alto–baixo": 59.774,
+      "novo–velho": 68.597
+     },
+     "cardeal": {
+      "norte–sul": 71.882,
+      "leste–oeste": 61.967,
+      "cima–baixo": 71.204
+     }
+    },
+    {
+     "camada": 6,
+     "opostos": {
+      "quente–frio": 67.046,
+      "claro–escuro": 69.47,
+      "cheio–vazio": 66.939,
+      "rápido–lento": 66.288,
+      "alto–baixo": 55.524,
+      "novo–velho": 65.052
+     },
+     "cardeal": {
+      "norte–sul": 69.159,
+      "leste–oeste": 58.932,
+      "cima–baixo": 66.743
+     }
+    },
+    {
+     "camada": 7,
+     "opostos": {
+      "quente–frio": 68.357,
+      "claro–escuro": 73.345,
+      "cheio–vazio": 69.587,
+      "rápido–lento": 67.039,
+      "alto–baixo": 54.653,
+      "novo–velho": 66.401
+     },
+     "cardeal": {
+      "norte–sul": 69.396,
+      "leste–oeste": 60.944,
+      "cima–baixo": 66.88
+     }
+    },
+    {
+     "camada": 8,
+     "opostos": {
+      "quente–frio": 67.605,
+      "claro–escuro": 73.589,
+      "cheio–vazio": 70.321,
+      "rápido–lento": 68.997,
+      "alto–baixo": 56.777,
+      "novo–velho": 68.61
+     },
+     "cardeal": {
+      "norte–sul": 67.862,
+      "leste–oeste": 60.031,
+      "cima–baixo": 66.45
+     }
+    },
+    {
+     "camada": 9,
+     "opostos": {
+      "quente–frio": 70.04,
+      "claro–escuro": 76.493,
+      "cheio–vazio": 71.367,
+      "rápido–lento": 69.201,
+      "alto–baixo": 57.039,
+      "novo–velho": 70.839
+     },
+     "cardeal": {
+      "norte–sul": 67.188,
+      "leste–oeste": 61.35,
+      "cima–baixo": 65.738
+     }
+    },
+    {
+     "camada": 10,
+     "opostos": {
+      "quente–frio": 69.625,
+      "claro–escuro": 80.723,
+      "cheio–vazio": 74.505,
+      "rápido–lento": 70.584,
+      "alto–baixo": 57.664,
+      "novo–velho": 72.289
+     },
+     "cardeal": {
+      "norte–sul": 68.062,
+      "leste–oeste": 61.34,
+      "cima–baixo": 66.609
+     }
+    },
+    {
+     "camada": 11,
+     "opostos": {
+      "quente–frio": 70.075,
+      "claro–escuro": 81.056,
+      "cheio–vazio": 80.548,
+      "rápido–lento": 70.971,
+      "alto–baixo": 58.677,
+      "novo–velho": 72.391
+     },
+     "cardeal": {
+      "norte–sul": 68.246,
+      "leste–oeste": 62.561,
+      "cima–baixo": 68.025
+     }
+    },
+    {
+     "camada": 12,
+     "opostos": {
+      "quente–frio": 72.099,
+      "claro–escuro": 82.144,
+      "cheio–vazio": 83.331,
+      "rápido–lento": 72.394,
+      "alto–baixo": 58.25,
+      "novo–velho": 74.093
+     },
+     "cardeal": {
+      "norte–sul": 69.002,
+      "leste–oeste": 67.261,
+      "cima–baixo": 67.659
+     }
+    },
+    {
+     "camada": 13,
+     "opostos": {
+      "quente–frio": 70.405,
+      "claro–escuro": 82.097,
+      "cheio–vazio": 81.798,
+      "rápido–lento": 71.25,
+      "alto–baixo": 59.4,
+      "novo–velho": 73.424
+     },
+     "cardeal": {
+      "norte–sul": 69.792,
+      "leste–oeste": 64.689,
+      "cima–baixo": 67.918
+     }
+    },
+    {
+     "camada": 14,
+     "opostos": {
+      "quente–frio": 72.767,
+      "claro–escuro": 87.007,
+      "cheio–vazio": 86.382,
+      "rápido–lento": 76.496,
+      "alto–baixo": 62.487,
+      "novo–velho": 78.4
+     },
+     "cardeal": {
+      "norte–sul": 72.494,
+      "leste–oeste": 66.317,
+      "cima–baixo": 70.523
+     }
+    },
+    {
+     "camada": 15,
+     "opostos": {
+      "quente–frio": 78.57,
+      "claro–escuro": 93.151,
+      "cheio–vazio": 93.342,
+      "rápido–lento": 80.841,
+      "alto–baixo": 67.639,
+      "novo–velho": 90.842
+     },
+     "cardeal": {
+      "norte–sul": 83.101,
+      "leste–oeste": 69.651,
+      "cima–baixo": 78.602
+     }
+    },
+    {
+     "camada": 16,
+     "opostos": {
+      "quente–frio": 93.063,
+      "claro–escuro": 107.284,
+      "cheio–vazio": 109.622,
+      "rápido–lento": 92.936,
+      "alto–baixo": 78.591,
+      "novo–velho": 101.804
+     },
+     "cardeal": {
+      "norte–sul": 95.722,
+      "leste–oeste": 77.89,
+      "cima–baixo": 89.952
+     }
+    },
+    {
+     "camada": 17,
+     "opostos": {
+      "quente–frio": 103.775,
+      "claro–escuro": 118.762,
+      "cheio–vazio": 126.434,
+      "rápido–lento": 100.336,
+      "alto–baixo": 85.989,
+      "novo–velho": 114.566
+     },
+     "cardeal": {
+      "norte–sul": 107.049,
+      "leste–oeste": 87.204,
+      "cima–baixo": 104.996
+     }
+    },
+    {
+     "camada": 18,
+     "opostos": {
+      "quente–frio": 112.437,
+      "claro–escuro": 122.979,
+      "cheio–vazio": 139.344,
+      "rápido–lento": 104.933,
+      "alto–baixo": 100.369,
+      "novo–velho": 126.554
+     },
+     "cardeal": {
+      "norte–sul": 132.093,
+      "leste–oeste": 92.668,
+      "cima–baixo": 109.832
+     }
+    },
+    {
+     "camada": 19,
+     "opostos": {
+      "quente–frio": 119.481,
+      "claro–escuro": 146.205,
+      "cheio–vazio": 146.781,
+      "rápido–lento": 111.494,
+      "alto–baixo": 111.725,
+      "novo–velho": 149.01
+     },
+     "cardeal": {
+      "norte–sul": 161.727,
+      "leste–oeste": 98.81,
+      "cima–baixo": 130.924
+     }
+    },
+    {
+     "camada": 20,
+     "opostos": {
+      "quente–frio": 131.257,
+      "claro–escuro": 152.893,
+      "cheio–vazio": 154.427,
+      "rápido–lento": 124.235,
+      "alto–baixo": 126.013,
+      "novo–velho": 160.094
+     },
+     "cardeal": {
+      "norte–sul": 184.436,
+      "leste–oeste": 107.164,
+      "cima–baixo": 158.375
+     }
+    },
+    {
+     "camada": 21,
+     "opostos": {
+      "quente–frio": 145.995,
+      "claro–escuro": 165.102,
+      "cheio–vazio": 169.428,
+      "rápido–lento": 132.634,
+      "alto–baixo": 143.576,
+      "novo–velho": 174.608
+     },
+     "cardeal": {
+      "norte–sul": 212.443,
+      "leste–oeste": 109.956,
+      "cima–baixo": 175.38
+     }
+    },
+    {
+     "camada": 22,
+     "opostos": {
+      "quente–frio": 158.966,
+      "claro–escuro": 181.363,
+      "cheio–vazio": 184.748,
+      "rápido–lento": 144.922,
+      "alto–baixo": 164.218,
+      "novo–velho": 194.693
+     },
+     "cardeal": {
+      "norte–sul": 253.668,
+      "leste–oeste": 121.967,
+      "cima–baixo": 194.966
+     }
+    },
+    {
+     "camada": 23,
+     "opostos": {
+      "quente–frio": 181.024,
+      "claro–escuro": 197.087,
+      "cheio–vazio": 209.67,
+      "rápido–lento": 154.194,
+      "alto–baixo": 177.195,
+      "novo–velho": 214.927
+     },
+     "cardeal": {
+      "norte–sul": 290.697,
+      "leste–oeste": 132.518,
+      "cima–baixo": 215.922
+     }
+    },
+    {
+     "camada": 24,
+     "opostos": {
+      "quente–frio": 206.28,
+      "claro–escuro": 210.759,
+      "cheio–vazio": 224.905,
+      "rápido–lento": 167.06,
+      "alto–baixo": 195.457,
+      "novo–velho": 236.093
+     },
+     "cardeal": {
+      "norte–sul": 331.12,
+      "leste–oeste": 145.27,
+      "cima–baixo": 241.452
+     }
+    },
+    {
+     "camada": 25,
+     "opostos": {
+      "quente–frio": 226.68,
+      "claro–escuro": 223.478,
+      "cheio–vazio": 238.784,
+      "rápido–lento": 174.821,
+      "alto–baixo": 215.661,
+      "novo–velho": 260.995
+     },
+     "cardeal": {
+      "norte–sul": 384.353,
+      "leste–oeste": 154.327,
+      "cima–baixo": 264.657
+     }
+    },
+    {
+     "camada": 26,
+     "opostos": {
+      "quente–frio": 78.787,
+      "claro–escuro": 72.344,
+      "cheio–vazio": 80.576,
+      "rápido–lento": 66.757,
+      "alto–baixo": 80.784,
+      "novo–velho": 90.709
+     },
+     "cardeal": {
+      "norte–sul": 130.216,
+      "leste–oeste": 54.138,
+      "cima–baixo": 91.056
+     }
+    }
+   ]
+  },
+  "en": {
+   "cardeal": {
+    "pares": [
+     [
+      "north",
+      "south"
+     ],
+     [
+      "east",
+      "west"
+     ],
+     [
+      "up",
+      "down"
+     ]
+    ],
+    "camadas": [
+     {
+      "camada": 0,
+      "r": {
+       "valor": 1.551,
+       "ic": [
+        1.551,
+        1.551
+       ]
+      },
+      "o": {
+       "valor": 0.796,
+       "ic": [
+        0.796,
+        0.796
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.087,
+       "ic": [
+        0.087,
+        0.087
+       ],
+       "ic_abs": [
+        0.087,
+        0.087
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.015,
+       "ic": [
+        0.015,
+        0.015
+       ],
+       "ic_abs": [
+        0.015,
+        0.015
+       ]
+      },
+      "cos_12": {
+       "valor": 0.054,
+       "ic": [
+        0.054,
+        0.054
+       ],
+       "ic_abs": [
+        0.054,
+        0.054
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 1,
+      "r": {
+       "valor": 1.182,
+       "ic": [
+        1.174,
+        1.193
+       ]
+      },
+      "o": {
+       "valor": 0.801,
+       "ic": [
+        0.8,
+        0.802
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.118,
+       "ic": [
+        0.115,
+        0.121
+       ],
+       "ic_abs": [
+        0.115,
+        0.121
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.031,
+       "ic": [
+        0.028,
+        0.033
+       ],
+       "ic_abs": [
+        0.028,
+        0.033
+       ]
+      },
+      "cos_12": {
+       "valor": 0.046,
+       "ic": [
+        0.043,
+        0.048
+       ],
+       "ic_abs": [
+        0.043,
+        0.048
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 2,
+      "r": {
+       "valor": 1.136,
+       "ic": [
+        1.123,
+        1.154
+       ]
+      },
+      "o": {
+       "valor": 0.814,
+       "ic": [
+        0.812,
+        0.816
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.126,
+       "ic": [
+        0.121,
+        0.13
+       ],
+       "ic_abs": [
+        0.121,
+        0.13
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.039,
+       "ic": [
+        0.03,
+        0.047
+       ],
+       "ic_abs": [
+        0.03,
+        0.047
+       ]
+      },
+      "cos_12": {
+       "valor": 0.038,
+       "ic": [
+        0.034,
+        0.043
+       ],
+       "ic_abs": [
+        0.034,
+        0.043
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 3,
+      "r": {
+       "valor": 1.011,
+       "ic": [
+        0.989,
+        1.054
+       ]
+      },
+      "o": {
+       "valor": 0.833,
+       "ic": [
+        0.829,
+        0.836
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.19,
+       "ic": [
+        0.177,
+        0.195
+       ],
+       "ic_abs": [
+        0.177,
+        0.195
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.028,
+       "ic": [
+        0.009,
+        0.044
+       ],
+       "ic_abs": [
+        0.009,
+        0.044
+       ]
+      },
+      "cos_12": {
+       "valor": 0.009,
+       "ic": [
+        0.003,
+        0.014
+       ],
+       "ic_abs": [
+        0.003,
+        0.014
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 4,
+      "r": {
+       "valor": 1.027,
+       "ic": [
+        1.008,
+        1.109
+       ]
+      },
+      "o": {
+       "valor": 0.833,
+       "ic": [
+        0.829,
+        0.837
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.191,
+       "ic": [
+        0.167,
+        0.199
+       ],
+       "ic_abs": [
+        0.167,
+        0.199
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.029,
+       "ic": [
+        0.01,
+        0.042
+       ],
+       "ic_abs": [
+        0.01,
+        0.042
+       ]
+      },
+      "cos_12": {
+       "valor": -0.002,
+       "ic": [
+        -0.011,
+        0.006
+       ],
+       "ic_abs": [
+        0.0,
+        0.011
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 5,
+      "r": {
+       "valor": 0.992,
+       "ic": [
+        0.968,
+        1.102
+       ]
+      },
+      "o": {
+       "valor": 0.804,
+       "ic": [
+        0.797,
+        0.812
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.212,
+       "ic": [
+        0.171,
+        0.229
+       ],
+       "ic_abs": [
+        0.171,
+        0.229
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.056,
+       "ic": [
+        0.039,
+        0.07
+       ],
+       "ic_abs": [
+        0.039,
+        0.07
+       ]
+      },
+      "cos_12": {
+       "valor": 0.015,
+       "ic": [
+        0.003,
+        0.027
+       ],
+       "ic_abs": [
+        0.003,
+        0.027
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 6,
+      "r": {
+       "valor": 1.0,
+       "ic": [
+        0.983,
+        1.11
+       ]
+      },
+      "o": {
+       "valor": 0.809,
+       "ic": [
+        0.801,
+        0.816
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.224,
+       "ic": [
+        0.18,
+        0.243
+       ],
+       "ic_abs": [
+        0.18,
+        0.243
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.038,
+       "ic": [
+        0.014,
+        0.055
+       ],
+       "ic_abs": [
+        0.014,
+        0.055
+       ]
+      },
+      "cos_12": {
+       "valor": 0.012,
+       "ic": [
+        0.0,
+        0.024
+       ],
+       "ic_abs": [
+        0.001,
+        0.024
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 0.999
+     },
+     {
+      "camada": 7,
+      "r": {
+       "valor": 1.003,
+       "ic": [
+        0.985,
+        1.118
+       ]
+      },
+      "o": {
+       "valor": 0.824,
+       "ic": [
+        0.816,
+        0.832
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.215,
+       "ic": [
+        0.165,
+        0.241
+       ],
+       "ic_abs": [
+        0.165,
+        0.241
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.044,
+       "ic": [
+        0.013,
+        0.066
+       ],
+       "ic_abs": [
+        0.013,
+        0.066
+       ]
+      },
+      "cos_12": {
+       "valor": 0.033,
+       "ic": [
+        0.018,
+        0.048
+       ],
+       "ic_abs": [
+        0.018,
+        0.048
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 8,
+      "r": {
+       "valor": 1.01,
+       "ic": [
+        0.99,
+        1.134
+       ]
+      },
+      "o": {
+       "valor": 0.833,
+       "ic": [
+        0.824,
+        0.843
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.244,
+       "ic": [
+        0.189,
+        0.272
+       ],
+       "ic_abs": [
+        0.189,
+        0.272
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.061,
+       "ic": [
+        0.033,
+        0.088
+       ],
+       "ic_abs": [
+        0.033,
+        0.088
+       ]
+      },
+      "cos_12": {
+       "valor": 0.02,
+       "ic": [
+        0.007,
+        0.034
+       ],
+       "ic_abs": [
+        0.007,
+        0.034
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 9,
+      "r": {
+       "valor": 1.011,
+       "ic": [
+        0.987,
+        1.145
+       ]
+      },
+      "o": {
+       "valor": 0.838,
+       "ic": [
+        0.828,
+        0.849
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.228,
+       "ic": [
+        0.161,
+        0.256
+       ],
+       "ic_abs": [
+        0.161,
+        0.256
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.063,
+       "ic": [
+        0.034,
+        0.086
+       ],
+       "ic_abs": [
+        0.034,
+        0.086
+       ]
+      },
+      "cos_12": {
+       "valor": 0.023,
+       "ic": [
+        0.005,
+        0.044
+       ],
+       "ic_abs": [
+        0.005,
+        0.044
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 10,
+      "r": {
+       "valor": 1.011,
+       "ic": [
+        0.994,
+        1.155
+       ]
+      },
+      "o": {
+       "valor": 0.841,
+       "ic": [
+        0.828,
+        0.852
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.23,
+       "ic": [
+        0.168,
+        0.258
+       ],
+       "ic_abs": [
+        0.168,
+        0.258
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.068,
+       "ic": [
+        0.032,
+        0.096
+       ],
+       "ic_abs": [
+        0.032,
+        0.096
+       ]
+      },
+      "cos_12": {
+       "valor": 0.031,
+       "ic": [
+        0.011,
+        0.06
+       ],
+       "ic_abs": [
+        0.011,
+        0.06
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 11,
+      "r": {
+       "valor": 1.016,
+       "ic": [
+        0.996,
+        1.188
+       ]
+      },
+      "o": {
+       "valor": 0.844,
+       "ic": [
+        0.833,
+        0.855
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.24,
+       "ic": [
+        0.162,
+        0.271
+       ],
+       "ic_abs": [
+        0.162,
+        0.271
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.07,
+       "ic": [
+        0.035,
+        0.099
+       ],
+       "ic_abs": [
+        0.035,
+        0.099
+       ]
+      },
+      "cos_12": {
+       "valor": 0.047,
+       "ic": [
+        0.023,
+        0.086
+       ],
+       "ic_abs": [
+        0.023,
+        0.086
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 12,
+      "r": {
+       "valor": 1.02,
+       "ic": [
+        1.005,
+        1.202
+       ]
+      },
+      "o": {
+       "valor": 0.846,
+       "ic": [
+        0.832,
+        0.859
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.237,
+       "ic": [
+        0.159,
+        0.272
+       ],
+       "ic_abs": [
+        0.159,
+        0.272
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.075,
+       "ic": [
+        0.042,
+        0.106
+       ],
+       "ic_abs": [
+        0.042,
+        0.106
+       ]
+      },
+      "cos_12": {
+       "valor": 0.052,
+       "ic": [
+        0.025,
+        0.089
+       ],
+       "ic_abs": [
+        0.025,
+        0.089
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 13,
+      "r": {
+       "valor": 1.029,
+       "ic": [
+        1.013,
+        1.213
+       ]
+      },
+      "o": {
+       "valor": 0.841,
+       "ic": [
+        0.827,
+        0.855
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.237,
+       "ic": [
+        0.159,
+        0.274
+       ],
+       "ic_abs": [
+        0.159,
+        0.274
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.07,
+       "ic": [
+        0.035,
+        0.095
+       ],
+       "ic_abs": [
+        0.035,
+        0.095
+       ]
+      },
+      "cos_12": {
+       "valor": 0.065,
+       "ic": [
+        0.039,
+        0.1
+       ],
+       "ic_abs": [
+        0.039,
+        0.1
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 1.034
+     },
+     {
+      "camada": 14,
+      "r": {
+       "valor": 1.054,
+       "ic": [
+        1.039,
+        1.245
+       ]
+      },
+      "o": {
+       "valor": 0.842,
+       "ic": [
+        0.828,
+        0.857
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.23,
+       "ic": [
+        0.147,
+        0.267
+       ],
+       "ic_abs": [
+        0.147,
+        0.267
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.083,
+       "ic": [
+        0.049,
+        0.112
+       ],
+       "ic_abs": [
+        0.049,
+        0.112
+       ]
+      },
+      "cos_12": {
+       "valor": 0.065,
+       "ic": [
+        0.034,
+        0.116
+       ],
+       "ic_abs": [
+        0.034,
+        0.116
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 15,
+      "r": {
+       "valor": 1.027,
+       "ic": [
+        1.009,
+        1.178
+       ]
+      },
+      "o": {
+       "valor": 0.835,
+       "ic": [
+        0.82,
+        0.849
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.207,
+       "ic": [
+        0.146,
+        0.235
+       ],
+       "ic_abs": [
+        0.146,
+        0.235
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.059,
+       "ic": [
+        0.033,
+        0.085
+       ],
+       "ic_abs": [
+        0.033,
+        0.085
+       ]
+      },
+      "cos_12": {
+       "valor": 0.052,
+       "ic": [
+        0.028,
+        0.089
+       ],
+       "ic_abs": [
+        0.028,
+        0.089
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 16,
+      "r": {
+       "valor": 1.384,
+       "ic": [
+        1.261,
+        1.532
+       ]
+      },
+      "o": {
+       "valor": 0.878,
+       "ic": [
+        0.847,
+        0.898
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.237,
+       "ic": [
+        0.203,
+        0.257
+       ],
+       "ic_abs": [
+        0.203,
+        0.257
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.045,
+       "ic": [
+        0.027,
+        0.069
+       ],
+       "ic_abs": [
+        0.027,
+        0.069
+       ]
+      },
+      "cos_12": {
+       "valor": 0.015,
+       "ic": [
+        -0.006,
+        0.052
+       ],
+       "ic_abs": [
+        0.0,
+        0.052
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 17,
+      "r": {
+       "valor": 1.49,
+       "ic": [
+        1.404,
+        1.624
+       ]
+      },
+      "o": {
+       "valor": 0.85,
+       "ic": [
+        0.818,
+        0.873
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.194,
+       "ic": [
+        0.165,
+        0.21
+       ],
+       "ic_abs": [
+        0.165,
+        0.21
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.017,
+       "ic": [
+        -0.005,
+        0.042
+       ],
+       "ic_abs": [
+        0.0,
+        0.042
+       ]
+      },
+      "cos_12": {
+       "valor": 0.017,
+       "ic": [
+        -0.005,
+        0.049
+       ],
+       "ic_abs": [
+        0.0,
+        0.049
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 18,
+      "r": {
+       "valor": 1.174,
+       "ic": [
+        1.097,
+        1.294
+       ]
+      },
+      "o": {
+       "valor": 0.697,
+       "ic": [
+        0.679,
+        0.713
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.133,
+       "ic": [
+        0.114,
+        0.147
+       ],
+       "ic_abs": [
+        0.114,
+        0.147
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.028,
+       "ic": [
+        0.018,
+        0.037
+       ],
+       "ic_abs": [
+        0.018,
+        0.037
+       ]
+      },
+      "cos_12": {
+       "valor": 0.068,
+       "ic": [
+        0.049,
+        0.086
+       ],
+       "ic_abs": [
+        0.049,
+        0.086
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 19,
+      "r": {
+       "valor": 1.189,
+       "ic": [
+        1.056,
+        1.356
+       ]
+      },
+      "o": {
+       "valor": 0.766,
+       "ic": [
+        0.75,
+        0.78
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.171,
+       "ic": [
+        0.153,
+        0.179
+       ],
+       "ic_abs": [
+        0.153,
+        0.179
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.009,
+       "ic": [
+        -0.001,
+        0.021
+       ],
+       "ic_abs": [
+        0.001,
+        0.021
+       ]
+      },
+      "cos_12": {
+       "valor": 0.076,
+       "ic": [
+        0.064,
+        0.09
+       ],
+       "ic_abs": [
+        0.064,
+        0.09
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 20,
+      "r": {
+       "valor": 1.056,
+       "ic": [
+        0.909,
+        1.217
+       ]
+      },
+      "o": {
+       "valor": 0.806,
+       "ic": [
+        0.787,
+        0.823
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.137,
+       "ic": [
+        0.123,
+        0.145
+       ],
+       "ic_abs": [
+        0.123,
+        0.145
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.006,
+       "ic": [
+        -0.002,
+        0.013
+       ],
+       "ic_abs": [
+        0.0,
+        0.013
+       ]
+      },
+      "cos_12": {
+       "valor": -0.083,
+       "ic": [
+        -0.095,
+        -0.066
+       ],
+       "ic_abs": [
+        0.066,
+        0.095
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 1.051
+     },
+     {
+      "camada": 21,
+      "r": {
+       "valor": 1.147,
+       "ic": [
+        0.968,
+        1.345
+       ]
+      },
+      "o": {
+       "valor": 0.75,
+       "ic": [
+        0.731,
+        0.767
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.12,
+       "ic": [
+        0.104,
+        0.133
+       ],
+       "ic_abs": [
+        0.104,
+        0.133
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.015,
+       "ic": [
+        -0.022,
+        -0.005
+       ],
+       "ic_abs": [
+        0.005,
+        0.022
+       ]
+      },
+      "cos_12": {
+       "valor": -0.057,
+       "ic": [
+        -0.067,
+        -0.041
+       ],
+       "ic_abs": [
+        0.041,
+        0.067
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 22,
+      "r": {
+       "valor": 1.188,
+       "ic": [
+        0.968,
+        1.421
+       ]
+      },
+      "o": {
+       "valor": 0.723,
+       "ic": [
+        0.704,
+        0.741
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.1,
+       "ic": [
+        0.086,
+        0.112
+       ],
+       "ic_abs": [
+        0.086,
+        0.112
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.009,
+       "ic": [
+        -0.018,
+        -0.001
+       ],
+       "ic_abs": [
+        0.001,
+        0.018
+       ]
+      },
+      "cos_12": {
+       "valor": -0.023,
+       "ic": [
+        -0.031,
+        -0.01
+       ],
+       "ic_abs": [
+        0.01,
+        0.031
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 23,
+      "r": {
+       "valor": 1.168,
+       "ic": [
+        0.961,
+        1.407
+       ]
+      },
+      "o": {
+       "valor": 0.704,
+       "ic": [
+        0.683,
+        0.724
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.072,
+       "ic": [
+        0.06,
+        0.082
+       ],
+       "ic_abs": [
+        0.06,
+        0.082
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.005,
+       "ic": [
+        -0.005,
+        0.012
+       ],
+       "ic_abs": [
+        0.0,
+        0.012
+       ]
+      },
+      "cos_12": {
+       "valor": 0.004,
+       "ic": [
+        -0.005,
+        0.018
+       ],
+       "ic_abs": [
+        0.0,
+        0.018
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 24,
+      "r": {
+       "valor": 1.178,
+       "ic": [
+        0.946,
+        1.428
+       ]
+      },
+      "o": {
+       "valor": 0.699,
+       "ic": [
+        0.679,
+        0.719
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.059,
+       "ic": [
+        0.047,
+        0.068
+       ],
+       "ic_abs": [
+        0.047,
+        0.068
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.003,
+       "ic": [
+        -0.013,
+        0.01
+       ],
+       "ic_abs": [
+        0.0,
+        0.014
+       ]
+      },
+      "cos_12": {
+       "valor": 0.016,
+       "ic": [
+        0.007,
+        0.029
+       ],
+       "ic_abs": [
+        0.007,
+        0.029
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 25,
+      "r": {
+       "valor": 1.274,
+       "ic": [
+        0.985,
+        1.59
+       ]
+      },
+      "o": {
+       "valor": 0.701,
+       "ic": [
+        0.678,
+        0.723
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.058,
+       "ic": [
+        0.045,
+        0.069
+       ],
+       "ic_abs": [
+        0.045,
+        0.069
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.018,
+       "ic": [
+        -0.033,
+        -0.002
+       ],
+       "ic_abs": [
+        0.002,
+        0.033
+       ]
+      },
+      "cos_12": {
+       "valor": 0.012,
+       "ic": [
+        -0.002,
+        0.029
+       ],
+       "ic_abs": [
+        0.001,
+        0.029
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 26,
+      "r": {
+       "valor": 1.19,
+       "ic": [
+        0.967,
+        1.459
+       ]
+      },
+      "o": {
+       "valor": 0.716,
+       "ic": [
+        0.693,
+        0.738
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.155,
+       "ic": [
+        0.094,
+        0.208
+       ],
+       "ic_abs": [
+        0.094,
+        0.208
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.031,
+       "ic": [
+        -0.008,
+        0.093
+       ],
+       "ic_abs": [
+        0.001,
+        0.093
+       ]
+      },
+      "cos_12": {
+       "valor": 0.019,
+       "ic": [
+        -0.016,
+        0.07
+       ],
+       "ic_abs": [
+        0.0,
+        0.07
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     }
+    ],
+    "H6_sombra": false,
+    "H6linha_solido": false
+   },
+   "corporal": {
+    "pares": [
+     [
+      "front",
+      "back"
+     ],
+     [
+      "left",
+      "right"
+     ],
+     [
+      "up",
+      "down"
+     ]
+    ],
+    "camadas": [
+     {
+      "camada": 0,
+      "r": {
+       "valor": 0.897,
+       "ic": [
+        0.897,
+        0.897
+       ]
+      },
+      "o": {
+       "valor": 0.903,
+       "ic": [
+        0.903,
+        0.903
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.0,
+       "ic": [
+        -0.0,
+        -0.0
+       ],
+       "ic_abs": [
+        0.0,
+        0.0
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.0,
+       "ic": [
+        -0.0,
+        -0.0
+       ],
+       "ic_abs": [
+        0.0,
+        0.0
+       ]
+      },
+      "cos_12": {
+       "valor": 0.029,
+       "ic": [
+        0.029,
+        0.029
+       ],
+       "ic_abs": [
+        0.029,
+        0.029
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 1,
+      "r": {
+       "valor": 0.765,
+       "ic": [
+        0.759,
+        0.772
+       ]
+      },
+      "o": {
+       "valor": 0.901,
+       "ic": [
+        0.895,
+        0.908
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.033,
+       "ic": [
+        0.029,
+        0.036
+       ],
+       "ic_abs": [
+        0.029,
+        0.036
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.014,
+       "ic": [
+        0.012,
+        0.016
+       ],
+       "ic_abs": [
+        0.012,
+        0.016
+       ]
+      },
+      "cos_12": {
+       "valor": 0.025,
+       "ic": [
+        0.018,
+        0.033
+       ],
+       "ic_abs": [
+        0.018,
+        0.033
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 2,
+      "r": {
+       "valor": 0.764,
+       "ic": [
+        0.752,
+        0.779
+       ]
+      },
+      "o": {
+       "valor": 0.904,
+       "ic": [
+        0.895,
+        0.914
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.032,
+       "ic": [
+        0.022,
+        0.041
+       ],
+       "ic_abs": [
+        0.022,
+        0.041
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.021,
+       "ic": [
+        0.015,
+        0.026
+       ],
+       "ic_abs": [
+        0.015,
+        0.026
+       ]
+      },
+      "cos_12": {
+       "valor": 0.019,
+       "ic": [
+        0.009,
+        0.03
+       ],
+       "ic_abs": [
+        0.009,
+        0.03
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 3,
+      "r": {
+       "valor": 0.71,
+       "ic": [
+        0.693,
+        0.743
+       ]
+      },
+      "o": {
+       "valor": 0.924,
+       "ic": [
+        0.91,
+        0.939
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.037,
+       "ic": [
+        0.021,
+        0.051
+       ],
+       "ic_abs": [
+        0.021,
+        0.051
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.017,
+       "ic": [
+        0.001,
+        0.031
+       ],
+       "ic_abs": [
+        0.002,
+        0.031
+       ]
+      },
+      "cos_12": {
+       "valor": 0.04,
+       "ic": [
+        0.011,
+        0.07
+       ],
+       "ic_abs": [
+        0.011,
+        0.07
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 4,
+      "r": {
+       "valor": 0.7,
+       "ic": [
+        0.677,
+        0.747
+       ]
+      },
+      "o": {
+       "valor": 0.936,
+       "ic": [
+        0.922,
+        0.951
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.034,
+       "ic": [
+        0.013,
+        0.054
+       ],
+       "ic_abs": [
+        0.013,
+        0.054
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.036,
+       "ic": [
+        0.016,
+        0.052
+       ],
+       "ic_abs": [
+        0.016,
+        0.052
+       ]
+      },
+      "cos_12": {
+       "valor": 0.024,
+       "ic": [
+        -0.008,
+        0.066
+       ],
+       "ic_abs": [
+        0.0,
+        0.066
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 5,
+      "r": {
+       "valor": 0.655,
+       "ic": [
+        0.627,
+        0.708
+       ]
+      },
+      "o": {
+       "valor": 0.934,
+       "ic": [
+        0.91,
+        0.957
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.048,
+       "ic": [
+        0.02,
+        0.079
+       ],
+       "ic_abs": [
+        0.02,
+        0.079
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.014,
+       "ic": [
+        -0.049,
+        0.016
+       ],
+       "ic_abs": [
+        0.0,
+        0.049
+       ]
+      },
+      "cos_12": {
+       "valor": 0.049,
+       "ic": [
+        0.006,
+        0.1
+       ],
+       "ic_abs": [
+        0.006,
+        0.1
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 6,
+      "r": {
+       "valor": 0.662,
+       "ic": [
+        0.635,
+        0.721
+       ]
+      },
+      "o": {
+       "valor": 0.935,
+       "ic": [
+        0.91,
+        0.96
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.043,
+       "ic": [
+        0.001,
+        0.088
+       ],
+       "ic_abs": [
+        0.004,
+        0.088
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.007,
+       "ic": [
+        -0.024,
+        0.039
+       ],
+       "ic_abs": [
+        0.0,
+        0.039
+       ]
+      },
+      "cos_12": {
+       "valor": 0.052,
+       "ic": [
+        0.012,
+        0.109
+       ],
+       "ic_abs": [
+        0.012,
+        0.109
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 0.656
+     },
+     {
+      "camada": 7,
+      "r": {
+       "valor": 0.651,
+       "ic": [
+        0.62,
+        0.717
+       ]
+      },
+      "o": {
+       "valor": 0.947,
+       "ic": [
+        0.917,
+        0.978
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.029,
+       "ic": [
+        -0.027,
+        0.085
+       ],
+       "ic_abs": [
+        0.0,
+        0.085
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.002,
+       "ic": [
+        -0.034,
+        0.041
+       ],
+       "ic_abs": [
+        0.0,
+        0.044
+       ]
+      },
+      "cos_12": {
+       "valor": 0.054,
+       "ic": [
+        0.005,
+        0.118
+       ],
+       "ic_abs": [
+        0.007,
+        0.118
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 8,
+      "r": {
+       "valor": 0.663,
+       "ic": [
+        0.628,
+        0.741
+       ]
+      },
+      "o": {
+       "valor": 0.947,
+       "ic": [
+        0.917,
+        0.979
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.034,
+       "ic": [
+        -0.032,
+        0.103
+       ],
+       "ic_abs": [
+        0.0,
+        0.103
+       ]
+      },
+      "cos_CB_2": {
+       "valor": 0.001,
+       "ic": [
+        -0.031,
+        0.047
+       ],
+       "ic_abs": [
+        0.0,
+        0.047
+       ]
+      },
+      "cos_12": {
+       "valor": 0.069,
+       "ic": [
+        0.016,
+        0.142
+       ],
+       "ic_abs": [
+        0.016,
+        0.142
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 9,
+      "r": {
+       "valor": 0.65,
+       "ic": [
+        0.616,
+        0.734
+       ]
+      },
+      "o": {
+       "valor": 0.953,
+       "ic": [
+        0.921,
+        0.987
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.033,
+       "ic": [
+        -0.031,
+        0.097
+       ],
+       "ic_abs": [
+        0.001,
+        0.097
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.006,
+       "ic": [
+        -0.047,
+        0.044
+       ],
+       "ic_abs": [
+        0.0,
+        0.049
+       ]
+      },
+      "cos_12": {
+       "valor": 0.086,
+       "ic": [
+        0.019,
+        0.163
+       ],
+       "ic_abs": [
+        0.019,
+        0.163
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 10,
+      "r": {
+       "valor": 0.636,
+       "ic": [
+        0.6,
+        0.733
+       ]
+      },
+      "o": {
+       "valor": 0.96,
+       "ic": [
+        0.925,
+        0.998
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.03,
+       "ic": [
+        -0.032,
+        0.136
+       ],
+       "ic_abs": [
+        0.0,
+        0.136
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.02,
+       "ic": [
+        -0.081,
+        0.063
+       ],
+       "ic_abs": [
+        0.0,
+        0.083
+       ]
+      },
+      "cos_12": {
+       "valor": 0.125,
+       "ic": [
+        0.047,
+        0.228
+       ],
+       "ic_abs": [
+        0.047,
+        0.228
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 11,
+      "r": {
+       "valor": 0.641,
+       "ic": [
+        0.602,
+        0.744
+       ]
+      },
+      "o": {
+       "valor": 0.96,
+       "ic": [
+        0.922,
+        0.999
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.026,
+       "ic": [
+        -0.042,
+        0.16
+       ],
+       "ic_abs": [
+        0.0,
+        0.16
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.036,
+       "ic": [
+        -0.093,
+        0.033
+       ],
+       "ic_abs": [
+        0.001,
+        0.093
+       ]
+      },
+      "cos_12": {
+       "valor": 0.126,
+       "ic": [
+        0.044,
+        0.231
+       ],
+       "ic_abs": [
+        0.044,
+        0.231
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 12,
+      "r": {
+       "valor": 0.629,
+       "ic": [
+        0.587,
+        0.741
+       ]
+      },
+      "o": {
+       "valor": 0.974,
+       "ic": [
+        0.929,
+        1.024
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.027,
+       "ic": [
+        -0.056,
+        0.223
+       ],
+       "ic_abs": [
+        0.0,
+        0.223
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.043,
+       "ic": [
+        -0.116,
+        0.066
+       ],
+       "ic_abs": [
+        0.0,
+        0.116
+       ]
+      },
+      "cos_12": {
+       "valor": 0.17,
+       "ic": [
+        0.06,
+        0.306
+       ],
+       "ic_abs": [
+        0.06,
+        0.306
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 13,
+      "r": {
+       "valor": 0.636,
+       "ic": [
+        0.596,
+        0.753
+       ]
+      },
+      "o": {
+       "valor": 0.969,
+       "ic": [
+        0.927,
+        1.013
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.011,
+       "ic": [
+        -0.066,
+        0.157
+       ],
+       "ic_abs": [
+        0.0,
+        0.157
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.069,
+       "ic": [
+        -0.117,
+        0.004
+       ],
+       "ic_abs": [
+        0.005,
+        0.117
+       ]
+      },
+      "cos_12": {
+       "valor": 0.168,
+       "ic": [
+        0.069,
+        0.273
+       ],
+       "ic_abs": [
+        0.069,
+        0.273
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 0.631
+     },
+     {
+      "camada": 14,
+      "r": {
+       "valor": 0.621,
+       "ic": [
+        0.579,
+        0.726
+       ]
+      },
+      "o": {
+       "valor": 0.969,
+       "ic": [
+        0.924,
+        1.019
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.021,
+       "ic": [
+        -0.093,
+        0.135
+       ],
+       "ic_abs": [
+        0.0,
+        0.135
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.096,
+       "ic": [
+        -0.144,
+        -0.015
+       ],
+       "ic_abs": [
+        0.016,
+        0.144
+       ]
+      },
+      "cos_12": {
+       "valor": 0.181,
+       "ic": [
+        0.081,
+        0.29
+       ],
+       "ic_abs": [
+        0.081,
+        0.29
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 15,
+      "r": {
+       "valor": 0.623,
+       "ic": [
+        0.581,
+        0.712
+       ]
+      },
+      "o": {
+       "valor": 0.97,
+       "ic": [
+        0.928,
+        1.016
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.048,
+       "ic": [
+        -0.11,
+        0.063
+       ],
+       "ic_abs": [
+        0.001,
+        0.11
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.103,
+       "ic": [
+        -0.145,
+        -0.04
+       ],
+       "ic_abs": [
+        0.04,
+        0.145
+       ]
+      },
+      "cos_12": {
+       "valor": 0.17,
+       "ic": [
+        0.079,
+        0.27
+       ],
+       "ic_abs": [
+        0.079,
+        0.27
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 16,
+      "r": {
+       "valor": 0.78,
+       "ic": [
+        0.691,
+        0.872
+       ]
+      },
+      "o": {
+       "valor": 0.974,
+       "ic": [
+        0.942,
+        1.011
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.017,
+       "ic": [
+        -0.054,
+        0.041
+       ],
+       "ic_abs": [
+        0.0,
+        0.056
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.056,
+       "ic": [
+        -0.085,
+        -0.026
+       ],
+       "ic_abs": [
+        0.026,
+        0.085
+       ]
+      },
+      "cos_12": {
+       "valor": 0.119,
+       "ic": [
+        0.051,
+        0.207
+       ],
+       "ic_abs": [
+        0.051,
+        0.207
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 17,
+      "r": {
+       "valor": 0.791,
+       "ic": [
+        0.719,
+        0.871
+       ]
+      },
+      "o": {
+       "valor": 0.96,
+       "ic": [
+        0.93,
+        1.002
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.026,
+       "ic": [
+        -0.057,
+        0.016
+       ],
+       "ic_abs": [
+        0.001,
+        0.057
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.029,
+       "ic": [
+        -0.057,
+        -0.001
+       ],
+       "ic_abs": [
+        0.003,
+        0.057
+       ]
+      },
+      "cos_12": {
+       "valor": 0.107,
+       "ic": [
+        0.047,
+        0.185
+       ],
+       "ic_abs": [
+        0.047,
+        0.185
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 18,
+      "r": {
+       "valor": 0.742,
+       "ic": [
+        0.671,
+        0.831
+       ]
+      },
+      "o": {
+       "valor": 0.843,
+       "ic": [
+        0.814,
+        0.882
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.007,
+       "ic": [
+        -0.027,
+        0.022
+       ],
+       "ic_abs": [
+        0.0,
+        0.028
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.016,
+       "ic": [
+        -0.038,
+        0.003
+       ],
+       "ic_abs": [
+        0.001,
+        0.038
+       ]
+      },
+      "cos_12": {
+       "valor": 0.083,
+       "ic": [
+        0.039,
+        0.146
+       ],
+       "ic_abs": [
+        0.039,
+        0.146
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 19,
+      "r": {
+       "valor": 0.747,
+       "ic": [
+        0.65,
+        0.854
+       ]
+      },
+      "o": {
+       "valor": 0.866,
+       "ic": [
+        0.844,
+        0.892
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.003,
+       "ic": [
+        -0.022,
+        0.023
+       ],
+       "ic_abs": [
+        0.0,
+        0.026
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.041,
+       "ic": [
+        -0.062,
+        -0.015
+       ],
+       "ic_abs": [
+        0.015,
+        0.062
+       ]
+      },
+      "cos_12": {
+       "valor": 0.072,
+       "ic": [
+        0.036,
+        0.122
+       ],
+       "ic_abs": [
+        0.036,
+        0.122
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 20,
+      "r": {
+       "valor": 0.806,
+       "ic": [
+        0.687,
+        0.92
+       ]
+      },
+      "o": {
+       "valor": 0.773,
+       "ic": [
+        0.745,
+        0.807
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.013,
+       "ic": [
+        -0.005,
+        0.032
+       ],
+       "ic_abs": [
+        0.0,
+        0.032
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.021,
+       "ic": [
+        -0.045,
+        0.004
+       ],
+       "ic_abs": [
+        0.001,
+        0.045
+       ]
+      },
+      "cos_12": {
+       "valor": 0.082,
+       "ic": [
+        0.041,
+        0.128
+       ],
+       "ic_abs": [
+        0.041,
+        0.128
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null,
+      "r_sem_frase_teste1": 0.795
+     },
+     {
+      "camada": 21,
+      "r": {
+       "valor": 0.827,
+       "ic": [
+        0.688,
+        0.962
+       ]
+      },
+      "o": {
+       "valor": 0.769,
+       "ic": [
+        0.737,
+        0.803
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.014,
+       "ic": [
+        -0.007,
+        0.033
+       ],
+       "ic_abs": [
+        0.0,
+        0.033
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.041,
+       "ic": [
+        -0.068,
+        -0.011
+       ],
+       "ic_abs": [
+        0.012,
+        0.068
+       ]
+      },
+      "cos_12": {
+       "valor": 0.122,
+       "ic": [
+        0.076,
+        0.176
+       ],
+       "ic_abs": [
+        0.076,
+        0.176
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 22,
+      "r": {
+       "valor": 0.862,
+       "ic": [
+        0.684,
+        1.024
+       ]
+      },
+      "o": {
+       "valor": 0.763,
+       "ic": [
+        0.731,
+        0.801
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.006,
+       "ic": [
+        -0.012,
+        0.027
+       ],
+       "ic_abs": [
+        0.0,
+        0.027
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.031,
+       "ic": [
+        -0.058,
+        -0.002
+       ],
+       "ic_abs": [
+        0.004,
+        0.058
+       ]
+      },
+      "cos_12": {
+       "valor": 0.134,
+       "ic": [
+        0.078,
+        0.191
+       ],
+       "ic_abs": [
+        0.078,
+        0.191
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 23,
+      "r": {
+       "valor": 0.844,
+       "ic": [
+        0.665,
+        1.016
+       ]
+      },
+      "o": {
+       "valor": 0.764,
+       "ic": [
+        0.73,
+        0.804
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.006,
+       "ic": [
+        -0.014,
+        0.03
+       ],
+       "ic_abs": [
+        0.0,
+        0.03
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.035,
+       "ic": [
+        -0.06,
+        -0.006
+       ],
+       "ic_abs": [
+        0.006,
+        0.06
+       ]
+      },
+      "cos_12": {
+       "valor": 0.148,
+       "ic": [
+        0.092,
+        0.201
+       ],
+       "ic_abs": [
+        0.092,
+        0.201
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 24,
+      "r": {
+       "valor": 0.868,
+       "ic": [
+        0.681,
+        1.039
+       ]
+      },
+      "o": {
+       "valor": 0.764,
+       "ic": [
+        0.732,
+        0.806
+       ]
+      },
+      "cos_CB_1": {
+       "valor": 0.007,
+       "ic": [
+        -0.013,
+        0.029
+       ],
+       "ic_abs": [
+        0.0,
+        0.029
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.004,
+       "ic": [
+        -0.036,
+        0.025
+       ],
+       "ic_abs": [
+        0.0,
+        0.036
+       ]
+      },
+      "cos_12": {
+       "valor": 0.11,
+       "ic": [
+        0.067,
+        0.164
+       ],
+       "ic_abs": [
+        0.067,
+        0.164
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 25,
+      "r": {
+       "valor": 0.901,
+       "ic": [
+        0.687,
+        1.095
+       ]
+      },
+      "o": {
+       "valor": 0.785,
+       "ic": [
+        0.75,
+        0.831
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.035,
+       "ic": [
+        -0.056,
+        -0.006
+       ],
+       "ic_abs": [
+        0.006,
+        0.056
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.008,
+       "ic": [
+        -0.04,
+        0.021
+       ],
+       "ic_abs": [
+        0.0,
+        0.04
+       ]
+      },
+      "cos_12": {
+       "valor": 0.117,
+       "ic": [
+        0.068,
+        0.168
+       ],
+       "ic_abs": [
+        0.068,
+        0.168
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     },
+     {
+      "camada": 26,
+      "r": {
+       "valor": 0.887,
+       "ic": [
+        0.702,
+        1.064
+       ]
+      },
+      "o": {
+       "valor": 0.714,
+       "ic": [
+        0.666,
+        0.788
+       ]
+      },
+      "cos_CB_1": {
+       "valor": -0.04,
+       "ic": [
+        -0.098,
+        0.092
+       ],
+       "ic_abs": [
+        0.0,
+        0.103
+       ]
+      },
+      "cos_CB_2": {
+       "valor": -0.003,
+       "ic": [
+        -0.059,
+        0.057
+       ],
+       "ic_abs": [
+        0.0,
+        0.067
+       ]
+      },
+      "cos_12": {
+       "valor": 0.173,
+       "ic": [
+        0.098,
+        0.259
+       ],
+       "ic_abs": [
+        0.098,
+        0.259
+       ]
+      },
+      "rotulos": [
+       "indefinido (sem estrutura de opostos)"
+      ],
+      "bussola_torta": null
+     }
+    ],
+    "H6_sombra": false,
+    "H6linha_solido": false
+   },
+   "corporal_menos_cardeal": [
+    {
+     "camada": 6,
+     "r_corporal_menos_cardeal": -0.338,
+     "ic": [
+      -0.416,
+      -0.316
+     ]
+    },
+    {
+     "camada": 13,
+     "r_corporal_menos_cardeal": -0.393,
+     "ic": [
+      -0.52,
+      -0.357
+     ]
+    },
+    {
+     "camada": 20,
+     "r_corporal_menos_cardeal": -0.25,
+     "ic": [
+      -0.327,
+      -0.198
+     ]
+    }
+   ],
+   "opostos_exploratorio": [
+    {
+     "camada": 0,
+     "opostos": {
+      "hot–cold": 97.799,
+      "light–dark": 99.305,
+      "full–empty": 110.337,
+      "fast–slow": 96.275,
+      "tall–short": 107.912,
+      "new–old": 99.099
+     },
+     "cardeal": {
+      "north–south": 55.166,
+      "east–west": 57.255,
+      "up–down": 87.163
+     }
+    },
+    {
+     "camada": 1,
+     "opostos": {
+      "hot–cold": 92.715,
+      "light–dark": 93.104,
+      "full–empty": 100.624,
+      "fast–slow": 89.087,
+      "tall–short": 101.257,
+      "new–old": 86.131
+     },
+     "cardeal": {
+      "north–south": 54.25,
+      "east–west": 56.103,
+      "up–down": 65.236
+     }
+    },
+    {
+     "camada": 2,
+     "opostos": {
+      "hot–cold": 85.351,
+      "light–dark": 85.399,
+      "full–empty": 92.73,
+      "fast–slow": 81.472,
+      "tall–short": 92.322,
+      "new–old": 78.358
+     },
+     "cardeal": {
+      "north–south": 51.245,
+      "east–west": 53.265,
+      "up–down": 59.355
+     }
+    },
+    {
+     "camada": 3,
+     "opostos": {
+      "hot–cold": 80.01,
+      "light–dark": 79.374,
+      "full–empty": 87.177,
+      "fast–slow": 77.079,
+      "tall–short": 89.503,
+      "new–old": 73.681
+     },
+     "cardeal": {
+      "north–south": 51.062,
+      "east–west": 55.583,
+      "up–down": 53.889
+     }
+    },
+    {
+     "camada": 4,
+     "opostos": {
+      "hot–cold": 70.733,
+      "light–dark": 72.275,
+      "full–empty": 76.884,
+      "fast–slow": 68.442,
+      "tall–short": 79.255,
+      "new–old": 65.067
+     },
+     "cardeal": {
+      "north–south": 45.341,
+      "east–west": 48.566,
+      "up–down": 48.234
+     }
+    },
+    {
+     "camada": 5,
+     "opostos": {
+      "hot–cold": 68.433,
+      "light–dark": 66.516,
+      "full–empty": 76.053,
+      "fast–slow": 66.858,
+      "tall–short": 77.0,
+      "new–old": 64.251
+     },
+     "cardeal": {
+      "north–south": 42.733,
+      "east–west": 46.969,
+      "up–down": 44.487
+     }
+    },
+    {
+     "camada": 6,
+     "opostos": {
+      "hot–cold": 65.816,
+      "light–dark": 63.228,
+      "full–empty": 71.208,
+      "fast–slow": 62.519,
+      "tall–short": 72.919,
+      "new–old": 61.128
+     },
+     "cardeal": {
+      "north–south": 41.611,
+      "east–west": 45.638,
+      "up–down": 43.628
+     }
+    },
+    {
+     "camada": 7,
+     "opostos": {
+      "hot–cold": 66.943,
+      "light–dark": 69.233,
+      "full–empty": 72.661,
+      "fast–slow": 63.637,
+      "tall–short": 75.42,
+      "new–old": 64.678
+     },
+     "cardeal": {
+      "north–south": 42.145,
+      "east–west": 45.754,
+      "up–down": 44.088
+     }
+    },
+    {
+     "camada": 8,
+     "opostos": {
+      "hot–cold": 65.023,
+      "light–dark": 65.968,
+      "full–empty": 72.076,
+      "fast–slow": 62.81,
+      "tall–short": 74.647,
+      "new–old": 64.747
+     },
+     "cardeal": {
+      "north–south": 41.619,
+      "east–west": 44.931,
+      "up–down": 43.718
+     }
+    },
+    {
+     "camada": 9,
+     "opostos": {
+      "hot–cold": 64.521,
+      "light–dark": 65.668,
+      "full–empty": 73.28,
+      "fast–slow": 62.843,
+      "tall–short": 74.662,
+      "new–old": 64.663
+     },
+     "cardeal": {
+      "north–south": 40.867,
+      "east–west": 44.029,
+      "up–down": 42.925
+     }
+    },
+    {
+     "camada": 10,
+     "opostos": {
+      "hot–cold": 64.151,
+      "light–dark": 66.029,
+      "full–empty": 74.929,
+      "fast–slow": 62.499,
+      "tall–short": 75.93,
+      "new–old": 65.731
+     },
+     "cardeal": {
+      "north–south": 40.634,
+      "east–west": 43.965,
+      "up–down": 42.747
+     }
+    },
+    {
+     "camada": 11,
+     "opostos": {
+      "hot–cold": 64.41,
+      "light–dark": 66.852,
+      "full–empty": 76.578,
+      "fast–slow": 63.245,
+      "tall–short": 76.906,
+      "new–old": 65.614
+     },
+     "cardeal": {
+      "north–south": 41.142,
+      "east–west": 43.91,
+      "up–down": 43.193
+     }
+    },
+    {
+     "camada": 12,
+     "opostos": {
+      "hot–cold": 65.716,
+      "light–dark": 66.918,
+      "full–empty": 77.987,
+      "fast–slow": 63.309,
+      "tall–short": 78.43,
+      "new–old": 66.023
+     },
+     "cardeal": {
+      "north–south": 41.378,
+      "east–west": 43.885,
+      "up–down": 43.472
+     }
+    },
+    {
+     "camada": 13,
+     "opostos": {
+      "hot–cold": 65.371,
+      "light–dark": 66.405,
+      "full–empty": 76.188,
+      "fast–slow": 63.133,
+      "tall–short": 78.506,
+      "new–old": 66.026
+     },
+     "cardeal": {
+      "north–south": 41.429,
+      "east–west": 44.188,
+      "up–down": 44.047
+     }
+    },
+    {
+     "camada": 14,
+     "opostos": {
+      "hot–cold": 68.375,
+      "light–dark": 68.204,
+      "full–empty": 80.391,
+      "fast–slow": 68.635,
+      "tall–short": 82.822,
+      "new–old": 72.557
+     },
+     "cardeal": {
+      "north–south": 42.841,
+      "east–west": 45.783,
+      "up–down": 46.694
+     }
+    },
+    {
+     "camada": 15,
+     "opostos": {
+      "hot–cold": 78.52,
+      "light–dark": 74.419,
+      "full–empty": 95.158,
+      "fast–slow": 75.865,
+      "tall–short": 95.112,
+      "new–old": 91.547
+     },
+     "cardeal": {
+      "north–south": 51.499,
+      "east–west": 48.74,
+      "up–down": 51.46
+     }
+    },
+    {
+     "camada": 16,
+     "opostos": {
+      "hot–cold": 110.791,
+      "light–dark": 98.96,
+      "full–empty": 105.823,
+      "fast–slow": 86.394,
+      "tall–short": 109.435,
+      "new–old": 105.304
+     },
+     "cardeal": {
+      "north–south": 57.237,
+      "east–west": 63.8,
+      "up–down": 83.787
+     }
+    },
+    {
+     "camada": 17,
+     "opostos": {
+      "hot–cold": 118.248,
+      "light–dark": 114.592,
+      "full–empty": 158.2,
+      "fast–slow": 107.896,
+      "tall–short": 121.646,
+      "new–old": 121.068
+     },
+     "cardeal": {
+      "north–south": 64.543,
+      "east–west": 74.909,
+      "up–down": 103.901
+     }
+    },
+    {
+     "camada": 18,
+     "opostos": {
+      "hot–cold": 126.471,
+      "light–dark": 185.24,
+      "full–empty": 175.591,
+      "fast–slow": 150.076,
+      "tall–short": 186.265,
+      "new–old": 152.227
+     },
+     "cardeal": {
+      "north–south": 96.367,
+      "east–west": 95.213,
+      "up–down": 112.448
+     }
+    },
+    {
+     "camada": 19,
+     "opostos": {
+      "hot–cold": 163.54,
+      "light–dark": 191.551,
+      "full–empty": 221.321,
+      "fast–slow": 152.749,
+      "tall–short": 217.035,
+      "new–old": 186.08
+     },
+     "cardeal": {
+      "north–south": 106.855,
+      "east–west": 128.797,
+      "up–down": 140.081
+     }
+    },
+    {
+     "camada": 20,
+     "opostos": {
+      "hot–cold": 200.498,
+      "light–dark": 219.329,
+      "full–empty": 254.964,
+      "fast–slow": 180.304,
+      "tall–short": 247.262,
+      "new–old": 203.605
+     },
+     "cardeal": {
+      "north–south": 151.189,
+      "east–west": 163.164,
+      "up–down": 165.942
+     }
+    },
+    {
+     "camada": 21,
+     "opostos": {
+      "hot–cold": 241.647,
+      "light–dark": 249.194,
+      "full–empty": 278.334,
+      "fast–slow": 202.734,
+      "tall–short": 275.538,
+      "new–old": 233.051
+     },
+     "cardeal": {
+      "north–south": 165.077,
+      "east–west": 174.895,
+      "up–down": 194.938
+     }
+    },
+    {
+     "camada": 22,
+     "opostos": {
+      "hot–cold": 287.925,
+      "light–dark": 281.638,
+      "full–empty": 312.557,
+      "fast–slow": 231.582,
+      "tall–short": 310.658,
+      "new–old": 268.811
+     },
+     "cardeal": {
+      "north–south": 197.462,
+      "east–west": 199.383,
+      "up–down": 235.634
+     }
+    },
+    {
+     "camada": 23,
+     "opostos": {
+      "hot–cold": 315.385,
+      "light–dark": 305.726,
+      "full–empty": 331.395,
+      "fast–slow": 246.268,
+      "tall–short": 330.466,
+      "new–old": 276.857
+     },
+     "cardeal": {
+      "north–south": 209.463,
+      "east–west": 213.517,
+      "up–down": 247.021
+     }
+    },
+    {
+     "camada": 24,
+     "opostos": {
+      "hot–cold": 344.977,
+      "light–dark": 326.316,
+      "full–empty": 347.975,
+      "fast–slow": 256.242,
+      "tall–short": 354.852,
+      "new–old": 282.995
+     },
+     "cardeal": {
+      "north–south": 219.275,
+      "east–west": 226.406,
+      "up–down": 262.606
+     }
+    },
+    {
+     "camada": 25,
+     "opostos": {
+      "hot–cold": 364.311,
+      "light–dark": 342.82,
+      "full–empty": 348.213,
+      "fast–slow": 262.888,
+      "tall–short": 374.36,
+      "new–old": 287.572
+     },
+     "cardeal": {
+      "north–south": 223.7,
+      "east–west": 233.202,
+      "up–down": 291.156
+     }
+    },
+    {
+     "camada": 26,
+     "opostos": {
+      "hot–cold": 123.784,
+      "light–dark": 126.666,
+      "full–empty": 121.129,
+      "fast–slow": 97.22,
+      "tall–short": 145.77,
+      "new–old": 118.339
+     },
+     "cardeal": {
+      "north–south": 71.399,
+      "east–west": 74.119,
+      "up–down": 86.61
+     }
+    }
+   ]
+  }
+ },
+ "H6_apoio": false,
+ "H6linha_apoio": false
+}

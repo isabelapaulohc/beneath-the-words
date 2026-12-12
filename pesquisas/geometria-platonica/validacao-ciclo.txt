@@ -1,0 +1,28 @@
+
+k=6  limiares={'laco': 0.0143, 'rho_circular': 0.5177, 'rho_linear': 0.6069}
+  círculo                ruído 0.15: ciclo      fechamento 0.99  ok
+  círculo                ruído 0.50: ciclo      fechamento 1.03  ok
+  segmento               ruído 0.15: linha      fechamento 4.45  ok
+  segmento               ruído 0.50: linha      fechamento 2.61  ok
+  arco de 270°           ruído 0.15: indefinido fechamento 1.51  ok
+  arco de 270°           ruído 0.50: ciclo      fechamento 1.29  ERRO
+  arco de 180°           ruído 0.15: linha      fechamento 2.96  ok
+  arco de 180°           ruído 0.50: linha      fechamento 1.89  ok
+  curva em U (aberta)    ruído 0.15: linha      fechamento 3.40  ok
+  curva em U (aberta)    ruído 0.50: linha      fechamento 1.98  ok
+  nulo novo: 8/1000 classificados como ciclo ou linha
+
+k=7  limiares={'laco': 0.0152, 'rho_circular': 0.4045, 'rho_linear': 0.5012}
+  círculo                ruído 0.15: ciclo      fechamento 0.99  ok
+  círculo                ruído 0.50: ciclo      fechamento 0.99  ok
+  segmento               ruído 0.15: linha      fechamento 5.07  ok
+  segmento               ruído 0.50: linha      fechamento 2.71  ok
+  arco de 270°           ruído 0.15: indefinido fechamento 1.77  ok
+  arco de 270°           ruído 0.50: indefinido fechamento 1.40  ok
+  arco de 180°           ruído 0.15: linha      fechamento 3.37  ok
+  arco de 180°           ruído 0.50: linha      fechamento 1.96  ok
+  curva em U (aberta)    ruído 0.15: linha      fechamento 3.61  ok
+  curva em U (aberta)    ruído 0.50: linha      fechamento 2.03  ok
+  nulo novo: 9/1000 classificados como ciclo ou linha
+
+acertos: 19/20

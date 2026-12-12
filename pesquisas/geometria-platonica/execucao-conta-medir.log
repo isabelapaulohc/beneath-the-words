@@ -1,0 +1,18 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  8.92it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  6.43it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.01it/s]
+  gemma: candidatas 200/3297, 50s
+gemma: 1199 itens, sabe 986 (82%); 872s
+  qwen: candidatas 200/3297, 14s
+qwen: 1199 itens, sabe 983 (82%); 239s
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 61.82it/s]
+  gemma: estados 200/3597, 30s
+  gemma: estados 1200/3597, 207s
+  gemma: estados 2200/3597, 378s
+  gemma: estados 3200/3597, 544s
+gemma: 1199 itens × 3 frases, 27 camadas; 613s
+  qwen: estados 200/3597, 8s
+  qwen: estados 1200/3597, 67s
+  qwen: estados 2200/3597, 117s
+  qwen: estados 3200/3597, 160s
+qwen: 1199 itens × 3 frases, 29 camadas; 178s
+FIM-MEDIR
+FIM

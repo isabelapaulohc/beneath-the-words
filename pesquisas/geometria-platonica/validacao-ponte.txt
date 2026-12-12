@@ -1,0 +1,15 @@
+mesmo formato                  ruído 0.3: acerto giro=1.000 linear=1.000 R² giro=0.98 linear=0.98 g=1.00 [0.9993, 0.9999] embaralhado=0.000 → mesmo formato ok (último de 3)
+mesmo formato                  ruído 0.6: acerto giro=1.000 linear=1.000 R² giro=0.92 linear=0.93 g=0.99 [0.9925, 0.9942] embaralhado=0.000 → mesmo formato ok (último de 3)
+mesmo formato                  ruído 1.0: acerto giro=1.000 linear=1.000 R² giro=0.81 linear=0.83 g=0.97 [0.963, 0.968] embaralhado=0.022 → mesmo formato ok (último de 3)
+formatos diferentes            ruído 0.3: acerto giro=0.988 linear=1.000 R² giro=0.40 linear=0.84 g=0.47 [0.4609, 0.4806] embaralhado=0.002 → formatos diferentes ok (último de 3)
+formatos diferentes            ruído 0.6: acerto giro=1.000 linear=0.982 R² giro=0.56 linear=0.92 g=0.61 [0.5956, 0.6195] embaralhado=0.002 → formatos diferentes ok (último de 3)
+formatos diferentes            ruído 1.0: acerto giro=0.964 linear=0.994 R² giro=0.42 linear=0.66 g=0.64 [0.6257, 0.6506] embaralhado=0.002 → formatos diferentes ok (último de 3)
+sem relação                    ruído 0.3: acerto giro=0.002 linear=0.002 R² giro=-0.06 linear=-0.01 g=0.00 [0.0, 0.0] embaralhado=0.000 → sem relação ok (último de 3)
+sem relação                    ruído 0.6: acerto giro=0.002 linear=0.000 R² giro=-0.06 linear=-0.01 g=0.00 [0.0, 0.0] embaralhado=0.000 → sem relação ok (último de 3)
+sem relação                    ruído 1.0: acerto giro=0.002 linear=0.004 R² giro=-0.08 linear=-0.01 g=0.00 [0.0, 0.0] embaralhado=0.004 → sem relação ok (último de 3)
+deformação leve (informativo)  ruído 0.3: acerto giro=1.000 linear=1.000 R² giro=0.89 linear=0.97 g=0.93 [0.9224, 0.9283] embaralhado=0.000 → mesmo formato  (último de 3)
+deformação leve (informativo)  ruído 0.6: acerto giro=1.000 linear=1.000 R² giro=0.82 linear=0.89 g=0.92 [0.914, 0.9231] embaralhado=0.000 → mesmo formato  (último de 3)
+deformação leve (informativo)  ruído 1.0: acerto giro=1.000 linear=1.000 R² giro=0.72 linear=0.85 g=0.85 [0.848, 0.8611] embaralhado=0.000 → mesmo formato  (último de 3)
+
+acertos: 27/27   mundos deformados lidos como mesmo formato: 0
+critério (≥90% e nenhum deformado lido como mesmo formato): True

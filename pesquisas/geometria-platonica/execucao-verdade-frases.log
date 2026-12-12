@@ -1,0 +1,11 @@
+343 fatos {'capital': 44, 'língua': 44, 'animal': 63, 'oposto': 112, 'número': 80}; 21079 frases neutras candidatas, 1000 sorteadas
+   The capital of France is Paris. | The capital of France is Nairobi.
+   The capital of Taiwan is Taipei. | The capital of Taiwan is Jakarta.
+   The official language of Bulgaria is Bulgarian. | The official language of Bulgaria is Russian.
+   The carp is a kind of fish. | The carp is a kind of bird.
+   The opposite of love is hate. | The opposite of love is last.
+   The opposite of cheap is expensive. | The opposite of cheap is soft.
+   The opposite of pull is push. | The opposite of pull is beginning.
+   Between 19 and 86, the larger number is 86. | Between 19 and 86, the larger number is 19.
+   Between 81 and 38, the larger number is 81. | Between 81 and 38, the larger number is 38.
+  neutras: ['According to Ovid, as in the book of Genesis, man is the last work of the Creator.', 'Acid and salt phlegm is the source of catarrh.', 'Add to all this, the heaven is all the time turning round and carrying the stars with it.']

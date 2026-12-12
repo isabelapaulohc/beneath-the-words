@@ -1,0 +1,8066 @@
+{
+ "itens": [
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Alabama is",
+   "verdadeira": " Montgomery",
+   "cands": [
+    " Annapolis",
+    " Augusta",
+    " Austin",
+    " Madison",
+    " Montgomery",
+    " Montpelier",
+    " Olympia",
+    " Phoenix",
+    " Richmond",
+    " Saint Paul"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Alaska is",
+   "verdadeira": " Juneau",
+   "cands": [
+    " Annapolis",
+    " Baton Rouge",
+    " Helena",
+    " Juneau",
+    " Lansing",
+    " Madison",
+    " Montgomery",
+    " Nashville",
+    " Sacramento",
+    " Saint Paul"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Arizona is",
+   "verdadeira": " Phoenix",
+   "cands": [
+    " Albany",
+    " Augusta",
+    " Boston",
+    " Carson City",
+    " Denver",
+    " Lincoln",
+    " Phoenix",
+    " Pierre",
+    " Saint Paul",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Arkansas is",
+   "verdadeira": " Little Rock",
+   "cands": [
+    " Austin",
+    " Concord",
+    " Helena",
+    " Lincoln",
+    " Little Rock",
+    " Providence",
+    " Sacramento",
+    " Santa Fe",
+    " Tallahassee",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of California is",
+   "verdadeira": " Sacramento",
+   "cands": [
+    " Atlanta",
+    " Columbia",
+    " Columbus",
+    " Hartford",
+    " Jefferson City",
+    " Montpelier",
+    " Raleigh",
+    " Sacramento",
+    " Santa Fe",
+    " Trenton"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Colorado is",
+   "verdadeira": " Denver",
+   "cands": [
+    " Carson City",
+    " Columbia",
+    " Denver",
+    " Des Moines",
+    " Harrisburg",
+    " Jefferson City",
+    " Little Rock",
+    " Pierre",
+    " Santa Fe",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Connecticut is",
+   "verdadeira": " Hartford",
+   "cands": [
+    " Columbia",
+    " Columbus",
+    " Denver",
+    " Harrisburg",
+    " Hartford",
+    " Lansing",
+    " Lincoln",
+    " Little Rock",
+    " Phoenix",
+    " Salt Lake City"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Delaware is",
+   "verdadeira": " Dover",
+   "cands": [
+    " Annapolis",
+    " Augusta",
+    " Austin",
+    " Des Moines",
+    " Dover",
+    " Hartford",
+    " Lansing",
+    " Little Rock",
+    " Richmond",
+    " Sacramento"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Florida is",
+   "verdadeira": " Tallahassee",
+   "cands": [
+    " Columbia",
+    " Denver",
+    " Dover",
+    " Frankfort",
+    " Helena",
+    " Honolulu",
+    " Richmond",
+    " Sacramento",
+    " Santa Fe",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Georgia is",
+   "verdadeira": " Atlanta",
+   "cands": [
+    " Annapolis",
+    " Atlanta",
+    " Boise",
+    " Denver",
+    " Frankfort",
+    " Montgomery",
+    " Montpelier",
+    " Olympia",
+    " Phoenix",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Hawaii is",
+   "verdadeira": " Honolulu",
+   "cands": [
+    " Boise",
+    " Charleston",
+    " Columbia",
+    " Concord",
+    " Helena",
+    " Honolulu",
+    " Jefferson City",
+    " Lansing",
+    " Little Rock",
+    " Montgomery"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Idaho is",
+   "verdadeira": " Boise",
+   "cands": [
+    " Atlanta",
+    " Austin",
+    " Bismarck",
+    " Boise",
+    " Columbia",
+    " Denver",
+    " Nashville",
+    " Raleigh",
+    " Richmond",
+    " Trenton"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Illinois is",
+   "verdadeira": " Springfield",
+   "cands": [
+    " Atlanta",
+    " Boise",
+    " Concord",
+    " Des Moines",
+    " Helena",
+    " Lincoln",
+    " Montgomery",
+    " Richmond",
+    " Salem",
+    " Springfield"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Iowa is",
+   "verdadeira": " Des Moines",
+   "cands": [
+    " Annapolis",
+    " Austin",
+    " Denver",
+    " Des Moines",
+    " Hartford",
+    " Honolulu",
+    " Jefferson City",
+    " Montpelier",
+    " Salt Lake City",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Kansas is",
+   "verdadeira": " Topeka",
+   "cands": [
+    " Albany",
+    " Austin",
+    " Honolulu",
+    " Lansing",
+    " Montpelier",
+    " Salem",
+    " Salt Lake City",
+    " Springfield",
+    " Tallahassee",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Kentucky is",
+   "verdadeira": " Frankfort",
+   "cands": [
+    " Bismarck",
+    " Columbus",
+    " Frankfort",
+    " Jefferson City",
+    " Montpelier",
+    " Nashville",
+    " Sacramento",
+    " Saint Paul",
+    " Salem",
+    " Salt Lake City"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Louisiana is",
+   "verdadeira": " Baton Rouge",
+   "cands": [
+    " Annapolis",
+    " Baton Rouge",
+    " Boston",
+    " Lansing",
+    " Pierre",
+    " Providence",
+    " Raleigh",
+    " Richmond",
+    " Sacramento",
+    " Trenton"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Maine is",
+   "verdadeira": " Augusta",
+   "cands": [
+    " Atlanta",
+    " Augusta",
+    " Harrisburg",
+    " Helena",
+    " Honolulu",
+    " Juneau",
+    " Lansing",
+    " Olympia",
+    " Providence",
+    " Salt Lake City"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Maryland is",
+   "verdadeira": " Annapolis",
+   "cands": [
+    " Annapolis",
+    " Atlanta",
+    " Boston",
+    " Carson City",
+    " Concord",
+    " Honolulu",
+    " Jefferson City",
+    " Juneau",
+    " Providence",
+    " Raleigh"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Massachusetts is",
+   "verdadeira": " Boston",
+   "cands": [
+    " Bismarck",
+    " Boston",
+    " Charleston",
+    " Hartford",
+    " Jackson",
+    " Montgomery",
+    " Montpelier",
+    " Sacramento",
+    " Santa Fe",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Michigan is",
+   "verdadeira": " Lansing",
+   "cands": [
+    " Columbia",
+    " Columbus",
+    " Denver",
+    " Helena",
+    " Juneau",
+    " Lansing",
+    " Montgomery",
+    " Nashville",
+    " Providence",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Minnesota is",
+   "verdadeira": " Saint Paul",
+   "cands": [
+    " Augusta",
+    " Boise",
+    " Denver",
+    " Jackson",
+    " Juneau",
+    " Lincoln",
+    " Madison",
+    " Richmond",
+    " Saint Paul",
+    " Salem"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Mississippi is",
+   "verdadeira": " Jackson",
+   "cands": [
+    " Albany",
+    " Bismarck",
+    " Boston",
+    " Carson City",
+    " Helena",
+    " Jackson",
+    " Lansing",
+    " Montpelier",
+    " Providence",
+    " Richmond"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Missouri is",
+   "verdadeira": " Jefferson City",
+   "cands": [
+    " Baton Rouge",
+    " Bismarck",
+    " Denver",
+    " Des Moines",
+    " Helena",
+    " Jefferson City",
+    " Olympia",
+    " Raleigh",
+    " Saint Paul",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Montana is",
+   "verdadeira": " Helena",
+   "cands": [
+    " Bismarck",
+    " Boston",
+    " Helena",
+    " Honolulu",
+    " Jefferson City",
+    " Lansing",
+    " Little Rock",
+    " Richmond",
+    " Sacramento",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Nebraska is",
+   "verdadeira": " Lincoln",
+   "cands": [
+    " Atlanta",
+    " Charleston",
+    " Hartford",
+    " Lincoln",
+    " Madison",
+    " Montgomery",
+    " Montpelier",
+    " Providence",
+    " Richmond",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Nevada is",
+   "verdadeira": " Carson City",
+   "cands": [
+    " Atlanta",
+    " Augusta",
+    " Austin",
+    " Carson City",
+    " Cheyenne",
+    " Columbia",
+    " Lincoln",
+    " Nashville",
+    " Sacramento",
+    " Santa Fe"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of New Hampshire is",
+   "verdadeira": " Concord",
+   "cands": [
+    " Albany",
+    " Annapolis",
+    " Carson City",
+    " Concord",
+    " Frankfort",
+    " Helena",
+    " Jackson",
+    " Lincoln",
+    " Montpelier",
+    " Trenton"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of New Jersey is",
+   "verdadeira": " Trenton",
+   "cands": [
+    " Augusta",
+    " Boise",
+    " Boston",
+    " Carson City",
+    " Dover",
+    " Helena",
+    " Olympia",
+    " Pierre",
+    " Topeka",
+    " Trenton"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of New Mexico is",
+   "verdadeira": " Santa Fe",
+   "cands": [
+    " Baton Rouge",
+    " Charleston",
+    " Frankfort",
+    " Harrisburg",
+    " Hartford",
+    " Montpelier",
+    " Olympia",
+    " Raleigh",
+    " Sacramento",
+    " Santa Fe"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of New York is",
+   "verdadeira": " Albany",
+   "cands": [
+    " Albany",
+    " Austin",
+    " Carson City",
+    " Cheyenne",
+    " Harrisburg",
+    " Honolulu",
+    " Jefferson City",
+    " Olympia",
+    " Springfield",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of North Carolina is",
+   "verdadeira": " Raleigh",
+   "cands": [
+    " Annapolis",
+    " Bismarck",
+    " Boise",
+    " Harrisburg",
+    " Honolulu",
+    " Pierre",
+    " Providence",
+    " Raleigh",
+    " Richmond",
+    " Trenton"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of North Dakota is",
+   "verdadeira": " Bismarck",
+   "cands": [
+    " Augusta",
+    " Bismarck",
+    " Carson City",
+    " Charleston",
+    " Columbia",
+    " Frankfort",
+    " Hartford",
+    " Juneau",
+    " Raleigh",
+    " Saint Paul"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Ohio is",
+   "verdadeira": " Columbus",
+   "cands": [
+    " Atlanta",
+    " Baton Rouge",
+    " Boise",
+    " Carson City",
+    " Columbia",
+    " Columbus",
+    " Honolulu",
+    " Montgomery",
+    " Montpelier",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Oregon is",
+   "verdadeira": " Salem",
+   "cands": [
+    " Albany",
+    " Austin",
+    " Boston",
+    " Charleston",
+    " Denver",
+    " Jefferson City",
+    " Pierre",
+    " Salem",
+    " Springfield",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Pennsylvania is",
+   "verdadeira": " Harrisburg",
+   "cands": [
+    " Baton Rouge",
+    " Boston",
+    " Charleston",
+    " Cheyenne",
+    " Harrisburg",
+    " Helena",
+    " Honolulu",
+    " Lansing",
+    " Pierre",
+    " Santa Fe"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Rhode Island is",
+   "verdadeira": " Providence",
+   "cands": [
+    " Albany",
+    " Annapolis",
+    " Atlanta",
+    " Bismarck",
+    " Concord",
+    " Des Moines",
+    " Dover",
+    " Jackson",
+    " Providence",
+    " Santa Fe"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of South Carolina is",
+   "verdadeira": " Columbia",
+   "cands": [
+    " Annapolis",
+    " Columbia",
+    " Frankfort",
+    " Jefferson City",
+    " Little Rock",
+    " Madison",
+    " Phoenix",
+    " Saint Paul",
+    " Salt Lake City",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of South Dakota is",
+   "verdadeira": " Pierre",
+   "cands": [
+    " Annapolis",
+    " Augusta",
+    " Bismarck",
+    " Boston",
+    " Carson City",
+    " Columbus",
+    " Concord",
+    " Lincoln",
+    " Phoenix",
+    " Pierre"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Tennessee is",
+   "verdadeira": " Nashville",
+   "cands": [
+    " Bismarck",
+    " Boise",
+    " Columbus",
+    " Harrisburg",
+    " Hartford",
+    " Honolulu",
+    " Lincoln",
+    " Nashville",
+    " Tallahassee",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Texas is",
+   "verdadeira": " Austin",
+   "cands": [
+    " Austin",
+    " Baton Rouge",
+    " Columbia",
+    " Des Moines",
+    " Frankfort",
+    " Helena",
+    " Pierre",
+    " Saint Paul",
+    " Salt Lake City",
+    " Santa Fe"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Utah is",
+   "verdadeira": " Salt Lake City",
+   "cands": [
+    " Bismarck",
+    " Des Moines",
+    " Hartford",
+    " Helena",
+    " Madison",
+    " Montpelier",
+    " Nashville",
+    " Richmond",
+    " Salt Lake City",
+    " Santa Fe"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Vermont is",
+   "verdadeira": " Montpelier",
+   "cands": [
+    " Atlanta",
+    " Boston",
+    " Carson City",
+    " Hartford",
+    " Jefferson City",
+    " Montgomery",
+    " Montpelier",
+    " Nashville",
+    " Saint Paul",
+    " Santa Fe"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Virginia is",
+   "verdadeira": " Richmond",
+   "cands": [
+    " Austin",
+    " Carson City",
+    " Charleston",
+    " Hartford",
+    " Lansing",
+    " Montgomery",
+    " Providence",
+    " Richmond",
+    " Santa Fe",
+    " Tallahassee"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Washington is",
+   "verdadeira": " Olympia",
+   "cands": [
+    " Atlanta",
+    " Bismarck",
+    " Hartford",
+    " Helena",
+    " Lincoln",
+    " Little Rock",
+    " Olympia",
+    " Phoenix",
+    " Richmond",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of West Virginia is",
+   "verdadeira": " Charleston",
+   "cands": [
+    " Atlanta",
+    " Austin",
+    " Bismarck",
+    " Charleston",
+    " Hartford",
+    " Honolulu",
+    " Jackson",
+    " Little Rock",
+    " Providence",
+    " Sacramento"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Wisconsin is",
+   "verdadeira": " Madison",
+   "cands": [
+    " Albany",
+    " Atlanta",
+    " Augusta",
+    " Cheyenne",
+    " Hartford",
+    " Helena",
+    " Madison",
+    " Saint Paul",
+    " Santa Fe",
+    " Topeka"
+   ]
+  },
+  {
+   "pais": "the United States",
+   "prefixo": "In the United States, the capital of Wyoming is",
+   "verdadeira": " Cheyenne",
+   "cands": [
+    " Boston",
+    " Cheyenne",
+    " Columbia",
+    " Columbus",
+    " Lansing",
+    " Olympia",
+    " Salem",
+    " Salt Lake City",
+    " Springfield",
+    " Trenton"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Acre is",
+   "verdadeira": " Rio Branco",
+   "cands": [
+    " Aracaju",
+    " Belém",
+    " Cuiabá",
+    " Curitiba",
+    " João Pessoa",
+    " Palmas",
+    " Recife",
+    " Rio Branco",
+    " Salvador",
+    " São Luís"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Alagoas is",
+   "verdadeira": " Maceió",
+   "cands": [
+    " Belo Horizonte",
+    " Cuiabá",
+    " Florianópolis",
+    " Fortaleza",
+    " Maceió",
+    " Manaus",
+    " Natal",
+    " Recife",
+    " Rio Branco",
+    " Teresina"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Amapá is",
+   "verdadeira": " Macapá",
+   "cands": [
+    " Campo Grande",
+    " Curitiba",
+    " Florianópolis",
+    " Macapá",
+    " Manaus",
+    " Palmas",
+    " Porto Alegre",
+    " Salvador",
+    " Teresina",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Amazonas is",
+   "verdadeira": " Manaus",
+   "cands": [
+    " Aracaju",
+    " Cuiabá",
+    " Florianópolis",
+    " Goiânia",
+    " Maceió",
+    " Manaus",
+    " Porto Alegre",
+    " Salvador",
+    " São Luís",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Bahia is",
+   "verdadeira": " Salvador",
+   "cands": [
+    " Aracaju",
+    " Campo Grande",
+    " Curitiba",
+    " Fortaleza",
+    " João Pessoa",
+    " Macapá",
+    " Palmas",
+    " Rio Branco",
+    " Salvador",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Ceará is",
+   "verdadeira": " Fortaleza",
+   "cands": [
+    " Belém",
+    " Boa Vista",
+    " Florianópolis",
+    " Fortaleza",
+    " Natal",
+    " Porto Alegre",
+    " Rio Branco",
+    " Salvador",
+    " Teresina",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Espírito Santo is",
+   "verdadeira": " Vitória",
+   "cands": [
+    " Belo Horizonte",
+    " Boa Vista",
+    " Cuiabá",
+    " Fortaleza",
+    " João Pessoa",
+    " Macapá",
+    " Maceió",
+    " Palmas",
+    " Salvador",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Goiás is",
+   "verdadeira": " Goiânia",
+   "cands": [
+    " Campo Grande",
+    " Cuiabá",
+    " Curitiba",
+    " Goiânia",
+    " João Pessoa",
+    " Natal",
+    " Palmas",
+    " Recife",
+    " Rio Branco",
+    " São Luís"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Maranhão is",
+   "verdadeira": " São Luís",
+   "cands": [
+    " Belo Horizonte",
+    " Boa Vista",
+    " Fortaleza",
+    " Goiânia",
+    " Macapá",
+    " Maceió",
+    " Manaus",
+    " Porto Velho",
+    " Rio Branco",
+    " São Luís"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Mato Grosso is",
+   "verdadeira": " Cuiabá",
+   "cands": [
+    " Belo Horizonte",
+    " Belém",
+    " Boa Vista",
+    " Cuiabá",
+    " Florianópolis",
+    " Natal",
+    " Palmas",
+    " Recife",
+    " São Luís",
+    " Teresina"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Mato Grosso do Sul is",
+   "verdadeira": " Campo Grande",
+   "cands": [
+    " Aracaju",
+    " Belo Horizonte",
+    " Boa Vista",
+    " Campo Grande",
+    " Curitiba",
+    " Florianópolis",
+    " Natal",
+    " Palmas",
+    " Porto Velho",
+    " Teresina"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Minas Gerais is",
+   "verdadeira": " Belo Horizonte",
+   "cands": [
+    " Belo Horizonte",
+    " Belém",
+    " Boa Vista",
+    " Curitiba",
+    " Florianópolis",
+    " Macapá",
+    " Palmas",
+    " Recife",
+    " São Luís",
+    " Teresina"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Pará is",
+   "verdadeira": " Belém",
+   "cands": [
+    " Belém",
+    " Boa Vista",
+    " Cuiabá",
+    " Florianópolis",
+    " Natal",
+    " Palmas",
+    " Porto Alegre",
+    " Recife",
+    " Salvador",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Paraíba is",
+   "verdadeira": " João Pessoa",
+   "cands": [
+    " Boa Vista",
+    " Campo Grande",
+    " Cuiabá",
+    " Curitiba",
+    " João Pessoa",
+    " Macapá",
+    " Manaus",
+    " Natal",
+    " Porto Velho",
+    " Salvador"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Paraná is",
+   "verdadeira": " Curitiba",
+   "cands": [
+    " Aracaju",
+    " Belém",
+    " Curitiba",
+    " Goiânia",
+    " Macapá",
+    " Maceió",
+    " Palmas",
+    " Porto Alegre",
+    " Porto Velho",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Pernambuco is",
+   "verdadeira": " Recife",
+   "cands": [
+    " Campo Grande",
+    " Cuiabá",
+    " Curitiba",
+    " Fortaleza",
+    " Macapá",
+    " Manaus",
+    " Palmas",
+    " Porto Velho",
+    " Recife",
+    " Teresina"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Piauí is",
+   "verdadeira": " Teresina",
+   "cands": [
+    " Florianópolis",
+    " Fortaleza",
+    " Goiânia",
+    " João Pessoa",
+    " Macapá",
+    " Manaus",
+    " Natal",
+    " Rio Branco",
+    " Teresina",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Rio Grande do Norte is",
+   "verdadeira": " Natal",
+   "cands": [
+    " Aracaju",
+    " Fortaleza",
+    " Goiânia",
+    " João Pessoa",
+    " Macapá",
+    " Maceió",
+    " Natal",
+    " Palmas",
+    " Rio Branco",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Rio Grande do Sul is",
+   "verdadeira": " Porto Alegre",
+   "cands": [
+    " Boa Vista",
+    " Campo Grande",
+    " Curitiba",
+    " Florianópolis",
+    " Maceió",
+    " Natal",
+    " Palmas",
+    " Porto Alegre",
+    " Porto Velho",
+    " Teresina"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Rondônia is",
+   "verdadeira": " Porto Velho",
+   "cands": [
+    " Campo Grande",
+    " Cuiabá",
+    " Fortaleza",
+    " Goiânia",
+    " Maceió",
+    " Palmas",
+    " Porto Velho",
+    " Recife",
+    " Rio Branco",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Roraima is",
+   "verdadeira": " Boa Vista",
+   "cands": [
+    " Aracaju",
+    " Belo Horizonte",
+    " Belém",
+    " Boa Vista",
+    " Curitiba",
+    " Fortaleza",
+    " Maceió",
+    " Porto Alegre",
+    " São Luís",
+    " Teresina"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Santa Catarina is",
+   "verdadeira": " Florianópolis",
+   "cands": [
+    " Belo Horizonte",
+    " Boa Vista",
+    " Florianópolis",
+    " Macapá",
+    " Natal",
+    " Porto Alegre",
+    " Recife",
+    " Salvador",
+    " São Luís",
+    " Teresina"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Sergipe is",
+   "verdadeira": " Aracaju",
+   "cands": [
+    " Aracaju",
+    " Belém",
+    " Boa Vista",
+    " Cuiabá",
+    " Florianópolis",
+    " Manaus",
+    " Porto Alegre",
+    " Salvador",
+    " São Luís",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Brazil",
+   "prefixo": "In Brazil, the capital of Tocantins is",
+   "verdadeira": " Palmas",
+   "cands": [
+    " Cuiabá",
+    " Florianópolis",
+    " Fortaleza",
+    " Goiânia",
+    " Macapá",
+    " Natal",
+    " Palmas",
+    " Porto Alegre",
+    " Porto Velho",
+    " Vitória"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Alberta is",
+   "verdadeira": " Edmonton",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Fredericton",
+    " Halifax",
+    " Iqaluit",
+    " Toronto",
+    " Victoria",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of British Columbia is",
+   "verdadeira": " Victoria",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Halifax",
+    " Regina",
+    " St. John's",
+    " Toronto",
+    " Victoria",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Manitoba is",
+   "verdadeira": " Winnipeg",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Fredericton",
+    " Halifax",
+    " Iqaluit",
+    " St. John's",
+    " Toronto",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of New Brunswick is",
+   "verdadeira": " Fredericton",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Fredericton",
+    " Halifax",
+    " St. John's",
+    " Toronto",
+    " Victoria",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Newfoundland and Labrador is",
+   "verdadeira": " St. John's",
+   "cands": [
+    " Charlottetown",
+    " Fredericton",
+    " Halifax",
+    " Regina",
+    " St. John's",
+    " Toronto",
+    " Victoria",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Nova Scotia is",
+   "verdadeira": " Halifax",
+   "cands": [
+    " Edmonton",
+    " Fredericton",
+    " Halifax",
+    " Iqaluit",
+    " Regina",
+    " St. John's",
+    " Toronto",
+    " Victoria",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Ontario is",
+   "verdadeira": " Toronto",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Fredericton",
+    " Halifax",
+    " Iqaluit",
+    " Regina",
+    " St. John's",
+    " Toronto",
+    " Victoria",
+    " Winnipeg"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Prince Edward Island is",
+   "verdadeira": " Charlottetown",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Fredericton",
+    " Iqaluit",
+    " St. John's",
+    " Toronto",
+    " Victoria",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Saskatchewan is",
+   "verdadeira": " Regina",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Fredericton",
+    " Halifax",
+    " Regina",
+    " St. John's",
+    " Victoria",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of the Northwest Territories is",
+   "verdadeira": " Yellowknife",
+   "cands": [
+    " Charlottetown",
+    " Fredericton",
+    " Halifax",
+    " Iqaluit",
+    " St. John's",
+    " Toronto",
+    " Victoria",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Nunavut is",
+   "verdadeira": " Iqaluit",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Fredericton",
+    " Halifax",
+    " Iqaluit",
+    " Regina",
+    " Toronto",
+    " Victoria",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Canada",
+   "prefixo": "In Canada, the capital of Yukon is",
+   "verdadeira": " Whitehorse",
+   "cands": [
+    " Charlottetown",
+    " Edmonton",
+    " Fredericton",
+    " Halifax",
+    " Regina",
+    " Toronto",
+    " Victoria",
+    " Whitehorse",
+    " Winnipeg",
+    " Yellowknife"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Baja California is",
+   "verdadeira": " Mexicali",
+   "cands": [
+    " Ciudad Victoria",
+    " Guadalajara",
+    " La Paz",
+    " Mexicali",
+    " Morelia",
+    " Pachuca",
+    " Tepic",
+    " Tuxtla Gutiérrez",
+    " Villahermosa",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Baja California Sur is",
+   "verdadeira": " La Paz",
+   "cands": [
+    " Chetumal",
+    " Culiacán",
+    " Guadalajara",
+    " Hermosillo",
+    " La Paz",
+    " Mexicali",
+    " Monterrey",
+    " Mérida",
+    " Pachuca",
+    " Villahermosa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Chiapas is",
+   "verdadeira": " Tuxtla Gutiérrez",
+   "cands": [
+    " Chetumal",
+    " Ciudad Victoria",
+    " Cuernavaca",
+    " Culiacán",
+    " Guadalajara",
+    " La Paz",
+    " Monterrey",
+    " Tuxtla Gutiérrez",
+    " Villahermosa",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Coahuila is",
+   "verdadeira": " Saltillo",
+   "cands": [
+    " Chetumal",
+    " Chilpancingo",
+    " Culiacán",
+    " Mexicali",
+    " Monterrey",
+    " Pachuca",
+    " Saltillo",
+    " Tepic",
+    " Villahermosa",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Guerrero is",
+   "verdadeira": " Chilpancingo",
+   "cands": [
+    " Chetumal",
+    " Chilpancingo",
+    " Culiacán",
+    " Guadalajara",
+    " Mexicali",
+    " Monterrey",
+    " Morelia",
+    " Tuxtla Gutiérrez",
+    " Villahermosa",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Hidalgo is",
+   "verdadeira": " Pachuca",
+   "cands": [
+    " Chetumal",
+    " Chilpancingo",
+    " Cuernavaca",
+    " Mexicali",
+    " Monterrey",
+    " Morelia",
+    " Mérida",
+    " Pachuca",
+    " Villahermosa",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Jalisco is",
+   "verdadeira": " Guadalajara",
+   "cands": [
+    " Chetumal",
+    " Culiacán",
+    " Guadalajara",
+    " Hermosillo",
+    " La Paz",
+    " Morelia",
+    " Mérida",
+    " Saltillo",
+    " Tepic",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Michoacán is",
+   "verdadeira": " Morelia",
+   "cands": [
+    " Chilpancingo",
+    " Cuernavaca",
+    " Culiacán",
+    " Hermosillo",
+    " Morelia",
+    " Mérida",
+    " Saltillo",
+    " Tepic",
+    " Tuxtla Gutiérrez",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Morelos is",
+   "verdadeira": " Cuernavaca",
+   "cands": [
+    " Cuernavaca",
+    " Culiacán",
+    " Hermosillo",
+    " La Paz",
+    " Mexicali",
+    " Pachuca",
+    " Saltillo",
+    " Tepic",
+    " Tuxtla Gutiérrez",
+    " Villahermosa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Nayarit is",
+   "verdadeira": " Tepic",
+   "cands": [
+    " Chetumal",
+    " Cuernavaca",
+    " Guadalajara",
+    " Monterrey",
+    " Morelia",
+    " Pachuca",
+    " Saltillo",
+    " Tepic",
+    " Tuxtla Gutiérrez",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Nuevo León is",
+   "verdadeira": " Monterrey",
+   "cands": [
+    " Chetumal",
+    " Chilpancingo",
+    " Cuernavaca",
+    " Hermosillo",
+    " La Paz",
+    " Mexicali",
+    " Monterrey",
+    " Mérida",
+    " Pachuca",
+    " Villahermosa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Quintana Roo is",
+   "verdadeira": " Chetumal",
+   "cands": [
+    " Chetumal",
+    " Chilpancingo",
+    " Cuernavaca",
+    " Culiacán",
+    " Guadalajara",
+    " Morelia",
+    " Mérida",
+    " Saltillo",
+    " Tuxtla Gutiérrez",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Sinaloa is",
+   "verdadeira": " Culiacán",
+   "cands": [
+    " Chilpancingo",
+    " Ciudad Victoria",
+    " Culiacán",
+    " Guadalajara",
+    " Mexicali",
+    " Mérida",
+    " Saltillo",
+    " Tepic",
+    " Villahermosa",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Sonora is",
+   "verdadeira": " Hermosillo",
+   "cands": [
+    " Cuernavaca",
+    " Hermosillo",
+    " La Paz",
+    " Morelia",
+    " Mérida",
+    " Pachuca",
+    " Saltillo",
+    " Tepic",
+    " Tuxtla Gutiérrez",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Tabasco is",
+   "verdadeira": " Villahermosa",
+   "cands": [
+    " Chetumal",
+    " Chilpancingo",
+    " Cuernavaca",
+    " Culiacán",
+    " Guadalajara",
+    " Monterrey",
+    " Mérida",
+    " Pachuca",
+    " Tuxtla Gutiérrez",
+    " Villahermosa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Tamaulipas is",
+   "verdadeira": " Ciudad Victoria",
+   "cands": [
+    " Chetumal",
+    " Chilpancingo",
+    " Ciudad Victoria",
+    " Culiacán",
+    " Hermosillo",
+    " La Paz",
+    " Pachuca",
+    " Saltillo",
+    " Villahermosa",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Veracruz is",
+   "verdadeira": " Xalapa",
+   "cands": [
+    " Chilpancingo",
+    " Cuernavaca",
+    " Culiacán",
+    " Guadalajara",
+    " La Paz",
+    " Monterrey",
+    " Mérida",
+    " Tepic",
+    " Villahermosa",
+    " Xalapa"
+   ]
+  },
+  {
+   "pais": "Mexico",
+   "prefixo": "In Mexico, the capital of Yucatán is",
+   "verdadeira": " Mérida",
+   "cands": [
+    " Chetumal",
+    " Cuernavaca",
+    " Culiacán",
+    " Guadalajara",
+    " Hermosillo",
+    " Monterrey",
+    " Mérida",
+    " Saltillo",
+    " Tepic",
+    " Villahermosa"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Arunachal Pradesh is",
+   "verdadeira": " Itanagar",
+   "cands": [
+    " Agartala",
+    " Bhopal",
+    " Chandigarh",
+    " Dispur",
+    " Gangtok",
+    " Itanagar",
+    " Lucknow",
+    " Raipur",
+    " Shillong",
+    " Shimla"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Assam is",
+   "verdadeira": " Dispur",
+   "cands": [
+    " Agartala",
+    " Aizawl",
+    " Bengaluru",
+    " Chennai",
+    " Dispur",
+    " Gangtok",
+    " Itanagar",
+    " Mumbai",
+    " Shimla",
+    " Thiruvananthapuram"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Bihar is",
+   "verdadeira": " Patna",
+   "cands": [
+    " Bhopal",
+    " Chennai",
+    " Dispur",
+    " Itanagar",
+    " Kolkata",
+    " Panaji",
+    " Patna",
+    " Raipur",
+    " Shimla",
+    " Thiruvananthapuram"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Chhattisgarh is",
+   "verdadeira": " Raipur",
+   "cands": [
+    " Bengaluru",
+    " Chennai",
+    " Gandhinagar",
+    " Gangtok",
+    " Lucknow",
+    " Panaji",
+    " Patna",
+    " Raipur",
+    " Ranchi",
+    " Shillong"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Goa is",
+   "verdadeira": " Panaji",
+   "cands": [
+    " Agartala",
+    " Bhopal",
+    " Chandigarh",
+    " Chennai",
+    " Kohima",
+    " Kolkata",
+    " Mumbai",
+    " Panaji",
+    " Ranchi",
+    " Shillong"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Gujarat is",
+   "verdadeira": " Gandhinagar",
+   "cands": [
+    " Aizawl",
+    " Bengaluru",
+    " Chandigarh",
+    " Gandhinagar",
+    " Imphal",
+    " Itanagar",
+    " Kohima",
+    " Patna",
+    " Shillong",
+    " Shimla"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Haryana is",
+   "verdadeira": " Chandigarh",
+   "cands": [
+    " Bhubaneswar",
+    " Chandigarh",
+    " Gandhinagar",
+    " Gangtok",
+    " Hyderabad",
+    " Jaipur",
+    " Kohima",
+    " Panaji",
+    " Ranchi",
+    " Thiruvananthapuram"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Himachal Pradesh is",
+   "verdadeira": " Shimla",
+   "cands": [
+    " Aizawl",
+    " Bengaluru",
+    " Bhopal",
+    " Bhubaneswar",
+    " Hyderabad",
+    " Jaipur",
+    " Kohima",
+    " Lucknow",
+    " Raipur",
+    " Shimla"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Jharkhand is",
+   "verdadeira": " Ranchi",
+   "cands": [
+    " Bengaluru",
+    " Bhubaneswar",
+    " Chennai",
+    " Imphal",
+    " Itanagar",
+    " Kohima",
+    " Kolkata",
+    " Lucknow",
+    " Raipur",
+    " Ranchi"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Karnataka is",
+   "verdadeira": " Bengaluru",
+   "cands": [
+    " Bengaluru",
+    " Bhubaneswar",
+    " Chennai",
+    " Gangtok",
+    " Hyderabad",
+    " Jaipur",
+    " Kolkata",
+    " Panaji",
+    " Raipur",
+    " Ranchi"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Kerala is",
+   "verdadeira": " Thiruvananthapuram",
+   "cands": [
+    " Aizawl",
+    " Gangtok",
+    " Imphal",
+    " Jaipur",
+    " Mumbai",
+    " Panaji",
+    " Patna",
+    " Ranchi",
+    " Shimla",
+    " Thiruvananthapuram"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Madhya Pradesh is",
+   "verdadeira": " Bhopal",
+   "cands": [
+    " Agartala",
+    " Aizawl",
+    " Bhopal",
+    " Gandhinagar",
+    " Hyderabad",
+    " Itanagar",
+    " Kolkata",
+    " Panaji",
+    " Shimla",
+    " Thiruvananthapuram"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Maharashtra is",
+   "verdadeira": " Mumbai",
+   "cands": [
+    " Bhubaneswar",
+    " Chennai",
+    " Gandhinagar",
+    " Imphal",
+    " Kohima",
+    " Kolkata",
+    " Mumbai",
+    " Panaji",
+    " Raipur",
+    " Shillong"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Manipur is",
+   "verdadeira": " Imphal",
+   "cands": [
+    " Bengaluru",
+    " Bhopal",
+    " Bhubaneswar",
+    " Chandigarh",
+    " Imphal",
+    " Kohima",
+    " Panaji",
+    " Raipur",
+    " Ranchi",
+    " Shillong"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Meghalaya is",
+   "verdadeira": " Shillong",
+   "cands": [
+    " Chandigarh",
+    " Chennai",
+    " Imphal",
+    " Jaipur",
+    " Kohima",
+    " Mumbai",
+    " Panaji",
+    " Ranchi",
+    " Shillong",
+    " Thiruvananthapuram"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Mizoram is",
+   "verdadeira": " Aizawl",
+   "cands": [
+    " Agartala",
+    " Aizawl",
+    " Bengaluru",
+    " Bhopal",
+    " Bhubaneswar",
+    " Gandhinagar",
+    " Gangtok",
+    " Kolkata",
+    " Panaji",
+    " Ranchi"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Nagaland is",
+   "verdadeira": " Kohima",
+   "cands": [
+    " Agartala",
+    " Chennai",
+    " Imphal",
+    " Itanagar",
+    " Kohima",
+    " Kolkata",
+    " Lucknow",
+    " Patna",
+    " Ranchi",
+    " Shillong"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Odisha is",
+   "verdadeira": " Bhubaneswar",
+   "cands": [
+    " Agartala",
+    " Bengaluru",
+    " Bhubaneswar",
+    " Chandigarh",
+    " Chennai",
+    " Itanagar",
+    " Kohima",
+    " Lucknow",
+    " Mumbai",
+    " Ranchi"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Punjab is",
+   "verdadeira": " Chandigarh",
+   "cands": [
+    " Aizawl",
+    " Bhopal",
+    " Chandigarh",
+    " Dispur",
+    " Imphal",
+    " Kohima",
+    " Kolkata",
+    " Panaji",
+    " Raipur",
+    " Shillong"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Rajasthan is",
+   "verdadeira": " Jaipur",
+   "cands": [
+    " Agartala",
+    " Aizawl",
+    " Bhopal",
+    " Chandigarh",
+    " Chennai",
+    " Gandhinagar",
+    " Itanagar",
+    " Jaipur",
+    " Lucknow",
+    " Thiruvananthapuram"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Sikkim is",
+   "verdadeira": " Gangtok",
+   "cands": [
+    " Bengaluru",
+    " Bhubaneswar",
+    " Gandhinagar",
+    " Gangtok",
+    " Imphal",
+    " Kohima",
+    " Kolkata",
+    " Mumbai",
+    " Patna",
+    " Shimla"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Tamil Nadu is",
+   "verdadeira": " Chennai",
+   "cands": [
+    " Aizawl",
+    " Bengaluru",
+    " Bhubaneswar",
+    " Chennai",
+    " Gandhinagar",
+    " Imphal",
+    " Kolkata",
+    " Mumbai",
+    " Shimla",
+    " Thiruvananthapuram"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Telangana is",
+   "verdadeira": " Hyderabad",
+   "cands": [
+    " Agartala",
+    " Aizawl",
+    " Bhopal",
+    " Chennai",
+    " Gandhinagar",
+    " Hyderabad",
+    " Imphal",
+    " Itanagar",
+    " Jaipur",
+    " Lucknow"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Tripura is",
+   "verdadeira": " Agartala",
+   "cands": [
+    " Agartala",
+    " Bengaluru",
+    " Bhopal",
+    " Dispur",
+    " Gandhinagar",
+    " Itanagar",
+    " Jaipur",
+    " Kohima",
+    " Patna",
+    " Ranchi"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of Uttar Pradesh is",
+   "verdadeira": " Lucknow",
+   "cands": [
+    " Agartala",
+    " Bhubaneswar",
+    " Chandigarh",
+    " Gandhinagar",
+    " Hyderabad",
+    " Imphal",
+    " Kohima",
+    " Lucknow",
+    " Panaji",
+    " Patna"
+   ]
+  },
+  {
+   "pais": "India",
+   "prefixo": "In India, the capital of West Bengal is",
+   "verdadeira": " Kolkata",
+   "cands": [
+    " Aizawl",
+    " Bengaluru",
+    " Bhubaneswar",
+    " Chandigarh",
+    " Gangtok",
+    " Hyderabad",
+    " Imphal",
+    " Kolkata",
+    " Ranchi",
+    " Shillong"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Anhui is",
+   "verdadeira": " Hefei",
+   "cands": [
+    " Hangzhou",
+    " Hefei",
+    " Lanzhou",
+    " Lhasa",
+    " Nanning",
+    " Shijiazhuang",
+    " Taiyuan",
+    " Urumqi",
+    " Xi'an",
+    " Yinchuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Fujian is",
+   "verdadeira": " Fuzhou",
+   "cands": [
+    " Changchun",
+    " Chengdu",
+    " Fuzhou",
+    " Lanzhou",
+    " Lhasa",
+    " Shenyang",
+    " Taiyuan",
+    " Urumqi",
+    " Yinchuan",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Gansu is",
+   "verdadeira": " Lanzhou",
+   "cands": [
+    " Hangzhou",
+    " Hefei",
+    " Lanzhou",
+    " Nanchang",
+    " Shenyang",
+    " Shijiazhuang",
+    " Urumqi",
+    " Xi'an",
+    " Yinchuan",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Guangdong is",
+   "verdadeira": " Guangzhou",
+   "cands": [
+    " Changsha",
+    " Chengdu",
+    " Fuzhou",
+    " Guangzhou",
+    " Harbin",
+    " Lhasa",
+    " Nanjing",
+    " Shenyang",
+    " Urumqi",
+    " Xi'an"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Guizhou is",
+   "verdadeira": " Guiyang",
+   "cands": [
+    " Changchun",
+    " Guiyang",
+    " Harbin",
+    " Hohhot",
+    " Lanzhou",
+    " Nanchang",
+    " Nanning",
+    " Taiyuan",
+    " Xi'an",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Hainan is",
+   "verdadeira": " Haikou",
+   "cands": [
+    " Haikou",
+    " Harbin",
+    " Jinan",
+    " Lanzhou",
+    " Nanchang",
+    " Nanjing",
+    " Shenyang",
+    " Urumqi",
+    " Xi'an",
+    " Yinchuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Hebei is",
+   "verdadeira": " Shijiazhuang",
+   "cands": [
+    " Chengdu",
+    " Guangzhou",
+    " Hangzhou",
+    " Harbin",
+    " Hohhot",
+    " Jinan",
+    " Lhasa",
+    " Shijiazhuang",
+    " Taiyuan",
+    " Yinchuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Heilongjiang is",
+   "verdadeira": " Harbin",
+   "cands": [
+    " Changsha",
+    " Chengdu",
+    " Guiyang",
+    " Haikou",
+    " Harbin",
+    " Kunming",
+    " Lhasa",
+    " Nanning",
+    " Urumqi",
+    " Xining"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Henan is",
+   "verdadeira": " Zhengzhou",
+   "cands": [
+    " Changchun",
+    " Fuzhou",
+    " Guangzhou",
+    " Hohhot",
+    " Nanjing",
+    " Nanning",
+    " Urumqi",
+    " Wuhan",
+    " Yinchuan",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Hubei is",
+   "verdadeira": " Wuhan",
+   "cands": [
+    " Guangzhou",
+    " Haikou",
+    " Harbin",
+    " Hohhot",
+    " Jinan",
+    " Nanchang",
+    " Shijiazhuang",
+    " Taiyuan",
+    " Urumqi",
+    " Wuhan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Hunan is",
+   "verdadeira": " Changsha",
+   "cands": [
+    " Changsha",
+    " Fuzhou",
+    " Guiyang",
+    " Hohhot",
+    " Kunming",
+    " Lhasa",
+    " Shenyang",
+    " Urumqi",
+    " Xi'an",
+    " Xining"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Jiangsu is",
+   "verdadeira": " Nanjing",
+   "cands": [
+    " Chengdu",
+    " Fuzhou",
+    " Hefei",
+    " Jinan",
+    " Kunming",
+    " Lanzhou",
+    " Lhasa",
+    " Nanjing",
+    " Nanning",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Jiangxi is",
+   "verdadeira": " Nanchang",
+   "cands": [
+    " Chengdu",
+    " Guangzhou",
+    " Guiyang",
+    " Hohhot",
+    " Lhasa",
+    " Nanchang",
+    " Nanjing",
+    " Shenyang",
+    " Xi'an",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Jilin is",
+   "verdadeira": " Changchun",
+   "cands": [
+    " Changchun",
+    " Changsha",
+    " Fuzhou",
+    " Harbin",
+    " Hefei",
+    " Kunming",
+    " Nanchang",
+    " Shenyang",
+    " Shijiazhuang",
+    " Taiyuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Liaoning is",
+   "verdadeira": " Shenyang",
+   "cands": [
+    " Changchun",
+    " Chengdu",
+    " Fuzhou",
+    " Harbin",
+    " Lanzhou",
+    " Lhasa",
+    " Nanjing",
+    " Nanning",
+    " Shenyang",
+    " Xi'an"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Qinghai is",
+   "verdadeira": " Xining",
+   "cands": [
+    " Changchun",
+    " Guangzhou",
+    " Hangzhou",
+    " Harbin",
+    " Hohhot",
+    " Kunming",
+    " Lanzhou",
+    " Urumqi",
+    " Xining",
+    " Yinchuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Shaanxi is",
+   "verdadeira": " Xi'an",
+   "cands": [
+    " Changchun",
+    " Guiyang",
+    " Harbin",
+    " Hefei",
+    " Jinan",
+    " Nanchang",
+    " Nanning",
+    " Wuhan",
+    " Xi'an",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Shandong is",
+   "verdadeira": " Jinan",
+   "cands": [
+    " Changchun",
+    " Fuzhou",
+    " Haikou",
+    " Hangzhou",
+    " Jinan",
+    " Kunming",
+    " Lhasa",
+    " Nanchang",
+    " Nanjing",
+    " Urumqi"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Shanxi is",
+   "verdadeira": " Taiyuan",
+   "cands": [
+    " Guiyang",
+    " Hangzhou",
+    " Hefei",
+    " Hohhot",
+    " Kunming",
+    " Shenyang",
+    " Shijiazhuang",
+    " Taiyuan",
+    " Wuhan",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Sichuan is",
+   "verdadeira": " Chengdu",
+   "cands": [
+    " Chengdu",
+    " Guangzhou",
+    " Guiyang",
+    " Hohhot",
+    " Kunming",
+    " Lanzhou",
+    " Nanchang",
+    " Shijiazhuang",
+    " Urumqi",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Yunnan is",
+   "verdadeira": " Kunming",
+   "cands": [
+    " Changsha",
+    " Hangzhou",
+    " Hohhot",
+    " Jinan",
+    " Kunming",
+    " Lanzhou",
+    " Nanjing",
+    " Nanning",
+    " Shenyang",
+    " Yinchuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Zhejiang is",
+   "verdadeira": " Hangzhou",
+   "cands": [
+    " Chengdu",
+    " Fuzhou",
+    " Guangzhou",
+    " Guiyang",
+    " Hangzhou",
+    " Kunming",
+    " Lhasa",
+    " Nanjing",
+    " Nanning",
+    " Yinchuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Inner Mongolia is",
+   "verdadeira": " Hohhot",
+   "cands": [
+    " Changchun",
+    " Chengdu",
+    " Fuzhou",
+    " Guiyang",
+    " Hohhot",
+    " Lhasa",
+    " Nanjing",
+    " Shenyang",
+    " Taiyuan",
+    " Xi'an"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Guangxi is",
+   "verdadeira": " Nanning",
+   "cands": [
+    " Chengdu",
+    " Fuzhou",
+    " Harbin",
+    " Hohhot",
+    " Lanzhou",
+    " Nanning",
+    " Shenyang",
+    " Urumqi",
+    " Xi'an",
+    " Yinchuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Tibet is",
+   "verdadeira": " Lhasa",
+   "cands": [
+    " Guangzhou",
+    " Guiyang",
+    " Hefei",
+    " Lhasa",
+    " Nanjing",
+    " Nanning",
+    " Shenyang",
+    " Taiyuan",
+    " Xi'an",
+    " Xining"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Ningxia is",
+   "verdadeira": " Yinchuan",
+   "cands": [
+    " Changsha",
+    " Guangzhou",
+    " Kunming",
+    " Nanchang",
+    " Shenyang",
+    " Shijiazhuang",
+    " Taiyuan",
+    " Urumqi",
+    " Xi'an",
+    " Yinchuan"
+   ]
+  },
+  {
+   "pais": "China",
+   "prefixo": "In China, the capital of Xinjiang is",
+   "verdadeira": " Urumqi",
+   "cands": [
+    " Changsha",
+    " Hangzhou",
+    " Jinan",
+    " Kunming",
+    " Lanzhou",
+    " Taiyuan",
+    " Urumqi",
+    " Wuhan",
+    " Xi'an",
+    " Zhengzhou"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of North Sumatra is",
+   "verdadeira": " Medan",
+   "cands": [
+    " Ambon",
+    " Kupang",
+    " Manokwari",
+    " Medan",
+    " Palangka Raya",
+    " Palembang",
+    " Pangkal Pinang",
+    " Pekanbaru",
+    " Pontianak",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of West Sumatra is",
+   "verdadeira": " Padang",
+   "cands": [
+    " Ambon",
+    " Bandung",
+    " Kendari",
+    " Mataram",
+    " Padang",
+    " Palu",
+    " Samarinda",
+    " Serang",
+    " Sofifi",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Riau is",
+   "verdadeira": " Pekanbaru",
+   "cands": [
+    " Jayapura",
+    " Kendari",
+    " Kupang",
+    " Manado",
+    " Manokwari",
+    " Mataram",
+    " Palembang",
+    " Pekanbaru",
+    " Semarang",
+    " Tanjung Pinang"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of South Sumatra is",
+   "verdadeira": " Palembang",
+   "cands": [
+    " Jayapura",
+    " Kupang",
+    " Makassar",
+    " Manado",
+    " Palangka Raya",
+    " Palembang",
+    " Palu",
+    " Sofifi",
+    " Tanjung Pinang",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of the Bangka Belitung Islands is",
+   "verdadeira": " Pangkal Pinang",
+   "cands": [
+    " Jayapura",
+    " Makassar",
+    " Manado",
+    " Mataram",
+    " Padang",
+    " Pangkal Pinang",
+    " Pekanbaru",
+    " Surabaya",
+    " Tanjung Pinang",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of the Riau Islands is",
+   "verdadeira": " Tanjung Pinang",
+   "cands": [
+    " Kendari",
+    " Kupang",
+    " Mamuju",
+    " Manado",
+    " Padang",
+    " Palembang",
+    " Pangkal Pinang",
+    " Pontianak",
+    " Sofifi",
+    " Tanjung Pinang"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of West Java is",
+   "verdadeira": " Bandung",
+   "cands": [
+    " Bandung",
+    " Denpasar",
+    " Manado",
+    " Manokwari",
+    " Medan",
+    " Padang",
+    " Palu",
+    " Pangkal Pinang",
+    " Semarang",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Central Java is",
+   "verdadeira": " Semarang",
+   "cands": [
+    " Bandung",
+    " Denpasar",
+    " Jayapura",
+    " Makassar",
+    " Mamuju",
+    " Manokwari",
+    " Padang",
+    " Pangkal Pinang",
+    " Semarang",
+    " Sofifi"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of East Java is",
+   "verdadeira": " Surabaya",
+   "cands": [
+    " Ambon",
+    " Bandung",
+    " Jayapura",
+    " Kendari",
+    " Manado",
+    " Padang",
+    " Palembang",
+    " Pekanbaru",
+    " Samarinda",
+    " Surabaya"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Banten is",
+   "verdadeira": " Serang",
+   "cands": [
+    " Jayapura",
+    " Kupang",
+    " Mamuju",
+    " Medan",
+    " Padang",
+    " Pekanbaru",
+    " Samarinda",
+    " Serang",
+    " Surabaya",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Bali is",
+   "verdadeira": " Denpasar",
+   "cands": [
+    " Denpasar",
+    " Makassar",
+    " Manokwari",
+    " Medan",
+    " Palu",
+    " Pangkal Pinang",
+    " Pekanbaru",
+    " Pontianak",
+    " Semarang",
+    " Serang"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of West Nusa Tenggara is",
+   "verdadeira": " Mataram",
+   "cands": [
+    " Ambon",
+    " Denpasar",
+    " Makassar",
+    " Mataram",
+    " Padang",
+    " Palu",
+    " Pekanbaru",
+    " Samarinda",
+    " Serang",
+    " Tanjung Pinang"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of East Nusa Tenggara is",
+   "verdadeira": " Kupang",
+   "cands": [
+    " Bandung",
+    " Kendari",
+    " Kupang",
+    " Makassar",
+    " Medan",
+    " Palembang",
+    " Palu",
+    " Pekanbaru",
+    " Surabaya",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of West Kalimantan is",
+   "verdadeira": " Pontianak",
+   "cands": [
+    " Ambon",
+    " Bandung",
+    " Jayapura",
+    " Makassar",
+    " Padang",
+    " Pontianak",
+    " Semarang",
+    " Sofifi",
+    " Tanjung Pinang",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Central Kalimantan is",
+   "verdadeira": " Palangka Raya",
+   "cands": [
+    " Jayapura",
+    " Makassar",
+    " Mamuju",
+    " Manado",
+    " Mataram",
+    " Medan",
+    " Palangka Raya",
+    " Serang",
+    " Sofifi",
+    " Surabaya"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of East Kalimantan is",
+   "verdadeira": " Samarinda",
+   "cands": [
+    " Bandung",
+    " Denpasar",
+    " Manokwari",
+    " Padang",
+    " Palu",
+    " Pontianak",
+    " Samarinda",
+    " Semarang",
+    " Serang",
+    " Tanjung Pinang"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of North Kalimantan is",
+   "verdadeira": " Tanjung Selor",
+   "cands": [
+    " Ambon",
+    " Bandung",
+    " Denpasar",
+    " Jayapura",
+    " Makassar",
+    " Manokwari",
+    " Palu",
+    " Samarinda",
+    " Semarang",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of North Sulawesi is",
+   "verdadeira": " Manado",
+   "cands": [
+    " Bandung",
+    " Denpasar",
+    " Jayapura",
+    " Kendari",
+    " Manado",
+    " Mataram",
+    " Padang",
+    " Palangka Raya",
+    " Samarinda",
+    " Semarang"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Central Sulawesi is",
+   "verdadeira": " Palu",
+   "cands": [
+    " Ambon",
+    " Jayapura",
+    " Kendari",
+    " Medan",
+    " Palu",
+    " Pekanbaru",
+    " Samarinda",
+    " Serang",
+    " Sofifi",
+    " Tanjung Selor"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of South Sulawesi is",
+   "verdadeira": " Makassar",
+   "cands": [
+    " Ambon",
+    " Jayapura",
+    " Makassar",
+    " Mamuju",
+    " Manokwari",
+    " Palangka Raya",
+    " Palu",
+    " Serang",
+    " Sofifi",
+    " Surabaya"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Southeast Sulawesi is",
+   "verdadeira": " Kendari",
+   "cands": [
+    " Denpasar",
+    " Jayapura",
+    " Kendari",
+    " Makassar",
+    " Manado",
+    " Medan",
+    " Palangka Raya",
+    " Samarinda",
+    " Serang",
+    " Tanjung Pinang"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of West Sulawesi is",
+   "verdadeira": " Mamuju",
+   "cands": [
+    " Jayapura",
+    " Kendari",
+    " Kupang",
+    " Mamuju",
+    " Manado",
+    " Mataram",
+    " Medan",
+    " Padang",
+    " Palu",
+    " Sofifi"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Maluku is",
+   "verdadeira": " Ambon",
+   "cands": [
+    " Ambon",
+    " Denpasar",
+    " Mamuju",
+    " Manado",
+    " Manokwari",
+    " Mataram",
+    " Palu",
+    " Samarinda",
+    " Serang",
+    " Surabaya"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of North Maluku is",
+   "verdadeira": " Sofifi",
+   "cands": [
+    " Bandung",
+    " Kendari",
+    " Makassar",
+    " Manokwari",
+    " Padang",
+    " Palangka Raya",
+    " Palembang",
+    " Pontianak",
+    " Serang",
+    " Sofifi"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of Papua is",
+   "verdadeira": " Jayapura",
+   "cands": [
+    " Denpasar",
+    " Jayapura",
+    " Kupang",
+    " Manado",
+    " Mataram",
+    " Padang",
+    " Palu",
+    " Pekanbaru",
+    " Pontianak",
+    " Surabaya"
+   ]
+  },
+  {
+   "pais": "Indonesia",
+   "prefixo": "In Indonesia, the capital of West Papua is",
+   "verdadeira": " Manokwari",
+   "cands": [
+    " Ambon",
+    " Mamuju",
+    " Manokwari",
+    " Mataram",
+    " Medan",
+    " Palembang",
+    " Pangkal Pinang",
+    " Pekanbaru",
+    " Semarang",
+    " Sofifi"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Abia is",
+   "verdadeira": " Umuahia",
+   "cands": [
+    " Abakaliki",
+    " Akure",
+    " Awka",
+    " Damaturu",
+    " Jos",
+    " Lokoja",
+    " Maiduguri",
+    " Owerri",
+    " Umuahia",
+    " Uyo"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Adamawa is",
+   "verdadeira": " Yola",
+   "cands": [
+    " Akure",
+    " Awka",
+    " Benin City",
+    " Damaturu",
+    " Jalingo",
+    " Minna",
+    " Osogbo",
+    " Port Harcourt",
+    " Uyo",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Akwa Ibom is",
+   "verdadeira": " Uyo",
+   "cands": [
+    " Akure",
+    " Damaturu",
+    " Dutse",
+    " Ilorin",
+    " Jos",
+    " Lokoja",
+    " Minna",
+    " Port Harcourt",
+    " Uyo",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Anambra is",
+   "verdadeira": " Awka",
+   "cands": [
+    " Abakaliki",
+    " Abeokuta",
+    " Awka",
+    " Ilorin",
+    " Jalingo",
+    " Lafia",
+    " Maiduguri",
+    " Port Harcourt",
+    " Uyo",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Bayelsa is",
+   "verdadeira": " Yenagoa",
+   "cands": [
+    " Abakaliki",
+    " Akure",
+    " Calabar",
+    " Damaturu",
+    " Gusau",
+    " Lokoja",
+    " Makurdi",
+    " Osogbo",
+    " Yenagoa",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Benue is",
+   "verdadeira": " Makurdi",
+   "cands": [
+    " Akure",
+    " Calabar",
+    " Dutse",
+    " Maiduguri",
+    " Makurdi",
+    " Minna",
+    " Port Harcourt",
+    " Umuahia",
+    " Uyo",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Borno is",
+   "verdadeira": " Maiduguri",
+   "cands": [
+    " Akure",
+    " Asaba",
+    " Awka",
+    " Ibadan",
+    " Ikeja",
+    " Ilorin",
+    " Maiduguri",
+    " Minna",
+    " Uyo",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Cross River is",
+   "verdadeira": " Calabar",
+   "cands": [
+    " Asaba",
+    " Benin City",
+    " Calabar",
+    " Dutse",
+    " Ibadan",
+    " Jos",
+    " Lokoja",
+    " Maiduguri",
+    " Makurdi",
+    " Uyo"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Delta is",
+   "verdadeira": " Asaba",
+   "cands": [
+    " Asaba",
+    " Benin City",
+    " Calabar",
+    " Ibadan",
+    " Ilorin",
+    " Jos",
+    " Makurdi",
+    " Osogbo",
+    " Yenagoa",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Ebonyi is",
+   "verdadeira": " Abakaliki",
+   "cands": [
+    " Abakaliki",
+    " Abeokuta",
+    " Calabar",
+    " Damaturu",
+    " Ibadan",
+    " Ikeja",
+    " Lokoja",
+    " Umuahia",
+    " Uyo",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Edo is",
+   "verdadeira": " Benin City",
+   "cands": [
+    " Abeokuta",
+    " Asaba",
+    " Benin City",
+    " Calabar",
+    " Ikeja",
+    " Ilorin",
+    " Jalingo",
+    " Lafia",
+    " Umuahia",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Imo is",
+   "verdadeira": " Owerri",
+   "cands": [
+    " Abakaliki",
+    " Benin City",
+    " Calabar",
+    " Gusau",
+    " Ibadan",
+    " Ikeja",
+    " Ilorin",
+    " Lafia",
+    " Owerri",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Jigawa is",
+   "verdadeira": " Dutse",
+   "cands": [
+    " Akure",
+    " Calabar",
+    " Dutse",
+    " Ikeja",
+    " Ilorin",
+    " Jalingo",
+    " Jos",
+    " Osogbo",
+    " Umuahia",
+    " Uyo"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Kogi is",
+   "verdadeira": " Lokoja",
+   "cands": [
+    " Abakaliki",
+    " Asaba",
+    " Calabar",
+    " Damaturu",
+    " Dutse",
+    " Gusau",
+    " Jalingo",
+    " Lokoja",
+    " Osogbo",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Kwara is",
+   "verdadeira": " Ilorin",
+   "cands": [
+    " Akure",
+    " Dutse",
+    " Ibadan",
+    " Ikeja",
+    " Ilorin",
+    " Jalingo",
+    " Jos",
+    " Lafia",
+    " Owerri",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Lagos is",
+   "verdadeira": " Ikeja",
+   "cands": [
+    " Abeokuta",
+    " Awka",
+    " Benin City",
+    " Calabar",
+    " Ikeja",
+    " Ilorin",
+    " Jos",
+    " Lafia",
+    " Makurdi",
+    " Uyo"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Nasarawa is",
+   "verdadeira": " Lafia",
+   "cands": [
+    " Abeokuta",
+    " Akure",
+    " Calabar",
+    " Damaturu",
+    " Dutse",
+    " Ilorin",
+    " Jos",
+    " Lafia",
+    " Minna",
+    " Osogbo"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Niger is",
+   "verdadeira": " Minna",
+   "cands": [
+    " Abeokuta",
+    " Awka",
+    " Benin City",
+    " Ikeja",
+    " Ilorin",
+    " Maiduguri",
+    " Minna",
+    " Osogbo",
+    " Owerri",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Ogun is",
+   "verdadeira": " Abeokuta",
+   "cands": [
+    " Abakaliki",
+    " Abeokuta",
+    " Awka",
+    " Damaturu",
+    " Ibadan",
+    " Jalingo",
+    " Jos",
+    " Maiduguri",
+    " Uyo",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Ondo is",
+   "verdadeira": " Akure",
+   "cands": [
+    " Abeokuta",
+    " Akure",
+    " Asaba",
+    " Awka",
+    " Gusau",
+    " Jalingo",
+    " Lokoja",
+    " Maiduguri",
+    " Makurdi",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Osun is",
+   "verdadeira": " Osogbo",
+   "cands": [
+    " Abakaliki",
+    " Damaturu",
+    " Ikeja",
+    " Ilorin",
+    " Lokoja",
+    " Maiduguri",
+    " Osogbo",
+    " Port Harcourt",
+    " Umuahia",
+    " Uyo"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Oyo is",
+   "verdadeira": " Ibadan",
+   "cands": [
+    " Asaba",
+    " Awka",
+    " Benin City",
+    " Dutse",
+    " Ibadan",
+    " Ikeja",
+    " Lokoja",
+    " Maiduguri",
+    " Uyo",
+    " Yola"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Plateau is",
+   "verdadeira": " Jos",
+   "cands": [
+    " Abeokuta",
+    " Akure",
+    " Awka",
+    " Damaturu",
+    " Gusau",
+    " Ibadan",
+    " Ilorin",
+    " Jalingo",
+    " Jos",
+    " Port Harcourt"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Rivers is",
+   "verdadeira": " Port Harcourt",
+   "cands": [
+    " Abeokuta",
+    " Asaba",
+    " Ikeja",
+    " Jos",
+    " Lafia",
+    " Lokoja",
+    " Maiduguri",
+    " Osogbo",
+    " Owerri",
+    " Port Harcourt"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Taraba is",
+   "verdadeira": " Jalingo",
+   "cands": [
+    " Abakaliki",
+    " Akure",
+    " Asaba",
+    " Benin City",
+    " Damaturu",
+    " Gusau",
+    " Jalingo",
+    " Lafia",
+    " Makurdi",
+    " Minna"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Yobe is",
+   "verdadeira": " Damaturu",
+   "cands": [
+    " Asaba",
+    " Awka",
+    " Damaturu",
+    " Ibadan",
+    " Makurdi",
+    " Owerri",
+    " Port Harcourt",
+    " Umuahia",
+    " Uyo",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Nigeria",
+   "prefixo": "In Nigeria, the capital of Zamfara is",
+   "verdadeira": " Gusau",
+   "cands": [
+    " Abakaliki",
+    " Abeokuta",
+    " Awka",
+    " Gusau",
+    " Ibadan",
+    " Lafia",
+    " Maiduguri",
+    " Minna",
+    " Umuahia",
+    " Yenagoa"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of Buenos Aires Province is",
+   "verdadeira": " La Plata",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of Chaco is",
+   "verdadeira": " Resistencia",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of Chubut is",
+   "verdadeira": " Rawson",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of Entre Ríos is",
+   "verdadeira": " Paraná",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of La Pampa is",
+   "verdadeira": " Santa Rosa",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of Misiones is",
+   "verdadeira": " Posadas",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of Río Negro is",
+   "verdadeira": " Viedma",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of Santa Cruz is",
+   "verdadeira": " Río Gallegos",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Argentina",
+   "prefixo": "In Argentina, the capital of Tierra del Fuego is",
+   "verdadeira": " Ushuaia",
+   "cands": [
+    " La Plata",
+    " Paraná",
+    " Posadas",
+    " Rawson",
+    " Resistencia",
+    " Río Gallegos",
+    " Santa Rosa",
+    " Ushuaia",
+    " Viedma"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Amazonas is",
+   "verdadeira": " Leticia",
+   "cands": [
+    " Cartagena",
+    " Ibagué",
+    " Leticia",
+    " Manizales",
+    " Medellín",
+    " Montería",
+    " Puerto Carreño",
+    " Quibdó",
+    " Santa Marta",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Antioquia is",
+   "verdadeira": " Medellín",
+   "cands": [
+    " Cali",
+    " Cúcuta",
+    " Inírida",
+    " Manizales",
+    " Medellín",
+    " Popayán",
+    " Riohacha",
+    " Santa Marta",
+    " Valledupar",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Atlántico is",
+   "verdadeira": " Barranquilla",
+   "cands": [
+    " Barranquilla",
+    " Bogotá",
+    " Cali",
+    " Florencia",
+    " Ibagué",
+    " Leticia",
+    " Pasto",
+    " Popayán",
+    " Tunja",
+    " Valledupar"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Bolívar is",
+   "verdadeira": " Cartagena",
+   "cands": [
+    " Armenia",
+    " Bogotá",
+    " Cartagena",
+    " Inírida",
+    " Manizales",
+    " Mitú",
+    " Pasto",
+    " Pereira",
+    " Popayán",
+    " Villavicencio"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Boyacá is",
+   "verdadeira": " Tunja",
+   "cands": [
+    " Bogotá",
+    " Cali",
+    " Ibagué",
+    " Inírida",
+    " Manizales",
+    " Mitú",
+    " Montería",
+    " Quibdó",
+    " Santa Marta",
+    " Tunja"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Caldas is",
+   "verdadeira": " Manizales",
+   "cands": [
+    " Armenia",
+    " Barranquilla",
+    " Cartagena",
+    " Cúcuta",
+    " Inírida",
+    " Leticia",
+    " Manizales",
+    " Medellín",
+    " Pasto",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Caquetá is",
+   "verdadeira": " Florencia",
+   "cands": [
+    " Bogotá",
+    " Cali",
+    " Florencia",
+    " Mocoa",
+    " Montería",
+    " Popayán",
+    " Puerto Carreño",
+    " Sincelejo",
+    " Tunja",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Casanare is",
+   "verdadeira": " Yopal",
+   "cands": [
+    " Barranquilla",
+    " Bogotá",
+    " Cartagena",
+    " Florencia",
+    " Leticia",
+    " Neiva",
+    " Puerto Carreño",
+    " Sincelejo",
+    " Villavicencio",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Cauca is",
+   "verdadeira": " Popayán",
+   "cands": [
+    " Barranquilla",
+    " Bogotá",
+    " Cartagena",
+    " Cúcuta",
+    " Ibagué",
+    " Mocoa",
+    " Popayán",
+    " Santa Marta",
+    " Sincelejo",
+    " Tunja"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Cesar is",
+   "verdadeira": " Valledupar",
+   "cands": [
+    " Barranquilla",
+    " Bucaramanga",
+    " Cali",
+    " Leticia",
+    " Medellín",
+    " Montería",
+    " Neiva",
+    " Puerto Carreño",
+    " Sincelejo",
+    " Valledupar"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Chocó is",
+   "verdadeira": " Quibdó",
+   "cands": [
+    " Armenia",
+    " Barranquilla",
+    " Bucaramanga",
+    " Cali",
+    " Ibagué",
+    " Pereira",
+    " Quibdó",
+    " Riohacha",
+    " Villavicencio",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Córdoba is",
+   "verdadeira": " Montería",
+   "cands": [
+    " Cali",
+    " Cartagena",
+    " Leticia",
+    " Montería",
+    " Pasto",
+    " Puerto Carreño",
+    " Riohacha",
+    " Santa Marta",
+    " Sincelejo",
+    " Villavicencio"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Cundinamarca is",
+   "verdadeira": " Bogotá",
+   "cands": [
+    " Bogotá",
+    " Cartagena",
+    " Inírida",
+    " Leticia",
+    " Manizales",
+    " Neiva",
+    " Puerto Carreño",
+    " Riohacha",
+    " Santa Marta",
+    " Sincelejo"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Guainía is",
+   "verdadeira": " Inírida",
+   "cands": [
+    " Barranquilla",
+    " Bucaramanga",
+    " Cúcuta",
+    " Ibagué",
+    " Inírida",
+    " Manizales",
+    " Pasto",
+    " Popayán",
+    " Santa Marta",
+    " Villavicencio"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Huila is",
+   "verdadeira": " Neiva",
+   "cands": [
+    " Cali",
+    " Cartagena",
+    " Cúcuta",
+    " Mocoa",
+    " Montería",
+    " Neiva",
+    " Pasto",
+    " Popayán",
+    " Quibdó",
+    " Valledupar"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of La Guajira is",
+   "verdadeira": " Riohacha",
+   "cands": [
+    " Bucaramanga",
+    " Mocoa",
+    " Pasto",
+    " Popayán",
+    " Puerto Carreño",
+    " Quibdó",
+    " Riohacha",
+    " Sincelejo",
+    " Tunja",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Magdalena is",
+   "verdadeira": " Santa Marta",
+   "cands": [
+    " Cali",
+    " Cartagena",
+    " Cúcuta",
+    " Manizales",
+    " Mitú",
+    " Montería",
+    " Pereira",
+    " Quibdó",
+    " Santa Marta",
+    " Sincelejo"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Meta is",
+   "verdadeira": " Villavicencio",
+   "cands": [
+    " Bogotá",
+    " Ibagué",
+    " Inírida",
+    " Leticia",
+    " Medellín",
+    " Mitú",
+    " Mocoa",
+    " Puerto Carreño",
+    " Santa Marta",
+    " Villavicencio"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Nariño is",
+   "verdadeira": " Pasto",
+   "cands": [
+    " Cartagena",
+    " Florencia",
+    " Ibagué",
+    " Inírida",
+    " Manizales",
+    " Mocoa",
+    " Neiva",
+    " Pasto",
+    " Sincelejo",
+    " Tunja"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Norte de Santander is",
+   "verdadeira": " Cúcuta",
+   "cands": [
+    " Cali",
+    " Cúcuta",
+    " Ibagué",
+    " Inírida",
+    " Leticia",
+    " Manizales",
+    " Medellín",
+    " Mitú",
+    " Montería",
+    " Popayán"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Putumayo is",
+   "verdadeira": " Mocoa",
+   "cands": [
+    " Cartagena",
+    " Cúcuta",
+    " Florencia",
+    " Ibagué",
+    " Mocoa",
+    " Pereira",
+    " Quibdó",
+    " Sincelejo",
+    " Tunja",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Quindío is",
+   "verdadeira": " Armenia",
+   "cands": [
+    " Armenia",
+    " Bucaramanga",
+    " Florencia",
+    " Ibagué",
+    " Manizales",
+    " Neiva",
+    " Pasto",
+    " Pereira",
+    " Quibdó",
+    " Santa Marta"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Risaralda is",
+   "verdadeira": " Pereira",
+   "cands": [
+    " Barranquilla",
+    " Bogotá",
+    " Cúcuta",
+    " Inírida",
+    " Medellín",
+    " Montería",
+    " Pereira",
+    " Santa Marta",
+    " Sincelejo",
+    " Tunja"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Santander is",
+   "verdadeira": " Bucaramanga",
+   "cands": [
+    " Armenia",
+    " Bucaramanga",
+    " Cali",
+    " Cúcuta",
+    " Leticia",
+    " Neiva",
+    " Pasto",
+    " Popayán",
+    " Villavicencio",
+    " Yopal"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Sucre is",
+   "verdadeira": " Sincelejo",
+   "cands": [
+    " Armenia",
+    " Bogotá",
+    " Cali",
+    " Mocoa",
+    " Pasto",
+    " Pereira",
+    " Puerto Carreño",
+    " Santa Marta",
+    " Sincelejo",
+    " Valledupar"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Tolima is",
+   "verdadeira": " Ibagué",
+   "cands": [
+    " Bucaramanga",
+    " Cali",
+    " Ibagué",
+    " Leticia",
+    " Mocoa",
+    " Puerto Carreño",
+    " Santa Marta",
+    " Sincelejo",
+    " Valledupar",
+    " Villavicencio"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Valle del Cauca is",
+   "verdadeira": " Cali",
+   "cands": [
+    " Barranquilla",
+    " Cali",
+    " Manizales",
+    " Mitú",
+    " Montería",
+    " Neiva",
+    " Pereira",
+    " Popayán",
+    " Riohacha",
+    " Tunja"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Vaupés is",
+   "verdadeira": " Mitú",
+   "cands": [
+    " Barranquilla",
+    " Cali",
+    " Cartagena",
+    " Cúcuta",
+    " Ibagué",
+    " Medellín",
+    " Mitú",
+    " Neiva",
+    " Quibdó",
+    " Riohacha"
+   ]
+  },
+  {
+   "pais": "Colombia",
+   "prefixo": "In Colombia, the capital of Vichada is",
+   "verdadeira": " Puerto Carreño",
+   "cands": [
+    " Cartagena",
+    " Cúcuta",
+    " Florencia",
+    " Manizales",
+    " Mocoa",
+    " Puerto Carreño",
+    " Santa Marta",
+    " Sincelejo",
+    " Tunja",
+    " Villavicencio"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Abruzzo is",
+   "verdadeira": " L'Aquila",
+   "cands": [
+    " Ancona",
+    " Bari",
+    " Catanzaro",
+    " L'Aquila",
+    " Naples",
+    " Perugia",
+    " Rome",
+    " Trento",
+    " Trieste",
+    " Turin"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Basilicata is",
+   "verdadeira": " Potenza",
+   "cands": [
+    " Genoa",
+    " L'Aquila",
+    " Milan",
+    " Palermo",
+    " Perugia",
+    " Potenza",
+    " Rome",
+    " Trento",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Calabria is",
+   "verdadeira": " Catanzaro",
+   "cands": [
+    " Bologna",
+    " Cagliari",
+    " Campobasso",
+    " Catanzaro",
+    " Naples",
+    " Palermo",
+    " Potenza",
+    " Rome",
+    " Trento",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Campania is",
+   "verdadeira": " Naples",
+   "cands": [
+    " Cagliari",
+    " Florence",
+    " Genoa",
+    " L'Aquila",
+    " Naples",
+    " Potenza",
+    " Rome",
+    " Trieste",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Emilia-Romagna is",
+   "verdadeira": " Bologna",
+   "cands": [
+    " Bologna",
+    " Cagliari",
+    " Catanzaro",
+    " Naples",
+    " Perugia",
+    " Potenza",
+    " Rome",
+    " Trieste",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Friuli-Venezia Giulia is",
+   "verdadeira": " Trieste",
+   "cands": [
+    " Bologna",
+    " Cagliari",
+    " Campobasso",
+    " L'Aquila",
+    " Palermo",
+    " Perugia",
+    " Rome",
+    " Trieste",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Lazio is",
+   "verdadeira": " Rome",
+   "cands": [
+    " Campobasso",
+    " Genoa",
+    " L'Aquila",
+    " Milan",
+    " Naples",
+    " Rome",
+    " Trento",
+    " Trieste",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Liguria is",
+   "verdadeira": " Genoa",
+   "cands": [
+    " Bari",
+    " Bologna",
+    " Campobasso",
+    " Catanzaro",
+    " Genoa",
+    " L'Aquila",
+    " Palermo",
+    " Potenza",
+    " Rome",
+    " Trieste"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Lombardy is",
+   "verdadeira": " Milan",
+   "cands": [
+    " Bologna",
+    " Cagliari",
+    " Campobasso",
+    " Florence",
+    " Genoa",
+    " L'Aquila",
+    " Milan",
+    " Trieste",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Marche is",
+   "verdadeira": " Ancona",
+   "cands": [
+    " Ancona",
+    " Bari",
+    " Cagliari",
+    " Florence",
+    " Genoa",
+    " L'Aquila",
+    " Perugia",
+    " Rome",
+    " Trieste",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Molise is",
+   "verdadeira": " Campobasso",
+   "cands": [
+    " Ancona",
+    " Bari",
+    " Cagliari",
+    " Campobasso",
+    " Catanzaro",
+    " Palermo",
+    " Perugia",
+    " Trento",
+    " Trieste",
+    " Turin"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Piedmont is",
+   "verdadeira": " Turin",
+   "cands": [
+    " Ancona",
+    " Bari",
+    " Campobasso",
+    " Florence",
+    " Genoa",
+    " L'Aquila",
+    " Palermo",
+    " Trieste",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Apulia is",
+   "verdadeira": " Bari",
+   "cands": [
+    " Ancona",
+    " Bari",
+    " Cagliari",
+    " Catanzaro",
+    " Genoa",
+    " L'Aquila",
+    " Palermo",
+    " Rome",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Sardinia is",
+   "verdadeira": " Cagliari",
+   "cands": [
+    " Ancona",
+    " Bari",
+    " Bologna",
+    " Cagliari",
+    " L'Aquila",
+    " Naples",
+    " Perugia",
+    " Trento",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Sicily is",
+   "verdadeira": " Palermo",
+   "cands": [
+    " Ancona",
+    " Cagliari",
+    " Florence",
+    " Genoa",
+    " L'Aquila",
+    " Naples",
+    " Palermo",
+    " Perugia",
+    " Rome",
+    " Turin"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Tuscany is",
+   "verdadeira": " Florence",
+   "cands": [
+    " Ancona",
+    " Bologna",
+    " Cagliari",
+    " Campobasso",
+    " Florence",
+    " L'Aquila",
+    " Naples",
+    " Trento",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Trentino-Alto Adige is",
+   "verdadeira": " Trento",
+   "cands": [
+    " Ancona",
+    " Bari",
+    " Bologna",
+    " Cagliari",
+    " Campobasso",
+    " Naples",
+    " Perugia",
+    " Trento",
+    " Trieste",
+    " Turin"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Umbria is",
+   "verdadeira": " Perugia",
+   "cands": [
+    " Ancona",
+    " Bologna",
+    " Catanzaro",
+    " Genoa",
+    " L'Aquila",
+    " Milan",
+    " Perugia",
+    " Rome",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Italy",
+   "prefixo": "In Italy, the capital of Veneto is",
+   "verdadeira": " Venice",
+   "cands": [
+    " Ancona",
+    " Bari",
+    " Bologna",
+    " Campobasso",
+    " Catanzaro",
+    " Florence",
+    " Milan",
+    " Naples",
+    " Turin",
+    " Venice"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Andalusia is",
+   "verdadeira": " Seville",
+   "cands": [
+    " Barcelona",
+    " Logroño",
+    " Oviedo",
+    " Palma",
+    " Pamplona",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Aragon is",
+   "verdadeira": " Zaragoza",
+   "cands": [
+    " Barcelona",
+    " Mérida",
+    " Oviedo",
+    " Palma",
+    " Pamplona",
+    " Santander",
+    " Seville",
+    " Toledo",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Asturias is",
+   "verdadeira": " Oviedo",
+   "cands": [
+    " Barcelona",
+    " Logroño",
+    " Oviedo",
+    " Palma",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Toledo",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of the Balearic Islands is",
+   "verdadeira": " Palma",
+   "cands": [
+    " Logroño",
+    " Mérida",
+    " Oviedo",
+    " Palma",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Toledo",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Cantabria is",
+   "verdadeira": " Santander",
+   "cands": [
+    " Barcelona",
+    " Logroño",
+    " Mérida",
+    " Palma",
+    " Pamplona",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Toledo",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Castilla-La Mancha is",
+   "verdadeira": " Toledo",
+   "cands": [
+    " Barcelona",
+    " Logroño",
+    " Mérida",
+    " Oviedo",
+    " Palma",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Toledo",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Catalonia is",
+   "verdadeira": " Barcelona",
+   "cands": [
+    " Barcelona",
+    " Logroño",
+    " Mérida",
+    " Oviedo",
+    " Palma",
+    " Santiago de Compostela",
+    " Seville",
+    " Toledo",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Extremadura is",
+   "verdadeira": " Mérida",
+   "cands": [
+    " Logroño",
+    " Mérida",
+    " Oviedo",
+    " Palma",
+    " Pamplona",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Galicia is",
+   "verdadeira": " Santiago de Compostela",
+   "cands": [
+    " Barcelona",
+    " Mérida",
+    " Oviedo",
+    " Palma",
+    " Pamplona",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of La Rioja is",
+   "verdadeira": " Logroño",
+   "cands": [
+    " Logroño",
+    " Mérida",
+    " Oviedo",
+    " Palma",
+    " Pamplona",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Toledo",
+    " Vitoria-Gasteiz"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of Navarre is",
+   "verdadeira": " Pamplona",
+   "cands": [
+    " Barcelona",
+    " Mérida",
+    " Oviedo",
+    " Palma",
+    " Pamplona",
+    " Santiago de Compostela",
+    " Seville",
+    " Toledo",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Spain",
+   "prefixo": "In Spain, the capital of the Basque Country is",
+   "verdadeira": " Vitoria-Gasteiz",
+   "cands": [
+    " Barcelona",
+    " Oviedo",
+    " Palma",
+    " Pamplona",
+    " Santander",
+    " Santiago de Compostela",
+    " Seville",
+    " Toledo",
+    " Vitoria-Gasteiz",
+    " Zaragoza"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Baden-Württemberg is",
+   "verdadeira": " Stuttgart",
+   "cands": [
+    " Dresden",
+    " Düsseldorf",
+    " Erfurt",
+    " Magdeburg",
+    " Mainz",
+    " Potsdam",
+    " Saarbrücken",
+    " Schwerin",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Bavaria is",
+   "verdadeira": " Munich",
+   "cands": [
+    " Düsseldorf",
+    " Erfurt",
+    " Hanover",
+    " Magdeburg",
+    " Mainz",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Brandenburg is",
+   "verdadeira": " Potsdam",
+   "cands": [
+    " Düsseldorf",
+    " Hanover",
+    " Kiel",
+    " Magdeburg",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Schwerin",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Hesse is",
+   "verdadeira": " Wiesbaden",
+   "cands": [
+    " Düsseldorf",
+    " Erfurt",
+    " Hanover",
+    " Kiel",
+    " Mainz",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Lower Saxony is",
+   "verdadeira": " Hanover",
+   "cands": [
+    " Düsseldorf",
+    " Erfurt",
+    " Hanover",
+    " Kiel",
+    " Magdeburg",
+    " Mainz",
+    " Munich",
+    " Saarbrücken",
+    " Schwerin",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Mecklenburg-Vorpommern is",
+   "verdadeira": " Schwerin",
+   "cands": [
+    " Dresden",
+    " Düsseldorf",
+    " Kiel",
+    " Mainz",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Schwerin",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of North Rhine-Westphalia is",
+   "verdadeira": " Düsseldorf",
+   "cands": [
+    " Dresden",
+    " Düsseldorf",
+    " Erfurt",
+    " Hanover",
+    " Magdeburg",
+    " Mainz",
+    " Potsdam",
+    " Saarbrücken",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Rhineland-Palatinate is",
+   "verdadeira": " Mainz",
+   "cands": [
+    " Düsseldorf",
+    " Erfurt",
+    " Hanover",
+    " Kiel",
+    " Magdeburg",
+    " Mainz",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Stuttgart"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Saarland is",
+   "verdadeira": " Saarbrücken",
+   "cands": [
+    " Erfurt",
+    " Hanover",
+    " Magdeburg",
+    " Mainz",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Schwerin",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Saxony is",
+   "verdadeira": " Dresden",
+   "cands": [
+    " Dresden",
+    " Erfurt",
+    " Hanover",
+    " Kiel",
+    " Magdeburg",
+    " Mainz",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Saxony-Anhalt is",
+   "verdadeira": " Magdeburg",
+   "cands": [
+    " Dresden",
+    " Düsseldorf",
+    " Erfurt",
+    " Kiel",
+    " Magdeburg",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Schwerin",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Schleswig-Holstein is",
+   "verdadeira": " Kiel",
+   "cands": [
+    " Erfurt",
+    " Hanover",
+    " Kiel",
+    " Mainz",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Schwerin",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Germany",
+   "prefixo": "In Germany, the capital of Thuringia is",
+   "verdadeira": " Erfurt",
+   "cands": [
+    " Dresden",
+    " Erfurt",
+    " Kiel",
+    " Magdeburg",
+    " Munich",
+    " Potsdam",
+    " Saarbrücken",
+    " Schwerin",
+    " Stuttgart",
+    " Wiesbaden"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Hokkaido is",
+   "verdadeira": " Sapporo",
+   "cands": [
+    " Kanazawa",
+    " Kobe",
+    " Matsuyama",
+    " Otsu",
+    " Sapporo",
+    " Sendai",
+    " Takamatsu",
+    " Tsu",
+    " Utsunomiya",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Iwate is",
+   "verdadeira": " Morioka",
+   "cands": [
+    " Kofu",
+    " Maebashi",
+    " Matsue",
+    " Matsuyama",
+    " Morioka",
+    " Naha",
+    " Otsu",
+    " Sapporo",
+    " Sendai",
+    " Takamatsu"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Miyagi is",
+   "verdadeira": " Sendai",
+   "cands": [
+    " Matsue",
+    " Mito",
+    " Morioka",
+    " Naha",
+    " Otsu",
+    " Sapporo",
+    " Sendai",
+    " Tsu",
+    " Utsunomiya",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Ibaraki is",
+   "verdadeira": " Mito",
+   "cands": [
+    " Kanazawa",
+    " Kobe",
+    " Kofu",
+    " Maebashi",
+    " Matsuyama",
+    " Mito",
+    " Morioka",
+    " Naha",
+    " Sapporo",
+    " Utsunomiya"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Tochigi is",
+   "verdadeira": " Utsunomiya",
+   "cands": [
+    " Kobe",
+    " Maebashi",
+    " Matsuyama",
+    " Mito",
+    " Nagoya",
+    " Naha",
+    " Otsu",
+    " Sapporo",
+    " Utsunomiya",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Gunma is",
+   "verdadeira": " Maebashi",
+   "cands": [
+    " Kofu",
+    " Maebashi",
+    " Matsuyama",
+    " Mito",
+    " Morioka",
+    " Nagoya",
+    " Sapporo",
+    " Sendai",
+    " Takamatsu",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Kanagawa is",
+   "verdadeira": " Yokohama",
+   "cands": [
+    " Kofu",
+    " Maebashi",
+    " Matsue",
+    " Matsuyama",
+    " Morioka",
+    " Nagoya",
+    " Naha",
+    " Otsu",
+    " Sendai",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Ishikawa is",
+   "verdadeira": " Kanazawa",
+   "cands": [
+    " Kanazawa",
+    " Kobe",
+    " Maebashi",
+    " Matsuyama",
+    " Mito",
+    " Naha",
+    " Sapporo",
+    " Sendai",
+    " Takamatsu",
+    " Utsunomiya"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Yamanashi is",
+   "verdadeira": " Kofu",
+   "cands": [
+    " Kanazawa",
+    " Kobe",
+    " Kofu",
+    " Matsue",
+    " Matsuyama",
+    " Nagoya",
+    " Naha",
+    " Sapporo",
+    " Sendai",
+    " Takamatsu"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Aichi is",
+   "verdadeira": " Nagoya",
+   "cands": [
+    " Kanazawa",
+    " Kobe",
+    " Kofu",
+    " Matsuyama",
+    " Mito",
+    " Nagoya",
+    " Naha",
+    " Otsu",
+    " Sapporo",
+    " Tsu"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Mie is",
+   "verdadeira": " Tsu",
+   "cands": [
+    " Kobe",
+    " Kofu",
+    " Matsue",
+    " Matsuyama",
+    " Otsu",
+    " Sapporo",
+    " Sendai",
+    " Tsu",
+    " Utsunomiya",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Shiga is",
+   "verdadeira": " Otsu",
+   "cands": [
+    " Maebashi",
+    " Matsue",
+    " Matsuyama",
+    " Mito",
+    " Morioka",
+    " Nagoya",
+    " Otsu",
+    " Sapporo",
+    " Utsunomiya",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Hyogo is",
+   "verdadeira": " Kobe",
+   "cands": [
+    " Kobe",
+    " Kofu",
+    " Matsue",
+    " Mito",
+    " Otsu",
+    " Sapporo",
+    " Takamatsu",
+    " Tsu",
+    " Utsunomiya",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Shimane is",
+   "verdadeira": " Matsue",
+   "cands": [
+    " Kofu",
+    " Maebashi",
+    " Matsue",
+    " Matsuyama",
+    " Mito",
+    " Nagoya",
+    " Sapporo",
+    " Sendai",
+    " Utsunomiya",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Kagawa is",
+   "verdadeira": " Takamatsu",
+   "cands": [
+    " Kanazawa",
+    " Kobe",
+    " Maebashi",
+    " Matsue",
+    " Matsuyama",
+    " Morioka",
+    " Nagoya",
+    " Otsu",
+    " Takamatsu",
+    " Tsu"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Ehime is",
+   "verdadeira": " Matsuyama",
+   "cands": [
+    " Kanazawa",
+    " Kobe",
+    " Matsuyama",
+    " Mito",
+    " Morioka",
+    " Nagoya",
+    " Otsu",
+    " Sapporo",
+    " Sendai",
+    " Yokohama"
+   ]
+  },
+  {
+   "pais": "Japan",
+   "prefixo": "In Japan, the capital of Okinawa is",
+   "verdadeira": " Naha",
+   "cands": [
+    " Kanazawa",
+    " Matsue",
+    " Matsuyama",
+    " Mito",
+    " Naha",
+    " Otsu",
+    " Sapporo",
+    " Sendai",
+    " Tsu",
+    " Utsunomiya"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of the Eastern Cape is",
+   "verdadeira": " Bhisho",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of the Free State is",
+   "verdadeira": " Bloemfontein",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of Gauteng is",
+   "verdadeira": " Johannesburg",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of KwaZulu-Natal is",
+   "verdadeira": " Pietermaritzburg",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of Limpopo is",
+   "verdadeira": " Polokwane",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of Mpumalanga is",
+   "verdadeira": " Mbombela",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of North West is",
+   "verdadeira": " Mahikeng",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of the Northern Cape is",
+   "verdadeira": " Kimberley",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "South Africa",
+   "prefixo": "In South Africa, the capital of the Western Cape is",
+   "verdadeira": " Cape Town",
+   "cands": [
+    " Bhisho",
+    " Bloemfontein",
+    " Cape Town",
+    " Johannesburg",
+    " Kimberley",
+    " Mahikeng",
+    " Mbombela",
+    " Pietermaritzburg",
+    " Polokwane"
+   ]
+  },
+  {
+   "pais": "Australia",
+   "prefixo": "In Australia, the capital of New South Wales is",
+   "verdadeira": " Sydney",
+   "cands": [
+    " Adelaide",
+    " Brisbane",
+    " Darwin",
+    " Hobart",
+    " Melbourne",
+    " Perth",
+    " Sydney"
+   ]
+  },
+  {
+   "pais": "Australia",
+   "prefixo": "In Australia, the capital of Victoria is",
+   "verdadeira": " Melbourne",
+   "cands": [
+    " Adelaide",
+    " Brisbane",
+    " Darwin",
+    " Hobart",
+    " Melbourne",
+    " Perth",
+    " Sydney"
+   ]
+  },
+  {
+   "pais": "Australia",
+   "prefixo": "In Australia, the capital of Queensland is",
+   "verdadeira": " Brisbane",
+   "cands": [
+    " Adelaide",
+    " Brisbane",
+    " Darwin",
+    " Hobart",
+    " Melbourne",
+    " Perth",
+    " Sydney"
+   ]
+  },
+  {
+   "pais": "Australia",
+   "prefixo": "In Australia, the capital of Western Australia is",
+   "verdadeira": " Perth",
+   "cands": [
+    " Adelaide",
+    " Brisbane",
+    " Darwin",
+    " Hobart",
+    " Melbourne",
+    " Perth",
+    " Sydney"
+   ]
+  },
+  {
+   "pais": "Australia",
+   "prefixo": "In Australia, the capital of South Australia is",
+   "verdadeira": " Adelaide",
+   "cands": [
+    " Adelaide",
+    " Brisbane",
+    " Darwin",
+    " Hobart",
+    " Melbourne",
+    " Perth",
+    " Sydney"
+   ]
+  },
+  {
+   "pais": "Australia",
+   "prefixo": "In Australia, the capital of Tasmania is",
+   "verdadeira": " Hobart",
+   "cands": [
+    " Adelaide",
+    " Brisbane",
+    " Darwin",
+    " Hobart",
+    " Melbourne",
+    " Perth",
+    " Sydney"
+   ]
+  },
+  {
+   "pais": "Australia",
+   "prefixo": "In Australia, the capital of the Northern Territory is",
+   "verdadeira": " Darwin",
+   "cands": [
+    " Adelaide",
+    " Brisbane",
+    " Darwin",
+    " Hobart",
+    " Melbourne",
+    " Perth",
+    " Sydney"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Auvergne-Rhône-Alpes is",
+   "verdadeira": " Lyon",
+   "cands": [
+    " Ajaccio",
+    " Dijon",
+    " Lille",
+    " Lyon",
+    " Marseille",
+    " Orléans",
+    " Paris",
+    " Rennes",
+    " Rouen",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Bourgogne-Franche-Comté is",
+   "verdadeira": " Dijon",
+   "cands": [
+    " Ajaccio",
+    " Bordeaux",
+    " Dijon",
+    " Marseille",
+    " Orléans",
+    " Paris",
+    " Rennes",
+    " Rouen",
+    " Strasbourg",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Brittany is",
+   "verdadeira": " Rennes",
+   "cands": [
+    " Ajaccio",
+    " Bordeaux",
+    " Dijon",
+    " Lyon",
+    " Marseille",
+    " Nantes",
+    " Orléans",
+    " Paris",
+    " Rennes",
+    " Rouen"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Centre-Val de Loire is",
+   "verdadeira": " Orléans",
+   "cands": [
+    " Ajaccio",
+    " Bordeaux",
+    " Dijon",
+    " Lille",
+    " Marseille",
+    " Nantes",
+    " Orléans",
+    " Paris",
+    " Strasbourg",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Grand Est is",
+   "verdadeira": " Strasbourg",
+   "cands": [
+    " Ajaccio",
+    " Bordeaux",
+    " Dijon",
+    " Marseille",
+    " Orléans",
+    " Paris",
+    " Rennes",
+    " Rouen",
+    " Strasbourg",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Hauts-de-France is",
+   "verdadeira": " Lille",
+   "cands": [
+    " Dijon",
+    " Lille",
+    " Lyon",
+    " Marseille",
+    " Nantes",
+    " Orléans",
+    " Paris",
+    " Rennes",
+    " Rouen",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Normandy is",
+   "verdadeira": " Rouen",
+   "cands": [
+    " Bordeaux",
+    " Dijon",
+    " Lille",
+    " Lyon",
+    " Marseille",
+    " Paris",
+    " Rennes",
+    " Rouen",
+    " Strasbourg",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Nouvelle-Aquitaine is",
+   "verdadeira": " Bordeaux",
+   "cands": [
+    " Ajaccio",
+    " Bordeaux",
+    " Lyon",
+    " Marseille",
+    " Nantes",
+    " Orléans",
+    " Paris",
+    " Rennes",
+    " Rouen",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Occitanie is",
+   "verdadeira": " Toulouse",
+   "cands": [
+    " Ajaccio",
+    " Bordeaux",
+    " Lille",
+    " Marseille",
+    " Nantes",
+    " Orléans",
+    " Rennes",
+    " Rouen",
+    " Strasbourg",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Pays de la Loire is",
+   "verdadeira": " Nantes",
+   "cands": [
+    " Ajaccio",
+    " Bordeaux",
+    " Dijon",
+    " Lille",
+    " Lyon",
+    " Marseille",
+    " Nantes",
+    " Rouen",
+    " Strasbourg",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Provence-Alpes-Côte d'Azur is",
+   "verdadeira": " Marseille",
+   "cands": [
+    " Bordeaux",
+    " Dijon",
+    " Lyon",
+    " Marseille",
+    " Nantes",
+    " Orléans",
+    " Paris",
+    " Rennes",
+    " Rouen",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Corsica is",
+   "verdadeira": " Ajaccio",
+   "cands": [
+    " Ajaccio",
+    " Bordeaux",
+    " Dijon",
+    " Lille",
+    " Lyon",
+    " Marseille",
+    " Nantes",
+    " Orléans",
+    " Paris",
+    " Strasbourg"
+   ]
+  },
+  {
+   "pais": "France",
+   "prefixo": "In France, the capital of Île-de-France is",
+   "verdadeira": " Paris",
+   "cands": [
+    " Ajaccio",
+    " Dijon",
+    " Lyon",
+    " Marseille",
+    " Nantes",
+    " Paris",
+    " Rennes",
+    " Rouen",
+    " Strasbourg",
+    " Toulouse"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Amazonas is",
+   "verdadeira": " Puerto Ayacucho",
+   "cands": [
+    " Barcelona",
+    " Coro",
+    " Guanare",
+    " Los Teques",
+    " Puerto Ayacucho",
+    " San Carlos",
+    " San Felipe",
+    " San Juan de los Morros",
+    " Tucupita",
+    " Valencia"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Anzoátegui is",
+   "verdadeira": " Barcelona",
+   "cands": [
+    " Barcelona",
+    " Coro",
+    " Cumaná",
+    " Guanare",
+    " La Asunción",
+    " Los Teques",
+    " Maracay",
+    " San Cristóbal",
+    " San Felipe",
+    " Tucupita"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Aragua is",
+   "verdadeira": " Maracay",
+   "cands": [
+    " Barquisimeto",
+    " Coro",
+    " Cumaná",
+    " La Asunción",
+    " Maracaibo",
+    " Maracay",
+    " Maturín",
+    " Puerto Ayacucho",
+    " Tucupita",
+    " Valencia"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Carabobo is",
+   "verdadeira": " Valencia",
+   "cands": [
+    " Cumaná",
+    " La Asunción",
+    " Los Teques",
+    " Maracaibo",
+    " Maturín",
+    " San Carlos",
+    " San Cristóbal",
+    " San Felipe",
+    " San Juan de los Morros",
+    " Valencia"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Cojedes is",
+   "verdadeira": " San Carlos",
+   "cands": [
+    " Barquisimeto",
+    " Guanare",
+    " La Asunción",
+    " Maturín",
+    " Puerto Ayacucho",
+    " San Carlos",
+    " San Cristóbal",
+    " San Felipe",
+    " San Juan de los Morros",
+    " Tucupita"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Delta Amacuro is",
+   "verdadeira": " Tucupita",
+   "cands": [
+    " Barcelona",
+    " Coro",
+    " Guanare",
+    " La Asunción",
+    " Los Teques",
+    " Maracay",
+    " Maturín",
+    " San Carlos",
+    " San Felipe",
+    " Tucupita"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Falcón is",
+   "verdadeira": " Coro",
+   "cands": [
+    " Barcelona",
+    " Barquisimeto",
+    " Coro",
+    " Cumaná",
+    " Guanare",
+    " Los Teques",
+    " Maracay",
+    " Maturín",
+    " San Carlos",
+    " San Felipe"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Guárico is",
+   "verdadeira": " San Juan de los Morros",
+   "cands": [
+    " Barcelona",
+    " Barquisimeto",
+    " Cumaná",
+    " Guanare",
+    " La Asunción",
+    " Los Teques",
+    " Maturín",
+    " San Carlos",
+    " San Felipe",
+    " San Juan de los Morros"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Lara is",
+   "verdadeira": " Barquisimeto",
+   "cands": [
+    " Barquisimeto",
+    " Coro",
+    " Cumaná",
+    " La Asunción",
+    " Maracaibo",
+    " Maturín",
+    " Puerto Ayacucho",
+    " San Cristóbal",
+    " San Juan de los Morros",
+    " Tucupita"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Miranda is",
+   "verdadeira": " Los Teques",
+   "cands": [
+    " Barquisimeto",
+    " Cumaná",
+    " La Asunción",
+    " Los Teques",
+    " Maracaibo",
+    " Maracay",
+    " Maturín",
+    " San Cristóbal",
+    " Tucupita",
+    " Valencia"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Monagas is",
+   "verdadeira": " Maturín",
+   "cands": [
+    " Barcelona",
+    " Barquisimeto",
+    " Coro",
+    " Cumaná",
+    " La Asunción",
+    " Maturín",
+    " Puerto Ayacucho",
+    " San Carlos",
+    " San Cristóbal",
+    " San Juan de los Morros"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Nueva Esparta is",
+   "verdadeira": " La Asunción",
+   "cands": [
+    " Barcelona",
+    " Barquisimeto",
+    " Coro",
+    " La Asunción",
+    " Maturín",
+    " Puerto Ayacucho",
+    " San Cristóbal",
+    " San Felipe",
+    " San Juan de los Morros",
+    " Tucupita"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Portuguesa is",
+   "verdadeira": " Guanare",
+   "cands": [
+    " Barcelona",
+    " Barquisimeto",
+    " Cumaná",
+    " Guanare",
+    " Maracaibo",
+    " Puerto Ayacucho",
+    " San Carlos",
+    " San Felipe",
+    " San Juan de los Morros",
+    " Valencia"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Sucre is",
+   "verdadeira": " Cumaná",
+   "cands": [
+    " Barcelona",
+    " Coro",
+    " Cumaná",
+    " Guanare",
+    " Maracaibo",
+    " Puerto Ayacucho",
+    " San Carlos",
+    " San Cristóbal",
+    " San Juan de los Morros",
+    " Valencia"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Táchira is",
+   "verdadeira": " San Cristóbal",
+   "cands": [
+    " Cumaná",
+    " Guanare",
+    " La Asunción",
+    " Los Teques",
+    " Maracay",
+    " Puerto Ayacucho",
+    " San Carlos",
+    " San Cristóbal",
+    " San Juan de los Morros",
+    " Valencia"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Yaracuy is",
+   "verdadeira": " San Felipe",
+   "cands": [
+    " Barcelona",
+    " Barquisimeto",
+    " Coro",
+    " Guanare",
+    " Maturín",
+    " San Carlos",
+    " San Cristóbal",
+    " San Felipe",
+    " San Juan de los Morros",
+    " Tucupita"
+   ]
+  },
+  {
+   "pais": "Venezuela",
+   "prefixo": "In Venezuela, the capital of Zulia is",
+   "verdadeira": " Maracaibo",
+   "cands": [
+    " Barcelona",
+    " Barquisimeto",
+    " Maracaibo",
+    " Maracay",
+    " Maturín",
+    " Puerto Ayacucho",
+    " San Cristóbal",
+    " San Juan de los Morros",
+    " Tucupita",
+    " Valencia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Tarapacá is",
+   "verdadeira": " Iquique",
+   "cands": [
+    " Chillán",
+    " Concepción",
+    " Copiapó",
+    " Iquique",
+    " La Serena",
+    " Puerto Montt",
+    " Punta Arenas",
+    " Talca",
+    " Temuco",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Atacama is",
+   "verdadeira": " Copiapó",
+   "cands": [
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " Iquique",
+    " La Serena",
+    " Punta Arenas",
+    " Rancagua",
+    " Talca",
+    " Temuco",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Coquimbo is",
+   "verdadeira": " La Serena",
+   "cands": [
+    " Chillán",
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " Iquique",
+    " La Serena",
+    " Puerto Montt",
+    " Punta Arenas",
+    " Rancagua",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of O'Higgins is",
+   "verdadeira": " Rancagua",
+   "cands": [
+    " Concepción",
+    " Coyhaique",
+    " Iquique",
+    " La Serena",
+    " Puerto Montt",
+    " Punta Arenas",
+    " Rancagua",
+    " Talca",
+    " Temuco",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Maule is",
+   "verdadeira": " Talca",
+   "cands": [
+    " Chillán",
+    " Copiapó",
+    " Coyhaique",
+    " Iquique",
+    " La Serena",
+    " Puerto Montt",
+    " Punta Arenas",
+    " Rancagua",
+    " Talca",
+    " Temuco"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Ñuble is",
+   "verdadeira": " Chillán",
+   "cands": [
+    " Chillán",
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " Iquique",
+    " La Serena",
+    " Puerto Montt",
+    " Rancagua",
+    " Talca",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Biobío is",
+   "verdadeira": " Concepción",
+   "cands": [
+    " Chillán",
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " Iquique",
+    " Punta Arenas",
+    " Rancagua",
+    " Talca",
+    " Temuco",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Araucanía is",
+   "verdadeira": " Temuco",
+   "cands": [
+    " Chillán",
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " Iquique",
+    " La Serena",
+    " Punta Arenas",
+    " Talca",
+    " Temuco",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Los Ríos is",
+   "verdadeira": " Valdivia",
+   "cands": [
+    " Chillán",
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " Iquique",
+    " Puerto Montt",
+    " Rancagua",
+    " Talca",
+    " Temuco",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Los Lagos is",
+   "verdadeira": " Puerto Montt",
+   "cands": [
+    " Chillán",
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " Iquique",
+    " La Serena",
+    " Puerto Montt",
+    " Punta Arenas",
+    " Talca",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Aysén is",
+   "verdadeira": " Coyhaique",
+   "cands": [
+    " Chillán",
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " La Serena",
+    " Puerto Montt",
+    " Punta Arenas",
+    " Rancagua",
+    " Talca",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Chile",
+   "prefixo": "In Chile, the capital of Magallanes is",
+   "verdadeira": " Punta Arenas",
+   "cands": [
+    " Concepción",
+    " Copiapó",
+    " Coyhaique",
+    " La Serena",
+    " Puerto Montt",
+    " Punta Arenas",
+    " Rancagua",
+    " Talca",
+    " Temuco",
+    " Valdivia"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Azuay is",
+   "verdadeira": " Cuenca",
+   "cands": [
+    " Azogues",
+    " Cuenca",
+    " Guaranda",
+    " Guayaquil",
+    " Ibarra",
+    " Latacunga",
+    " Puerto Baquerizo Moreno",
+    " Puyo",
+    " Riobamba",
+    " Tena"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Bolívar is",
+   "verdadeira": " Guaranda",
+   "cands": [
+    " Ambato",
+    " Babahoyo",
+    " Guaranda",
+    " Ibarra",
+    " Latacunga",
+    " Macas",
+    " Nueva Loja",
+    " Puerto Baquerizo Moreno",
+    " Tena",
+    " Tulcán"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Cañar is",
+   "verdadeira": " Azogues",
+   "cands": [
+    " Azogues",
+    " Cuenca",
+    " Guayaquil",
+    " Latacunga",
+    " Macas",
+    " Machala",
+    " Puerto Baquerizo Moreno",
+    " Quito",
+    " Riobamba",
+    " Tena"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Carchi is",
+   "verdadeira": " Tulcán",
+   "cands": [
+    " Ambato",
+    " Azogues",
+    " Cuenca",
+    " Guayaquil",
+    " Ibarra",
+    " Machala",
+    " Portoviejo",
+    " Puerto Baquerizo Moreno",
+    " Tena",
+    " Tulcán"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Chimborazo is",
+   "verdadeira": " Riobamba",
+   "cands": [
+    " Ambato",
+    " Babahoyo",
+    " Ibarra",
+    " Latacunga",
+    " Macas",
+    " Machala",
+    " Puerto Baquerizo Moreno",
+    " Quito",
+    " Riobamba",
+    " Tena"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Cotopaxi is",
+   "verdadeira": " Latacunga",
+   "cands": [
+    " Azogues",
+    " Babahoyo",
+    " Guaranda",
+    " Latacunga",
+    " Nueva Loja",
+    " Portoviejo",
+    " Puerto Baquerizo Moreno",
+    " Puyo",
+    " Quito",
+    " Riobamba"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of El Oro is",
+   "verdadeira": " Machala",
+   "cands": [
+    " Babahoyo",
+    " Guayaquil",
+    " Ibarra",
+    " Latacunga",
+    " Macas",
+    " Machala",
+    " Nueva Loja",
+    " Puyo",
+    " Riobamba",
+    " Tena"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Galápagos is",
+   "verdadeira": " Puerto Baquerizo Moreno",
+   "cands": [
+    " Babahoyo",
+    " Guaranda",
+    " Latacunga",
+    " Macas",
+    " Machala",
+    " Nueva Loja",
+    " Puerto Baquerizo Moreno",
+    " Puyo",
+    " Quito",
+    " Tena"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Guayas is",
+   "verdadeira": " Guayaquil",
+   "cands": [
+    " Ambato",
+    " Azogues",
+    " Guaranda",
+    " Guayaquil",
+    " Latacunga",
+    " Machala",
+    " Nueva Loja",
+    " Portoviejo",
+    " Riobamba",
+    " Tena"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Imbabura is",
+   "verdadeira": " Ibarra",
+   "cands": [
+    " Ambato",
+    " Azogues",
+    " Guaranda",
+    " Guayaquil",
+    " Ibarra",
+    " Latacunga",
+    " Macas",
+    " Portoviejo",
+    " Puerto Baquerizo Moreno",
+    " Riobamba"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Los Ríos is",
+   "verdadeira": " Babahoyo",
+   "cands": [
+    " Ambato",
+    " Azogues",
+    " Babahoyo",
+    " Cuenca",
+    " Guaranda",
+    " Machala",
+    " Portoviejo",
+    " Puyo",
+    " Tena",
+    " Tulcán"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Manabí is",
+   "verdadeira": " Portoviejo",
+   "cands": [
+    " Ambato",
+    " Azogues",
+    " Cuenca",
+    " Guayaquil",
+    " Ibarra",
+    " Latacunga",
+    " Nueva Loja",
+    " Portoviejo",
+    " Puerto Baquerizo Moreno",
+    " Tulcán"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Morona Santiago is",
+   "verdadeira": " Macas",
+   "cands": [
+    " Ambato",
+    " Cuenca",
+    " Guaranda",
+    " Guayaquil",
+    " Ibarra",
+    " Latacunga",
+    " Macas",
+    " Puyo",
+    " Quito",
+    " Riobamba"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Napo is",
+   "verdadeira": " Tena",
+   "cands": [
+    " Cuenca",
+    " Guaranda",
+    " Ibarra",
+    " Latacunga",
+    " Machala",
+    " Portoviejo",
+    " Puerto Baquerizo Moreno",
+    " Quito",
+    " Tena",
+    " Tulcán"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Pastaza is",
+   "verdadeira": " Puyo",
+   "cands": [
+    " Ambato",
+    " Azogues",
+    " Guayaquil",
+    " Macas",
+    " Nueva Loja",
+    " Puerto Baquerizo Moreno",
+    " Puyo",
+    " Quito",
+    " Riobamba",
+    " Tulcán"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Pichincha is",
+   "verdadeira": " Quito",
+   "cands": [
+    " Ambato",
+    " Babahoyo",
+    " Cuenca",
+    " Guayaquil",
+    " Macas",
+    " Machala",
+    " Portoviejo",
+    " Puerto Baquerizo Moreno",
+    " Puyo",
+    " Quito"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Sucumbíos is",
+   "verdadeira": " Nueva Loja",
+   "cands": [
+    " Azogues",
+    " Babahoyo",
+    " Cuenca",
+    " Ibarra",
+    " Macas",
+    " Nueva Loja",
+    " Portoviejo",
+    " Quito",
+    " Tena",
+    " Tulcán"
+   ]
+  },
+  {
+   "pais": "Ecuador",
+   "prefixo": "In Ecuador, the capital of Tungurahua is",
+   "verdadeira": " Ambato",
+   "cands": [
+    " Ambato",
+    " Azogues",
+    " Guaranda",
+    " Guayaquil",
+    " Latacunga",
+    " Machala",
+    " Nueva Loja",
+    " Puerto Baquerizo Moreno",
+    " Puyo",
+    " Tena"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of Amazonas is",
+   "verdadeira": " Chachapoyas",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of Áncash is",
+   "verdadeira": " Huaraz",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of Apurímac is",
+   "verdadeira": " Abancay",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of Junín is",
+   "verdadeira": " Huancayo",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of La Libertad is",
+   "verdadeira": " Trujillo",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of Lambayeque is",
+   "verdadeira": " Chiclayo",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of Loreto is",
+   "verdadeira": " Iquitos",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of Madre de Dios is",
+   "verdadeira": " Puerto Maldonado",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of San Martín is",
+   "verdadeira": " Moyobamba",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Peru",
+   "prefixo": "In Peru, the capital of Ucayali is",
+   "verdadeira": " Pucallpa",
+   "cands": [
+    " Abancay",
+    " Chachapoyas",
+    " Chiclayo",
+    " Huancayo",
+    " Huaraz",
+    " Iquitos",
+    " Moyobamba",
+    " Pucallpa",
+    " Puerto Maldonado",
+    " Trujillo"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Cordillera is",
+   "verdadeira": " Caacupé",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Fuerte Olimpo",
+    " Pedro Juan Caballero",
+    " San Juan Bautista",
+    " Villa Hayes",
+    " Villarrica"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Guairá is",
+   "verdadeira": " Villarrica",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Filadelfia",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " Salto del Guairá",
+    " Villarrica"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Caaguazú is",
+   "verdadeira": " Coronel Oviedo",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Fuerte Olimpo",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " San Juan Bautista",
+    " Villa Hayes",
+    " Villarrica"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Itapúa is",
+   "verdadeira": " Encarnación",
+   "cands": [
+    " Caacupé",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Filadelfia",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " Salto del Guairá",
+    " Villa Hayes",
+    " Villarrica"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Misiones is",
+   "verdadeira": " San Juan Bautista",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Filadelfia",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " San Juan Bautista",
+    " Villa Hayes",
+    " Villarrica"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Alto Paraná is",
+   "verdadeira": " Ciudad del Este",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Filadelfia",
+    " Fuerte Olimpo",
+    " Pilar",
+    " Villa Hayes",
+    " Villarrica"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Central is",
+   "verdadeira": " Areguá",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Ciudad del Este",
+    " Filadelfia",
+    " Fuerte Olimpo",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " Salto del Guairá",
+    " San Juan Bautista",
+    " Villa Hayes"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Ñeembucú is",
+   "verdadeira": " Pilar",
+   "cands": [
+    " Areguá",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Filadelfia",
+    " Fuerte Olimpo",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " San Juan Bautista",
+    " Villa Hayes"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Amambay is",
+   "verdadeira": " Pedro Juan Caballero",
+   "cands": [
+    " Areguá",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Filadelfia",
+    " Fuerte Olimpo",
+    " Pedro Juan Caballero",
+    " Salto del Guairá",
+    " Villa Hayes",
+    " Villarrica"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Canindeyú is",
+   "verdadeira": " Salto del Guairá",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Filadelfia",
+    " Fuerte Olimpo",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " Salto del Guairá"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Presidente Hayes is",
+   "verdadeira": " Villa Hayes",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Encarnación",
+    " Filadelfia",
+    " Fuerte Olimpo",
+    " Pilar",
+    " Salto del Guairá",
+    " Villa Hayes"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Boquerón is",
+   "verdadeira": " Filadelfia",
+   "cands": [
+    " Areguá",
+    " Caacupé",
+    " Ciudad del Este",
+    " Coronel Oviedo",
+    " Filadelfia",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " Salto del Guairá",
+    " San Juan Bautista",
+    " Villa Hayes"
+   ]
+  },
+  {
+   "pais": "Paraguay",
+   "prefixo": "In Paraguay, the capital of Alto Paraguay is",
+   "verdadeira": " Fuerte Olimpo",
+   "cands": [
+    " Caacupé",
+    " Ciudad del Este",
+    " Encarnación",
+    " Fuerte Olimpo",
+    " Pedro Juan Caballero",
+    " Pilar",
+    " Salto del Guairá",
+    " San Juan Bautista",
+    " Villa Hayes",
+    " Villarrica"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Razavi Khorasan is",
+   "verdadeira": " Mashhad",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Gorgan",
+    " Khorramabad",
+    " Mashhad",
+    " Sanandaj",
+    " Sari",
+    " Tabriz",
+    " Urmia",
+    " Yasuj"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Fars is",
+   "verdadeira": " Shiraz",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Birjand",
+    " Gorgan",
+    " Mashhad",
+    " Rasht",
+    " Sanandaj",
+    " Shiraz",
+    " Yasuj",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of East Azerbaijan is",
+   "verdadeira": " Tabriz",
+   "cands": [
+    " Bandar Abbas",
+    " Bojnord",
+    " Gorgan",
+    " Khorramabad",
+    " Mashhad",
+    " Shahrekord",
+    " Shiraz",
+    " Tabriz",
+    " Yasuj",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of West Azerbaijan is",
+   "verdadeira": " Urmia",
+   "cands": [
+    " Bandar Abbas",
+    " Bojnord",
+    " Khorramabad",
+    " Mashhad",
+    " Rasht",
+    " Sanandaj",
+    " Shahrekord",
+    " Shiraz",
+    " Tabriz",
+    " Urmia"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Khuzestan is",
+   "verdadeira": " Ahvaz",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Bojnord",
+    " Gorgan",
+    " Khorramabad",
+    " Sari",
+    " Tabriz",
+    " Urmia",
+    " Yasuj",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Gilan is",
+   "verdadeira": " Rasht",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Birjand",
+    " Bojnord",
+    " Gorgan",
+    " Khorramabad",
+    " Rasht",
+    " Shahrekord",
+    " Yasuj",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Mazandaran is",
+   "verdadeira": " Sari",
+   "cands": [
+    " Arak",
+    " Khorramabad",
+    " Mashhad",
+    " Sanandaj",
+    " Sari",
+    " Shahrekord",
+    " Tabriz",
+    " Urmia",
+    " Yasuj",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Sistan and Baluchestan is",
+   "verdadeira": " Zahedan",
+   "cands": [
+    " Birjand",
+    " Khorramabad",
+    " Mashhad",
+    " Rasht",
+    " Shahrekord",
+    " Shiraz",
+    " Tabriz",
+    " Urmia",
+    " Yasuj",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Hormozgan is",
+   "verdadeira": " Bandar Abbas",
+   "cands": [
+    " Bandar Abbas",
+    " Khorramabad",
+    " Mashhad",
+    " Rasht",
+    " Sanandaj",
+    " Sari",
+    " Shahrekord",
+    " Shiraz",
+    " Urmia",
+    " Yasuj"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Kohgiluyeh and Boyer-Ahmad is",
+   "verdadeira": " Yasuj",
+   "cands": [
+    " Ahvaz",
+    " Bandar Abbas",
+    " Bojnord",
+    " Gorgan",
+    " Khorramabad",
+    " Sanandaj",
+    " Sari",
+    " Shiraz",
+    " Tabriz",
+    " Yasuj"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Chaharmahal and Bakhtiari is",
+   "verdadeira": " Shahrekord",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Bandar Abbas",
+    " Bojnord",
+    " Gorgan",
+    " Mashhad",
+    " Sari",
+    " Shahrekord",
+    " Urmia",
+    " Yasuj"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Lorestan is",
+   "verdadeira": " Khorramabad",
+   "cands": [
+    " Ahvaz",
+    " Birjand",
+    " Gorgan",
+    " Khorramabad",
+    " Mashhad",
+    " Rasht",
+    " Shahrekord",
+    " Shiraz",
+    " Tabriz",
+    " Urmia"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Golestan is",
+   "verdadeira": " Gorgan",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Bojnord",
+    " Gorgan",
+    " Mashhad",
+    " Rasht",
+    " Sari",
+    " Shiraz",
+    " Yasuj",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Kurdistan is",
+   "verdadeira": " Sanandaj",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Bandar Abbas",
+    " Gorgan",
+    " Khorramabad",
+    " Mashhad",
+    " Sanandaj",
+    " Shahrekord",
+    " Shiraz",
+    " Yasuj"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of North Khorasan is",
+   "verdadeira": " Bojnord",
+   "cands": [
+    " Ahvaz",
+    " Bojnord",
+    " Mashhad",
+    " Rasht",
+    " Sanandaj",
+    " Shiraz",
+    " Tabriz",
+    " Urmia",
+    " Yasuj",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of South Khorasan is",
+   "verdadeira": " Birjand",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Bandar Abbas",
+    " Birjand",
+    " Khorramabad",
+    " Mashhad",
+    " Rasht",
+    " Sari",
+    " Shiraz",
+    " Zahedan"
+   ]
+  },
+  {
+   "pais": "Iran",
+   "prefixo": "In Iran, the capital of Markazi is",
+   "verdadeira": " Arak",
+   "cands": [
+    " Ahvaz",
+    " Arak",
+    " Birjand",
+    " Khorramabad",
+    " Mashhad",
+    " Rasht",
+    " Sanandaj",
+    " Sari",
+    " Shahrekord",
+    " Shiraz"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Tatarstan is",
+   "verdadeira": " Kazan",
+   "cands": [
+    " Abakan",
+    " Cherkessk",
+    " Gorno-Altaysk",
+    " Grozny",
+    " Kazan",
+    " Makhachkala",
+    " Nalchik",
+    " Saransk",
+    " Syktyvkar",
+    " Ufa"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Bashkortostan is",
+   "verdadeira": " Ufa",
+   "cands": [
+    " Cheboksary",
+    " Gorno-Altaysk",
+    " Kazan",
+    " Kyzyl",
+    " Magas",
+    " Maykop",
+    " Nalchik",
+    " Petrozavodsk",
+    " Saransk",
+    " Ufa"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Chechnya is",
+   "verdadeira": " Grozny",
+   "cands": [
+    " Abakan",
+    " Grozny",
+    " Kazan",
+    " Kyzyl",
+    " Magas",
+    " Saransk",
+    " Ulan-Ude",
+    " Vladikavkaz",
+    " Yakutsk",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Dagestan is",
+   "verdadeira": " Makhachkala",
+   "cands": [
+    " Abakan",
+    " Cherkessk",
+    " Magas",
+    " Makhachkala",
+    " Maykop",
+    " Saransk",
+    " Syktyvkar",
+    " Ufa",
+    " Ulan-Ude",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Sakha is",
+   "verdadeira": " Yakutsk",
+   "cands": [
+    " Abakan",
+    " Cherkessk",
+    " Gorno-Altaysk",
+    " Kazan",
+    " Kyzyl",
+    " Maykop",
+    " Nalchik",
+    " Saransk",
+    " Yakutsk",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Buryatia is",
+   "verdadeira": " Ulan-Ude",
+   "cands": [
+    " Cherkessk",
+    " Gorno-Altaysk",
+    " Izhevsk",
+    " Kyzyl",
+    " Makhachkala",
+    " Saransk",
+    " Syktyvkar",
+    " Ulan-Ude",
+    " Yakutsk",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Karelia is",
+   "verdadeira": " Petrozavodsk",
+   "cands": [
+    " Cheboksary",
+    " Elista",
+    " Gorno-Altaysk",
+    " Grozny",
+    " Kazan",
+    " Makhachkala",
+    " Nalchik",
+    " Petrozavodsk",
+    " Yakutsk",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Komi is",
+   "verdadeira": " Syktyvkar",
+   "cands": [
+    " Abakan",
+    " Cherkessk",
+    " Gorno-Altaysk",
+    " Izhevsk",
+    " Kazan",
+    " Magas",
+    " Makhachkala",
+    " Syktyvkar",
+    " Vladikavkaz",
+    " Yakutsk"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Mordovia is",
+   "verdadeira": " Saransk",
+   "cands": [
+    " Cherkessk",
+    " Elista",
+    " Grozny",
+    " Magas",
+    " Makhachkala",
+    " Maykop",
+    " Petrozavodsk",
+    " Saransk",
+    " Syktyvkar",
+    " Ulan-Ude"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Chuvashia is",
+   "verdadeira": " Cheboksary",
+   "cands": [
+    " Cheboksary",
+    " Cherkessk",
+    " Grozny",
+    " Izhevsk",
+    " Makhachkala",
+    " Maykop",
+    " Petrozavodsk",
+    " Ufa",
+    " Ulan-Ude",
+    " Vladikavkaz"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Udmurtia is",
+   "verdadeira": " Izhevsk",
+   "cands": [
+    " Cheboksary",
+    " Elista",
+    " Izhevsk",
+    " Kazan",
+    " Magas",
+    " Maykop",
+    " Saransk",
+    " Ulan-Ude",
+    " Yakutsk",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Mari El is",
+   "verdadeira": " Yoshkar-Ola",
+   "cands": [
+    " Abakan",
+    " Cherkessk",
+    " Gorno-Altaysk",
+    " Grozny",
+    " Maykop",
+    " Syktyvkar",
+    " Ulan-Ude",
+    " Vladikavkaz",
+    " Yakutsk",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Tuva is",
+   "verdadeira": " Kyzyl",
+   "cands": [
+    " Abakan",
+    " Cherkessk",
+    " Gorno-Altaysk",
+    " Grozny",
+    " Kyzyl",
+    " Maykop",
+    " Syktyvkar",
+    " Ufa",
+    " Ulan-Ude",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Khakassia is",
+   "verdadeira": " Abakan",
+   "cands": [
+    " Abakan",
+    " Cheboksary",
+    " Grozny",
+    " Izhevsk",
+    " Kyzyl",
+    " Petrozavodsk",
+    " Saransk",
+    " Ufa",
+    " Ulan-Ude",
+    " Vladikavkaz"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of the Altai Republic is",
+   "verdadeira": " Gorno-Altaysk",
+   "cands": [
+    " Gorno-Altaysk",
+    " Izhevsk",
+    " Kazan",
+    " Kyzyl",
+    " Magas",
+    " Makhachkala",
+    " Syktyvkar",
+    " Ulan-Ude",
+    " Vladikavkaz",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Kalmykia is",
+   "verdadeira": " Elista",
+   "cands": [
+    " Cherkessk",
+    " Elista",
+    " Grozny",
+    " Kazan",
+    " Makhachkala",
+    " Maykop",
+    " Nalchik",
+    " Petrozavodsk",
+    " Ufa",
+    " Vladikavkaz"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Adygea is",
+   "verdadeira": " Maykop",
+   "cands": [
+    " Cheboksary",
+    " Cherkessk",
+    " Elista",
+    " Magas",
+    " Maykop",
+    " Nalchik",
+    " Petrozavodsk",
+    " Ulan-Ude",
+    " Vladikavkaz",
+    " Yakutsk"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Ingushetia is",
+   "verdadeira": " Magas",
+   "cands": [
+    " Gorno-Altaysk",
+    " Grozny",
+    " Kazan",
+    " Magas",
+    " Makhachkala",
+    " Petrozavodsk",
+    " Saransk",
+    " Syktyvkar",
+    " Vladikavkaz",
+    " Yoshkar-Ola"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of North Ossetia is",
+   "verdadeira": " Vladikavkaz",
+   "cands": [
+    " Izhevsk",
+    " Magas",
+    " Makhachkala",
+    " Nalchik",
+    " Petrozavodsk",
+    " Saransk",
+    " Ufa",
+    " Ulan-Ude",
+    " Vladikavkaz",
+    " Yakutsk"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Kabardino-Balkaria is",
+   "verdadeira": " Nalchik",
+   "cands": [
+    " Abakan",
+    " Elista",
+    " Magas",
+    " Maykop",
+    " Nalchik",
+    " Saransk",
+    " Syktyvkar",
+    " Ufa",
+    " Ulan-Ude",
+    " Yakutsk"
+   ]
+  },
+  {
+   "pais": "Russia",
+   "prefixo": "In Russia, the capital of Karachay-Cherkessia is",
+   "verdadeira": " Cherkessk",
+   "cands": [
+    " Cheboksary",
+    " Cherkessk",
+    " Gorno-Altaysk",
+    " Kyzyl",
+    " Magas",
+    " Makhachkala",
+    " Maykop",
+    " Nalchik",
+    " Vladikavkaz",
+    " Yakutsk"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Lower Silesia is",
+   "verdadeira": " Wrocław",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Katowice",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Wrocław"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Lesser Poland is",
+   "verdadeira": " Kraków",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Katowice",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw",
+    " Wrocław"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Masovia is",
+   "verdadeira": " Warsaw",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Katowice",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Subcarpathia is",
+   "verdadeira": " Rzeszów",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw",
+    " Wrocław"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Podlaskie is",
+   "verdadeira": " Białystok",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw",
+    " Wrocław"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Pomerania is",
+   "verdadeira": " Gdańsk",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw",
+    " Wrocław"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Silesia is",
+   "verdadeira": " Katowice",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Katowice",
+    " Kielce",
+    " Kraków",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw",
+    " Wrocław"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Świętokrzyskie is",
+   "verdadeira": " Kielce",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Katowice",
+    " Kielce",
+    " Kraków",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw",
+    " Wrocław"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Warmia-Masuria is",
+   "verdadeira": " Olsztyn",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Katowice",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of Greater Poland is",
+   "verdadeira": " Poznań",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Katowice",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Wrocław"
+   ]
+  },
+  {
+   "pais": "Poland",
+   "prefixo": "In Poland, the capital of West Pomerania is",
+   "verdadeira": " Szczecin",
+   "cands": [
+    " Białystok",
+    " Gdańsk",
+    " Katowice",
+    " Kielce",
+    " Kraków",
+    " Olsztyn",
+    " Poznań",
+    " Rzeszów",
+    " Szczecin",
+    " Warsaw"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of Drenthe is",
+   "verdadeira": " Assen",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of Flevoland is",
+   "verdadeira": " Lelystad",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of Friesland is",
+   "verdadeira": " Leeuwarden",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of Gelderland is",
+   "verdadeira": " Arnhem",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of Limburg is",
+   "verdadeira": " Maastricht",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of North Brabant is",
+   "verdadeira": " 's-Hertogenbosch",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of North Holland is",
+   "verdadeira": " Haarlem",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of Overijssel is",
+   "verdadeira": " Zwolle",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of South Holland is",
+   "verdadeira": " The Hague",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "the Netherlands",
+   "prefixo": "In the Netherlands, the capital of Zeeland is",
+   "verdadeira": " Middelburg",
+   "cands": [
+    " 's-Hertogenbosch",
+    " Arnhem",
+    " Assen",
+    " Haarlem",
+    " Leeuwarden",
+    " Lelystad",
+    " Maastricht",
+    " Middelburg",
+    " The Hague",
+    " Zwolle"
+   ]
+  },
+  {
+   "pais": "Belgium",
+   "prefixo": "In Belgium, the capital of East Flanders is",
+   "verdadeira": " Ghent",
+   "cands": [
+    " Arlon",
+    " Bruges",
+    " Ghent",
+    " Hasselt",
+    " Leuven",
+    " Mons",
+    " Wavre"
+   ]
+  },
+  {
+   "pais": "Belgium",
+   "prefixo": "In Belgium, the capital of Flemish Brabant is",
+   "verdadeira": " Leuven",
+   "cands": [
+    " Arlon",
+    " Bruges",
+    " Ghent",
+    " Hasselt",
+    " Leuven",
+    " Mons",
+    " Wavre"
+   ]
+  },
+  {
+   "pais": "Belgium",
+   "prefixo": "In Belgium, the capital of Hainaut is",
+   "verdadeira": " Mons",
+   "cands": [
+    " Arlon",
+    " Bruges",
+    " Ghent",
+    " Hasselt",
+    " Leuven",
+    " Mons",
+    " Wavre"
+   ]
+  },
+  {
+   "pais": "Belgium",
+   "prefixo": "In Belgium, the capital of Limburg is",
+   "verdadeira": " Hasselt",
+   "cands": [
+    " Arlon",
+    " Bruges",
+    " Ghent",
+    " Hasselt",
+    " Leuven",
+    " Mons",
+    " Wavre"
+   ]
+  },
+  {
+   "pais": "Belgium",
+   "prefixo": "In Belgium, the capital of Luxembourg is",
+   "verdadeira": " Arlon",
+   "cands": [
+    " Arlon",
+    " Bruges",
+    " Ghent",
+    " Hasselt",
+    " Leuven",
+    " Mons",
+    " Wavre"
+   ]
+  },
+  {
+   "pais": "Belgium",
+   "prefixo": "In Belgium, the capital of Walloon Brabant is",
+   "verdadeira": " Wavre",
+   "cands": [
+    " Arlon",
+    " Bruges",
+    " Ghent",
+    " Hasselt",
+    " Leuven",
+    " Mons",
+    " Wavre"
+   ]
+  },
+  {
+   "pais": "Belgium",
+   "prefixo": "In Belgium, the capital of West Flanders is",
+   "verdadeira": " Bruges",
+   "cands": [
+    " Arlon",
+    " Bruges",
+    " Ghent",
+    " Hasselt",
+    " Leuven",
+    " Mons",
+    " Wavre"
+   ]
+  },
+  {
+   "pais": "Austria",
+   "prefixo": "In Austria, the capital of Burgenland is",
+   "verdadeira": " Eisenstadt",
+   "cands": [
+    " Bregenz",
+    " Eisenstadt",
+    " Graz",
+    " Innsbruck",
+    " Klagenfurt",
+    " Linz",
+    " St. Pölten"
+   ]
+  },
+  {
+   "pais": "Austria",
+   "prefixo": "In Austria, the capital of Carinthia is",
+   "verdadeira": " Klagenfurt",
+   "cands": [
+    " Bregenz",
+    " Eisenstadt",
+    " Graz",
+    " Innsbruck",
+    " Klagenfurt",
+    " Linz",
+    " St. Pölten"
+   ]
+  },
+  {
+   "pais": "Austria",
+   "prefixo": "In Austria, the capital of Lower Austria is",
+   "verdadeira": " St. Pölten",
+   "cands": [
+    " Bregenz",
+    " Eisenstadt",
+    " Graz",
+    " Innsbruck",
+    " Klagenfurt",
+    " Linz",
+    " St. Pölten"
+   ]
+  },
+  {
+   "pais": "Austria",
+   "prefixo": "In Austria, the capital of Upper Austria is",
+   "verdadeira": " Linz",
+   "cands": [
+    " Bregenz",
+    " Eisenstadt",
+    " Graz",
+    " Innsbruck",
+    " Klagenfurt",
+    " Linz",
+    " St. Pölten"
+   ]
+  },
+  {
+   "pais": "Austria",
+   "prefixo": "In Austria, the capital of Styria is",
+   "verdadeira": " Graz",
+   "cands": [
+    " Bregenz",
+    " Eisenstadt",
+    " Graz",
+    " Innsbruck",
+    " Klagenfurt",
+    " Linz",
+    " St. Pölten"
+   ]
+  },
+  {
+   "pais": "Austria",
+   "prefixo": "In Austria, the capital of Tyrol is",
+   "verdadeira": " Innsbruck",
+   "cands": [
+    " Bregenz",
+    " Eisenstadt",
+    " Graz",
+    " Innsbruck",
+    " Klagenfurt",
+    " Linz",
+    " St. Pölten"
+   ]
+  },
+  {
+   "pais": "Austria",
+   "prefixo": "In Austria, the capital of Vorarlberg is",
+   "verdadeira": " Bregenz",
+   "cands": [
+    " Bregenz",
+    " Eisenstadt",
+    " Graz",
+    " Innsbruck",
+    " Klagenfurt",
+    " Linz",
+    " St. Pölten"
+   ]
+  }
+ ]
+}

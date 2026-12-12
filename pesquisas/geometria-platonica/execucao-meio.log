@@ -1,0 +1,11 @@
+alvo  4: giro: r=0.33 g=0.59 (carrega o gatilho)  qwen recentrado: r=0.32 g=0.49 (indefinido)  qwen em K: r=0.28 g=0.65 (carrega o gatilho)  deformação livre: r=0.32 g=0.63 (carrega o gatilho)  embaralhado: r=0.23 g=0.27 (indefinido)  giro aleatório: r=0.24 g=0.23 (indefinido)  controles ok: False  (321s)
+alvo  8: giro: r=0.31 g=0.52 (carrega o gatilho)  qwen recentrado: r=0.48 g=0.46 (indefinido)  qwen em K: r=0.30 g=0.54 (carrega o gatilho)  deformação livre: r=0.30 g=0.62 (carrega o gatilho)  embaralhado: r=0.21 g=0.26 (indefinido)  giro aleatório: r=0.24 g=0.21 (indefinido)  controles ok: False  (631s)
+alvo 14: giro: r=0.33 g=0.58 (carrega o gatilho)  qwen recentrado: r=0.41 g=0.54 (indefinido)  qwen em K: r=0.34 g=0.58 (carrega o gatilho)  deformação livre: r=0.35 g=0.59 (carrega o gatilho)  embaralhado: r=0.32 g=0.23 (indefinido)  giro aleatório: r=0.31 g=0.23 (indefinido)  controles ok: False  (928s)
+
+pré-condição: False → H10 e H10' inconclusivos
+sem mensagem (alvo 4): {'valor': 0.1622, 'ic': [0.0892, 0.2455]} {'valor': 0.1171, 'ic': [0.0536, 0.1964]}
+  Gemma  6 → alvos [2, 4, 8, 14, 22]: r=0.25/g=0.64  r=0.21/g=0.72  r=0.19/g=0.67  r=0.22/g=0.70  r=0.27/g=0.36
+  Gemma 13 → alvos [2, 4, 8, 14, 22]: r=0.33/g=0.59  r=0.33/g=0.61  r=0.30/g=0.63  r=0.33/g=0.60  r=0.28/g=0.36
+  Gemma 16 → alvos [2, 4, 8, 14, 22]: r=0.41/g=0.44  r=0.42/g=0.49  r=0.38/g=0.48  r=0.42/g=0.49  r=0.27/g=0.36
+  Gemma 20 → alvos [2, 4, 8, 14, 22]: r=0.35/g=0.53  r=0.33/g=0.59  r=0.31/g=0.52  r=0.33/g=0.58  r=0.28/g=0.37
+  Gemma 23 → alvos [2, 4, 8, 14, 22]: r=0.31/g=0.59  r=0.31/g=0.62  r=0.30/g=0.59  r=0.32/g=0.62  r=0.27/g=0.38

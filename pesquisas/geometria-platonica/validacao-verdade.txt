@@ -1,0 +1,25 @@
+150 fatos, ruído 0.3, verdadeiras encaixam melhor : d=+0.192 [0.1624, 0.223]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.53, 99% 0.92) → A: eixo compartilhado | B: verdadeiras encaixam melhor  ok
+150 fatos, ruído 0.3, sem diferença               : d=+0.007 [-0.0147, 0.027]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.47, 99% 0.83) → A: eixo compartilhado | B: sem diferença  ok
+150 fatos, ruído 0.3, falsas encaixam melhor      : d=-0.177 [-0.2049, -0.15]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.49, 99% 0.88) → A: eixo compartilhado | B: falsas encaixam melhor  ok
+150 fatos, ruído 0.3, eixo privado                : d=-0.001 [-0.0256, 0.0233]  próprio Qwen=1.00 Gemma=1.00  transferido=0.31 (giros sorteados: média 0.49, 99% 0.91) → A: eixo não compartilhado | B: sem diferença  ok
+150 fatos, ruído 0.3, diferença pequena (informativo): d=+0.036 [0.0145, 0.0575]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.48, 99% 0.95) → A: eixo compartilhado | B: verdadeiras encaixam melhor  
+150 fatos, ruído 1.0, verdadeiras encaixam melhor : d=+0.158 [0.1315, 0.1846]  próprio Qwen=1.00 Gemma=1.00  transferido=0.95 (giros sorteados: média 0.52, 99% 0.79) → A: eixo compartilhado | B: verdadeiras encaixam melhor  ok
+150 fatos, ruído 1.0, sem diferença               : d=+0.004 [-0.0236, 0.0294]  próprio Qwen=1.00 Gemma=1.00  transferido=0.99 (giros sorteados: média 0.52, 99% 0.87) → A: eixo compartilhado | B: sem diferença  ok
+150 fatos, ruído 1.0, falsas encaixam melhor      : d=-0.162 [-0.1906, -0.134]  próprio Qwen=0.96 Gemma=1.00  transferido=0.97 (giros sorteados: média 0.50, 99% 0.81) → A: eixo compartilhado | B: falsas encaixam melhor  ok
+150 fatos, ruído 1.0, eixo privado                : d=-0.002 [-0.0309, 0.0283]  próprio Qwen=1.00 Gemma=0.98  transferido=0.39 (giros sorteados: média 0.49, 99% 0.80) → A: eixo não compartilhado | B: sem diferença  ok
+150 fatos, ruído 1.0, diferença pequena (informativo): d=+0.054 [0.0292, 0.0832]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.49, 99% 0.85) → A: eixo compartilhado | B: verdadeiras encaixam melhor  
+300 fatos, ruído 0.3, verdadeiras encaixam melhor : d=+0.189 [0.1704, 0.2079]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.56, 99% 0.92) → A: eixo compartilhado | B: verdadeiras encaixam melhor  ok
+300 fatos, ruído 0.3, sem diferença               : d=+0.019 [0.0019, 0.037]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.50, 99% 0.89) → A: eixo compartilhado | B: verdadeiras encaixam melhor  ERRO
+300 fatos, ruído 0.3, falsas encaixam melhor      : d=-0.191 [-0.21, -0.1717]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.48, 99% 0.88) → A: eixo compartilhado | B: falsas encaixam melhor  ok
+300 fatos, ruído 0.3, eixo privado                : d=-0.013 [-0.0303, 0.0052]  próprio Qwen=1.00 Gemma=1.00  transferido=0.37 (giros sorteados: média 0.52, 99% 0.89) → A: eixo não compartilhado | B: sem diferença  ok
+300 fatos, ruído 0.3, diferença pequena (informativo): d=+0.031 [0.0142, 0.0469]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.45, 99% 0.80) → A: eixo compartilhado | B: verdadeiras encaixam melhor  
+300 fatos, ruído 1.0, verdadeiras encaixam melhor : d=+0.147 [0.1279, 0.169]  próprio Qwen=1.00 Gemma=0.99  transferido=0.99 (giros sorteados: média 0.48, 99% 0.82) → A: eixo compartilhado | B: verdadeiras encaixam melhor  ok
+300 fatos, ruído 1.0, sem diferença               : d=-0.003 [-0.0216, 0.0173]  próprio Qwen=1.00 Gemma=0.98  transferido=1.00 (giros sorteados: média 0.49, 99% 0.82) → A: eixo compartilhado | B: sem diferença  ok
+300 fatos, ruído 1.0, falsas encaixam melhor      : d=-0.156 [-0.1741, -0.1375]  próprio Qwen=1.00 Gemma=1.00  transferido=1.00 (giros sorteados: média 0.48, 99% 0.84) → A: eixo compartilhado | B: falsas encaixam melhor  ok
+300 fatos, ruído 1.0, eixo privado                : d=-0.000 [-0.0211, 0.0188]  próprio Qwen=1.00 Gemma=1.00  transferido=0.56 (giros sorteados: média 0.51, 99% 0.80) → A: eixo não compartilhado | B: sem diferença  ok
+300 fatos, ruído 1.0, diferença pequena (informativo): d=+0.035 [0.0164, 0.0513]  próprio Qwen=1.00 Gemma=0.99  transferido=0.99 (giros sorteados: média 0.45, 99% 0.79) → A: eixo compartilhado | B: verdadeiras encaixam melhor  
+
+acertos: 15/16, sinais invertidos: 0   critério (≥90% e nenhum sinal invertido): True
+
+Checagem do erro (300 fatos, mundo "sem diferença", 30 repetições com outra semente):
+média d 0.0014, desvio-padrão 0.0054, IC de 99% excluiu 0 em 0 de 30.

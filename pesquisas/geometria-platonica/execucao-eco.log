@@ -1,0 +1,16 @@
+primeiro prompt, como o modelo o vê:
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Is the following statement true?
+"The capital of France is Paris."
+Answer with Yes or No.<|im_end|>
+<|im_start|>assistant
+
+instruct: 1248 prompts, 210s
+primeiro prompt, como o modelo o vê:
+User: Is the following statement true?
+"The capital of France is Paris."
+Answer with Yes or No.
+Assistant:
+base: 1248 prompts, 106s

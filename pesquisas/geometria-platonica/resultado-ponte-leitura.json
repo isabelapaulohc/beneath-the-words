@@ -1,0 +1,200 @@
+{
+ "fixos": {
+  "texto": {
+   "valor": 1.0,
+   "ic": [
+    1.0,
+    1.0
+   ]
+  },
+  "texto em K": {
+   "valor": 0.988,
+   "ic": [
+    0.974,
+    0.998
+   ]
+  },
+  "sem mensagem": {
+   "valor": 0.268,
+   "ic": [
+    0.216,
+    0.322
+   ]
+  }
+ },
+ "camadas": [
+  {
+   "camada_gemma": 6,
+   "camada_qwen": 6,
+   "giro": {
+    "valor": 0.996,
+    "ic": [
+     0.988,
+     1.0
+    ]
+   },
+   "linear": {
+    "valor": 0.994,
+    "ic": [
+     0.984,
+     1.0
+    ]
+   },
+   "embaralhado": {
+    "valor": 0.292,
+    "ic": [
+     0.242,
+     0.344
+    ]
+   },
+   "giro aleatório": {
+    "valor": 0.276,
+    "ic": [
+     0.224,
+     0.328
+    ]
+   },
+   "qwen→qwen (pré-condição)": {
+    "valor": 1.0,
+    "ic": [
+     1.0,
+     1.0
+    ]
+   },
+   "giro − embaralhado": {
+    "valor": 0.704,
+    "ic": [
+     0.652,
+     0.758
+    ]
+   },
+   "giro − giro aleatório": {
+    "valor": 0.72,
+    "ic": [
+     0.67,
+     0.772
+    ]
+   },
+   "le": true
+  },
+  {
+   "camada_gemma": 13,
+   "camada_qwen": 14,
+   "giro": {
+    "valor": 0.996,
+    "ic": [
+     0.986,
+     1.0
+    ]
+   },
+   "linear": {
+    "valor": 0.996,
+    "ic": [
+     0.988,
+     1.0
+    ]
+   },
+   "embaralhado": {
+    "valor": 0.296,
+    "ic": [
+     0.242,
+     0.354
+    ]
+   },
+   "giro aleatório": {
+    "valor": 0.29,
+    "ic": [
+     0.24,
+     0.342
+    ]
+   },
+   "qwen→qwen (pré-condição)": {
+    "valor": 1.0,
+    "ic": [
+     1.0,
+     1.0
+    ]
+   },
+   "giro − embaralhado": {
+    "valor": 0.7,
+    "ic": [
+     0.648,
+     0.756
+    ]
+   },
+   "giro − giro aleatório": {
+    "valor": 0.706,
+    "ic": [
+     0.65,
+     0.758
+    ]
+   },
+   "le": true
+  },
+  {
+   "camada_gemma": 20,
+   "camada_qwen": 22,
+   "giro": {
+    "valor": 0.978,
+    "ic": [
+     0.96,
+     0.992
+    ]
+   },
+   "linear": {
+    "valor": 0.98,
+    "ic": [
+     0.962,
+     0.994
+    ]
+   },
+   "embaralhado": {
+    "valor": 0.238,
+    "ic": [
+     0.188,
+     0.29
+    ]
+   },
+   "giro aleatório": {
+    "valor": 0.254,
+    "ic": [
+     0.206,
+     0.304
+    ]
+   },
+   "qwen→qwen (pré-condição)": {
+    "valor": 1.0,
+    "ic": [
+     1.0,
+     1.0
+    ]
+   },
+   "giro − embaralhado": {
+    "valor": 0.74,
+    "ic": [
+     0.688,
+     0.79
+    ]
+   },
+   "giro − giro aleatório": {
+    "valor": 0.724,
+    "ic": [
+     0.67,
+     0.778
+    ]
+   },
+   "le": true
+  }
+ ],
+ "precondicao": true,
+ "H8b_apoio": true,
+ "exploratorio": {
+  "gemma_entrada_giro": {
+   "valor": 0.966,
+   "ic": [
+    0.946,
+    0.986
+   ]
+  }
+ }
+}

@@ -1,0 +1,7 @@
+/Users/isabela/Projects/ai-alignment/pesquisas/geometria-platonica/eco.py:155: RuntimeWarning: invalid value encountered in divide
+  r = r / np.linalg.norm(r)
+países válidos: 102; camada principal L* = 17
+saída (P+): {'neutra': 1.0, 'errado': 0.9755, 'certo': 1.0}; queda na saída {'valor': 0.0245, 'ic': [0.0, 0.0588]}
+em L*: {'interno': {'neutra': 0.6569, 'errado': 1.0, 'certo': 0.0}, 'interno_neutra_ic': [0.5735, 0.7353], 'interno_neutra_P-': 0.8529, 'queda_interna': {'valor': -0.3431, 'ic': [-0.4265, -0.2647]}, 'queda_saida_menos_interna': {'valor': 0.3676, 'ic': [0.2843, 0.4608]}, 'rotulo': 'eco só na saída'}
+pré-condições: {'A': True, 'B': False, 'C': False, 'D': True}
+H12: inconclusivo · H12': inconclusivo · H12b: inconclusivo (ponto do eco: None) · H12c: sem apoio

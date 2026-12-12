@@ -1,0 +1,3035 @@
+{
+ "combinacoes": [
+  "gemma camada 6",
+  "gemma camada 13",
+  "gemma camada 20",
+  "qwen camada 6",
+  "qwen camada 14",
+  "qwen camada 22"
+ ],
+ "escada": {
+  "pythia-70m": {
+   "gemma camada 6": {
+    "camada_pythia": 1,
+    "giro": {
+     "valor": 0.966,
+     "ic": [
+      0.944,
+      0.986
+     ]
+    },
+    "linear": {
+     "valor": 0.97,
+     "ic": [
+      0.948,
+      0.986
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.014
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.4624,
+     "ic": [
+      0.4483,
+      0.4771
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5672,
+     "ic": [
+      0.5563,
+      0.5785
+     ]
+    },
+    "g": {
+     "valor": 0.8152,
+     "ic": [
+      0.8031,
+      0.8283
+     ]
+    },
+    "corr": {
+     "valor": 0.6844,
+     "ic": [
+      0.6753,
+      0.6942
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 13": {
+    "camada_pythia": 3,
+    "giro": {
+     "valor": 0.966,
+     "ic": [
+      0.944,
+      0.984
+     ]
+    },
+    "linear": {
+     "valor": 0.968,
+     "ic": [
+      0.946,
+      0.988
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.4297,
+     "ic": [
+      0.3663,
+      0.477
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6369,
+     "ic": [
+      0.626,
+      0.6475
+     ]
+    },
+    "g": {
+     "valor": 0.6747,
+     "ic": [
+      0.5768,
+      0.7443
+     ]
+    },
+    "corr": {
+     "valor": 0.6612,
+     "ic": [
+      0.6277,
+      0.6912
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "gemma camada 20": {
+    "camada_pythia": 5,
+    "giro": {
+     "valor": 0.92,
+     "ic": [
+      0.888,
+      0.948
+     ]
+    },
+    "linear": {
+     "valor": 0.926,
+     "ic": [
+      0.892,
+      0.956
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.01
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.442,
+     "ic": [
+      0.417,
+      0.4658
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5883,
+     "ic": [
+      0.5723,
+      0.6045
+     ]
+    },
+    "g": {
+     "valor": 0.7514,
+     "ic": [
+      0.7203,
+      0.7781
+     ]
+    },
+    "corr": {
+     "valor": 0.6918,
+     "ic": [
+      0.6795,
+      0.7046
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "qwen camada 6": {
+    "camada_pythia": 1,
+    "giro": {
+     "valor": 0.95,
+     "ic": [
+      0.924,
+      0.972
+     ]
+    },
+    "linear": {
+     "valor": 0.972,
+     "ic": [
+      0.952,
+      0.988
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.415,
+     "ic": [
+      0.4003,
+      0.4284
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.494,
+     "ic": [
+      0.4826,
+      0.5053
+     ]
+    },
+    "g": {
+     "valor": 0.8399,
+     "ic": [
+      0.827,
+      0.8522
+     ]
+    },
+    "corr": {
+     "valor": 0.6492,
+     "ic": [
+      0.639,
+      0.6586
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 14": {
+    "camada_pythia": 3,
+    "giro": {
+     "valor": 0.958,
+     "ic": [
+      0.934,
+      0.978
+     ]
+    },
+    "linear": {
+     "valor": 0.98,
+     "ic": [
+      0.962,
+      0.994
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.3669,
+     "ic": [
+      0.3116,
+      0.4076
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5127,
+     "ic": [
+      0.5018,
+      0.5231
+     ]
+    },
+    "g": {
+     "valor": 0.7158,
+     "ic": [
+      0.6098,
+      0.7911
+     ]
+    },
+    "corr": {
+     "valor": 0.6109,
+     "ic": [
+      0.578,
+      0.6388
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "qwen camada 22": {
+    "camada_pythia": 5,
+    "giro": {
+     "valor": 0.912,
+     "ic": [
+      0.88,
+      0.942
+     ]
+    },
+    "linear": {
+     "valor": 0.918,
+     "ic": [
+      0.882,
+      0.948
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.3591,
+     "ic": [
+      0.3424,
+      0.3751
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.4487,
+     "ic": [
+      0.4352,
+      0.4616
+     ]
+    },
+    "g": {
+     "valor": 0.8003,
+     "ic": [
+      0.7761,
+      0.8203
+     ]
+    },
+    "corr": {
+     "valor": 0.6085,
+     "ic": [
+      0.5966,
+      0.6199
+     ]
+    },
+    "rotulo": "indefinido"
+   }
+  },
+  "pythia-160m": {
+   "gemma camada 6": {
+    "camada_pythia": 3,
+    "giro": {
+     "valor": 0.98,
+     "ic": [
+      0.962,
+      0.994
+     ]
+    },
+    "linear": {
+     "valor": 0.984,
+     "ic": [
+      0.968,
+      0.996
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5569,
+     "ic": [
+      0.5454,
+      0.5698
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6327,
+     "ic": [
+      0.6231,
+      0.6424
+     ]
+    },
+    "g": {
+     "valor": 0.8802,
+     "ic": [
+      0.8708,
+      0.8899
+     ]
+    },
+    "corr": {
+     "valor": 0.7495,
+     "ic": [
+      0.7424,
+      0.7573
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 13": {
+    "camada_pythia": 6,
+    "giro": {
+     "valor": 0.96,
+     "ic": [
+      0.936,
+      0.98
+     ]
+    },
+    "linear": {
+     "valor": 0.978,
+     "ic": [
+      0.96,
+      0.994
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.4775,
+     "ic": [
+      0.289,
+      0.5873
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6873,
+     "ic": [
+      0.6765,
+      0.6971
+     ]
+    },
+    "g": {
+     "valor": 0.6947,
+     "ic": [
+      0.4236,
+      0.849
+     ]
+    },
+    "corr": {
+     "valor": 0.7085,
+     "ic": [
+      0.6338,
+      0.7672
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "gemma camada 20": {
+    "camada_pythia": 9,
+    "giro": {
+     "valor": 0.958,
+     "ic": [
+      0.934,
+      0.98
+     ]
+    },
+    "linear": {
+     "valor": 0.98,
+     "ic": [
+      0.962,
+      0.994
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5012,
+     "ic": [
+      0.3798,
+      0.5752
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6736,
+     "ic": [
+      0.6609,
+      0.687
+     ]
+    },
+    "g": {
+     "valor": 0.744,
+     "ic": [
+      0.5655,
+      0.8474
+     ]
+    },
+    "corr": {
+     "valor": 0.7428,
+     "ic": [
+      0.6984,
+      0.7748
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "qwen camada 6": {
+    "camada_pythia": 3,
+    "giro": {
+     "valor": 0.978,
+     "ic": [
+      0.96,
+      0.992
+     ]
+    },
+    "linear": {
+     "valor": 0.988,
+     "ic": [
+      0.974,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5179,
+     "ic": [
+      0.505,
+      0.5303
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5641,
+     "ic": [
+      0.5538,
+      0.5743
+     ]
+    },
+    "g": {
+     "valor": 0.9181,
+     "ic": [
+      0.9081,
+      0.9273
+     ]
+    },
+    "corr": {
+     "valor": 0.7227,
+     "ic": [
+      0.7146,
+      0.7306
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 14": {
+    "camada_pythia": 6,
+    "giro": {
+     "valor": 0.968,
+     "ic": [
+      0.944,
+      0.986
+     ]
+    },
+    "linear": {
+     "valor": 0.978,
+     "ic": [
+      0.96,
+      0.992
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.4121,
+     "ic": [
+      0.253,
+      0.5034
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5613,
+     "ic": [
+      0.55,
+      0.5717
+     ]
+    },
+    "g": {
+     "valor": 0.7341,
+     "ic": [
+      0.4561,
+      0.8898
+     ]
+    },
+    "corr": {
+     "valor": 0.6563,
+     "ic": [
+      0.5875,
+      0.7101
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "qwen camada 22": {
+    "camada_pythia": 9,
+    "giro": {
+     "valor": 0.948,
+     "ic": [
+      0.922,
+      0.97
+     ]
+    },
+    "linear": {
+     "valor": 0.972,
+     "ic": [
+      0.95,
+      0.988
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.4165,
+     "ic": [
+      0.3343,
+      0.464
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5335,
+     "ic": [
+      0.5205,
+      0.5454
+     ]
+    },
+    "g": {
+     "valor": 0.7808,
+     "ic": [
+      0.632,
+      0.8639
+     ]
+    },
+    "corr": {
+     "valor": 0.6575,
+     "ic": [
+      0.6158,
+      0.6851
+     ]
+    },
+    "rotulo": "indefinido"
+   }
+  },
+  "pythia-410m": {
+   "gemma camada 6": {
+    "camada_pythia": 6,
+    "giro": {
+     "valor": 0.99,
+     "ic": [
+      0.978,
+      0.998
+     ]
+    },
+    "linear": {
+     "valor": 0.992,
+     "ic": [
+      0.982,
+      1.0
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6043,
+     "ic": [
+      0.5932,
+      0.6164
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6697,
+     "ic": [
+      0.6612,
+      0.679
+     ]
+    },
+    "g": {
+     "valor": 0.9024,
+     "ic": [
+      0.8941,
+      0.9103
+     ]
+    },
+    "corr": {
+     "valor": 0.7791,
+     "ic": [
+      0.7725,
+      0.7863
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 13": {
+    "camada_pythia": 12,
+    "giro": {
+     "valor": 0.982,
+     "ic": [
+      0.966,
+      0.996
+     ]
+    },
+    "linear": {
+     "valor": 0.984,
+     "ic": [
+      0.968,
+      0.996
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.642,
+     "ic": [
+      0.6302,
+      0.6538
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.7255,
+     "ic": [
+      0.7149,
+      0.7362
+     ]
+    },
+    "g": {
+     "valor": 0.8849,
+     "ic": [
+      0.8782,
+      0.8914
+     ]
+    },
+    "corr": {
+     "valor": 0.8032,
+     "ic": [
+      0.7965,
+      0.8099
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 20": {
+    "camada_pythia": 18,
+    "giro": {
+     "valor": 0.982,
+     "ic": [
+      0.964,
+      0.996
+     ]
+    },
+    "linear": {
+     "valor": 0.99,
+     "ic": [
+      0.978,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6231,
+     "ic": [
+      0.6064,
+      0.639
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6887,
+     "ic": [
+      0.6751,
+      0.7029
+     ]
+    },
+    "g": {
+     "valor": 0.9048,
+     "ic": [
+      0.8952,
+      0.9142
+     ]
+    },
+    "corr": {
+     "valor": 0.8039,
+     "ic": [
+      0.7964,
+      0.8114
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 6": {
+    "camada_pythia": 6,
+    "giro": {
+     "valor": 0.982,
+     "ic": [
+      0.966,
+      0.996
+     ]
+    },
+    "linear": {
+     "valor": 0.988,
+     "ic": [
+      0.974,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5511,
+     "ic": [
+      0.5377,
+      0.5639
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5921,
+     "ic": [
+      0.5814,
+      0.6022
+     ]
+    },
+    "g": {
+     "valor": 0.9309,
+     "ic": [
+      0.9227,
+      0.9392
+     ]
+    },
+    "corr": {
+     "valor": 0.7441,
+     "ic": [
+      0.7356,
+      0.7521
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 14": {
+    "camada_pythia": 12,
+    "giro": {
+     "valor": 0.976,
+     "ic": [
+      0.956,
+      0.992
+     ]
+    },
+    "linear": {
+     "valor": 0.982,
+     "ic": [
+      0.966,
+      0.994
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5553,
+     "ic": [
+      0.542,
+      0.5675
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5949,
+     "ic": [
+      0.5836,
+      0.6049
+     ]
+    },
+    "g": {
+     "valor": 0.9335,
+     "ic": [
+      0.9256,
+      0.9406
+     ]
+    },
+    "corr": {
+     "valor": 0.7463,
+     "ic": [
+      0.7376,
+      0.7542
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 22": {
+    "camada_pythia": 18,
+    "giro": {
+     "valor": 0.962,
+     "ic": [
+      0.936,
+      0.982
+     ]
+    },
+    "linear": {
+     "valor": 0.978,
+     "ic": [
+      0.96,
+      0.994
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5256,
+     "ic": [
+      0.5128,
+      0.5382
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5696,
+     "ic": [
+      0.5584,
+      0.5805
+     ]
+    },
+    "g": {
+     "valor": 0.9226,
+     "ic": [
+      0.9113,
+      0.9331
+     ]
+    },
+    "corr": {
+     "valor": 0.7265,
+     "ic": [
+      0.7183,
+      0.7349
+     ]
+    },
+    "rotulo": "mesmo formato"
+   }
+  },
+  "pythia-1b": {
+   "gemma camada 6": {
+    "camada_pythia": 4,
+    "giro": {
+     "valor": 0.982,
+     "ic": [
+      0.966,
+      0.996
+     ]
+    },
+    "linear": {
+     "valor": 0.986,
+     "ic": [
+      0.972,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6018,
+     "ic": [
+      0.591,
+      0.6127
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6759,
+     "ic": [
+      0.6654,
+      0.6864
+     ]
+    },
+    "g": {
+     "valor": 0.8904,
+     "ic": [
+      0.8845,
+      0.8961
+     ]
+    },
+    "corr": {
+     "valor": 0.7777,
+     "ic": [
+      0.7702,
+      0.785
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 13": {
+    "camada_pythia": 8,
+    "giro": {
+     "valor": 0.99,
+     "ic": [
+      0.976,
+      0.998
+     ]
+    },
+    "linear": {
+     "valor": 0.992,
+     "ic": [
+      0.98,
+      1.0
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6629,
+     "ic": [
+      0.6527,
+      0.6731
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.743,
+     "ic": [
+      0.7337,
+      0.7526
+     ]
+    },
+    "g": {
+     "valor": 0.8921,
+     "ic": [
+      0.8863,
+      0.8982
+     ]
+    },
+    "corr": {
+     "valor": 0.8152,
+     "ic": [
+      0.8085,
+      0.8218
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 20": {
+    "camada_pythia": 12,
+    "giro": {
+     "valor": 0.99,
+     "ic": [
+      0.978,
+      1.0
+     ]
+    },
+    "linear": {
+     "valor": 0.988,
+     "ic": [
+      0.974,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6948,
+     "ic": [
+      0.6815,
+      0.7079
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.7487,
+     "ic": [
+      0.7379,
+      0.7602
+     ]
+    },
+    "g": {
+     "valor": 0.928,
+     "ic": [
+      0.9208,
+      0.9343
+     ]
+    },
+    "corr": {
+     "valor": 0.8371,
+     "ic": [
+      0.83,
+      0.844
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 6": {
+    "camada_pythia": 4,
+    "giro": {
+     "valor": 0.98,
+     "ic": [
+      0.962,
+      0.994
+     ]
+    },
+    "linear": {
+     "valor": 0.982,
+     "ic": [
+      0.966,
+      0.994
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5457,
+     "ic": [
+      0.533,
+      0.5567
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.566,
+     "ic": [
+      0.5549,
+      0.5767
+     ]
+    },
+    "g": {
+     "valor": 0.9642,
+     "ic": [
+      0.9565,
+      0.9713
+     ]
+    },
+    "corr": {
+     "valor": 0.7401,
+     "ic": [
+      0.7313,
+      0.7478
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 14": {
+    "camada_pythia": 8,
+    "giro": {
+     "valor": 0.978,
+     "ic": [
+      0.96,
+      0.994
+     ]
+    },
+    "linear": {
+     "valor": 0.978,
+     "ic": [
+      0.96,
+      0.994
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5468,
+     "ic": [
+      0.5361,
+      0.5575
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5694,
+     "ic": [
+      0.5589,
+      0.5795
+     ]
+    },
+    "g": {
+     "valor": 0.9603,
+     "ic": [
+      0.953,
+      0.9676
+     ]
+    },
+    "corr": {
+     "valor": 0.7404,
+     "ic": [
+      0.7328,
+      0.7478
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 22": {
+    "camada_pythia": 12,
+    "giro": {
+     "valor": 0.968,
+     "ic": [
+      0.946,
+      0.986
+     ]
+    },
+    "linear": {
+     "valor": 0.978,
+     "ic": [
+      0.96,
+      0.994
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5423,
+     "ic": [
+      0.5298,
+      0.5547
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5952,
+     "ic": [
+      0.5828,
+      0.6078
+     ]
+    },
+    "g": {
+     "valor": 0.9111,
+     "ic": [
+      0.9032,
+      0.9191
+     ]
+    },
+    "corr": {
+     "valor": 0.7365,
+     "ic": [
+      0.7279,
+      0.7449
+     ]
+    },
+    "rotulo": "mesmo formato"
+   }
+  },
+  "pythia-1.4b": {
+   "gemma camada 6": {
+    "camada_pythia": 6,
+    "giro": {
+     "valor": 0.984,
+     "ic": [
+      0.968,
+      0.996
+     ]
+    },
+    "linear": {
+     "valor": 0.984,
+     "ic": [
+      0.968,
+      0.996
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.01
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6219,
+     "ic": [
+      0.6118,
+      0.6328
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6904,
+     "ic": [
+      0.6811,
+      0.7001
+     ]
+    },
+    "g": {
+     "valor": 0.9008,
+     "ic": [
+      0.8948,
+      0.9068
+     ]
+    },
+    "corr": {
+     "valor": 0.7891,
+     "ic": [
+      0.7824,
+      0.7961
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 13": {
+    "camada_pythia": 12,
+    "giro": {
+     "valor": 0.988,
+     "ic": [
+      0.974,
+      0.998
+     ]
+    },
+    "linear": {
+     "valor": 0.99,
+     "ic": [
+      0.978,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6769,
+     "ic": [
+      0.6678,
+      0.6868
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.7589,
+     "ic": [
+      0.7506,
+      0.7675
+     ]
+    },
+    "g": {
+     "valor": 0.892,
+     "ic": [
+      0.8862,
+      0.8982
+     ]
+    },
+    "corr": {
+     "valor": 0.8228,
+     "ic": [
+      0.8172,
+      0.8288
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 20": {
+    "camada_pythia": 18,
+    "giro": {
+     "valor": 0.988,
+     "ic": [
+      0.976,
+      0.998
+     ]
+    },
+    "linear": {
+     "valor": 0.988,
+     "ic": [
+      0.974,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6938,
+     "ic": [
+      0.681,
+      0.7066
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.7499,
+     "ic": [
+      0.7385,
+      0.7608
+     ]
+    },
+    "g": {
+     "valor": 0.9252,
+     "ic": [
+      0.918,
+      0.9321
+     ]
+    },
+    "corr": {
+     "valor": 0.8367,
+     "ic": [
+      0.8301,
+      0.8436
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 6": {
+    "camada_pythia": 6,
+    "giro": {
+     "valor": 0.978,
+     "ic": [
+      0.96,
+      0.992
+     ]
+    },
+    "linear": {
+     "valor": 0.984,
+     "ic": [
+      0.968,
+      0.996
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.006,
+     "ic": [
+      0.0,
+      0.016
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5557,
+     "ic": [
+      0.5442,
+      0.5661
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6071,
+     "ic": [
+      0.5957,
+      0.618
+     ]
+    },
+    "g": {
+     "valor": 0.9153,
+     "ic": [
+      0.9087,
+      0.9215
+     ]
+    },
+    "corr": {
+     "valor": 0.7457,
+     "ic": [
+      0.7378,
+      0.7528
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 14": {
+    "camada_pythia": 12,
+    "giro": {
+     "valor": 0.986,
+     "ic": [
+      0.972,
+      0.996
+     ]
+    },
+    "linear": {
+     "valor": 0.984,
+     "ic": [
+      0.968,
+      0.996
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5806,
+     "ic": [
+      0.5694,
+      0.5908
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6274,
+     "ic": [
+      0.6161,
+      0.6379
+     ]
+    },
+    "g": {
+     "valor": 0.9253,
+     "ic": [
+      0.9188,
+      0.9311
+     ]
+    },
+    "corr": {
+     "valor": 0.7621,
+     "ic": [
+      0.7547,
+      0.7689
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 22": {
+    "camada_pythia": 18,
+    "giro": {
+     "valor": 0.974,
+     "ic": [
+      0.954,
+      0.99
+     ]
+    },
+    "linear": {
+     "valor": 0.984,
+     "ic": [
+      0.968,
+      0.996
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.01,
+     "ic": [
+      0.0,
+      0.024
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5425,
+     "ic": [
+      0.5308,
+      0.5539
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.593,
+     "ic": [
+      0.5806,
+      0.6052
+     ]
+    },
+    "g": {
+     "valor": 0.9148,
+     "ic": [
+      0.9075,
+      0.9222
+     ]
+    },
+    "corr": {
+     "valor": 0.7366,
+     "ic": [
+      0.7287,
+      0.7444
+     ]
+    },
+    "rotulo": "mesmo formato"
+   }
+  },
+  "pythia-2.8b": {
+   "gemma camada 6": {
+    "camada_pythia": 7,
+    "giro": {
+     "valor": 0.99,
+     "ic": [
+      0.978,
+      1.0
+     ]
+    },
+    "linear": {
+     "valor": 0.992,
+     "ic": [
+      0.98,
+      1.0
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.006,
+     "ic": [
+      0.0,
+      0.016
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.64,
+     "ic": [
+      0.6308,
+      0.6495
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.7009,
+     "ic": [
+      0.6916,
+      0.7104
+     ]
+    },
+    "g": {
+     "valor": 0.9132,
+     "ic": [
+      0.9081,
+      0.9182
+     ]
+    },
+    "corr": {
+     "valor": 0.8013,
+     "ic": [
+      0.7953,
+      0.8075
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 13": {
+    "camada_pythia": 16,
+    "giro": {
+     "valor": 0.986,
+     "ic": [
+      0.97,
+      0.996
+     ]
+    },
+    "linear": {
+     "valor": 0.988,
+     "ic": [
+      0.974,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6709,
+     "ic": [
+      0.6614,
+      0.6797
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.7587,
+     "ic": [
+      0.7505,
+      0.7668
+     ]
+    },
+    "g": {
+     "valor": 0.8842,
+     "ic": [
+      0.8777,
+      0.8908
+     ]
+    },
+    "corr": {
+     "valor": 0.82,
+     "ic": [
+      0.8138,
+      0.826
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "gemma camada 20": {
+    "camada_pythia": 25,
+    "giro": {
+     "valor": 0.984,
+     "ic": [
+      0.97,
+      0.998
+     ]
+    },
+    "linear": {
+     "valor": 0.988,
+     "ic": [
+      0.974,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.014
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.6929,
+     "ic": [
+      0.6798,
+      0.7057
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.7583,
+     "ic": [
+      0.7466,
+      0.7693
+     ]
+    },
+    "g": {
+     "valor": 0.9137,
+     "ic": [
+      0.9046,
+      0.9217
+     ]
+    },
+    "corr": {
+     "valor": 0.8354,
+     "ic": [
+      0.8284,
+      0.8423
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 6": {
+    "camada_pythia": 7,
+    "giro": {
+     "valor": 0.982,
+     "ic": [
+      0.966,
+      0.994
+     ]
+    },
+    "linear": {
+     "valor": 0.984,
+     "ic": [
+      0.968,
+      0.996
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5598,
+     "ic": [
+      0.5486,
+      0.5709
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6072,
+     "ic": [
+      0.5953,
+      0.6185
+     ]
+    },
+    "g": {
+     "valor": 0.9219,
+     "ic": [
+      0.9155,
+      0.9279
+     ]
+    },
+    "corr": {
+     "valor": 0.7489,
+     "ic": [
+      0.7413,
+      0.7565
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 14": {
+    "camada_pythia": 16,
+    "giro": {
+     "valor": 0.986,
+     "ic": [
+      0.972,
+      0.996
+     ]
+    },
+    "linear": {
+     "valor": 0.988,
+     "ic": [
+      0.974,
+      0.998
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.006,
+     "ic": [
+      0.0,
+      0.018
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5736,
+     "ic": [
+      0.5623,
+      0.584
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.6204,
+     "ic": [
+      0.609,
+      0.631
+     ]
+    },
+    "g": {
+     "valor": 0.9246,
+     "ic": [
+      0.9185,
+      0.9313
+     ]
+    },
+    "corr": {
+     "valor": 0.7585,
+     "ic": [
+      0.751,
+      0.7655
+     ]
+    },
+    "rotulo": "mesmo formato"
+   },
+   "qwen camada 22": {
+    "camada_pythia": 25,
+    "giro": {
+     "valor": 0.962,
+     "ic": [
+      0.94,
+      0.982
+     ]
+    },
+    "linear": {
+     "valor": 0.974,
+     "ic": [
+      0.954,
+      0.99
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "r2_giro": {
+     "valor": 0.5186,
+     "ic": [
+      0.5069,
+      0.5304
+     ]
+    },
+    "r2_linear": {
+     "valor": 0.5481,
+     "ic": [
+      0.5357,
+      0.5602
+     ]
+    },
+    "g": {
+     "valor": 0.9462,
+     "ic": [
+      0.937,
+      0.9542
+     ]
+    },
+    "corr": {
+     "valor": 0.7201,
+     "ic": [
+      0.712,
+      0.7283
+     ]
+    },
+    "rotulo": "mesmo formato"
+   }
+  }
+ },
+ "inclinacao_correlacao_giro": {
+  "gemma camada 6": {
+   "valor": 0.0641,
+   "ic": [
+    0.0602,
+    0.068
+   ]
+  },
+  "gemma camada 13": {
+   "valor": 0.1066,
+   "ic": [
+    0.0847,
+    0.1323
+   ]
+  },
+  "gemma camada 20": {
+   "valor": 0.0958,
+   "ic": [
+    0.0858,
+    0.1092
+   ]
+  },
+  "qwen camada 6": {
+   "valor": 0.0525,
+   "ic": [
+    0.0483,
+    0.0568
+   ]
+  },
+  "qwen camada 14": {
+   "valor": 0.0966,
+   "ic": [
+    0.0761,
+    0.1199
+   ]
+  },
+  "qwen camada 22": {
+   "valor": 0.0763,
+   "ic": [
+    0.0676,
+    0.0877
+   ]
+  }
+ },
+ "H12b": "cresce",
+ "piso": {
+  "gemma camada 6": {
+   "sem_treino": {
+    "giro": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "linear": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": -0.0725,
+     "ic": [
+      -0.0785,
+      -0.067
+     ]
+    },
+    "r2_linear": {
+     "valor": -0.0056,
+     "ic": [
+      -0.0077,
+      -0.0035
+     ]
+    },
+    "g": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "corr": {
+     "valor": -0.0099,
+     "ic": [
+      -0.0208,
+      -0.0002
+     ]
+    },
+    "rotulo": "sem relação"
+   },
+   "treinado_menos_sem_treino_correlacao": {
+    "valor": 0.7876,
+    "ic": [
+     0.7754,
+     0.8009
+    ]
+   }
+  },
+  "gemma camada 13": {
+   "sem_treino": {
+    "giro": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "linear": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": -0.0747,
+     "ic": [
+      -0.081,
+      -0.0686
+     ]
+    },
+    "r2_linear": {
+     "valor": -0.0069,
+     "ic": [
+      -0.0095,
+      -0.0041
+     ]
+    },
+    "g": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "corr": {
+     "valor": -0.0126,
+     "ic": [
+      -0.0239,
+      -0.0011
+     ]
+    },
+    "rotulo": "sem relação"
+   },
+   "treinado_menos_sem_treino_correlacao": {
+    "valor": 0.8278,
+    "ic": [
+     0.814,
+     0.8411
+    ]
+   }
+  },
+  "gemma camada 20": {
+   "sem_treino": {
+    "giro": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "linear": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "r2_giro": {
+     "valor": -0.1071,
+     "ic": [
+      -0.1156,
+      -0.0986
+     ]
+    },
+    "r2_linear": {
+     "valor": -0.0083,
+     "ic": [
+      -0.0114,
+      -0.0054
+     ]
+    },
+    "g": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "corr": {
+     "valor": -0.0089,
+     "ic": [
+      -0.0205,
+      0.0024
+     ]
+    },
+    "rotulo": "sem relação"
+   },
+   "treinado_menos_sem_treino_correlacao": {
+    "valor": 0.8461,
+    "ic": [
+     0.8322,
+     0.861
+    ]
+   }
+  },
+  "qwen camada 6": {
+   "sem_treino": {
+    "giro": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "linear": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.002,
+     "ic": [
+      0.0,
+      0.008
+     ]
+    },
+    "r2_giro": {
+     "valor": -0.0741,
+     "ic": [
+      -0.0801,
+      -0.068
+     ]
+    },
+    "r2_linear": {
+     "valor": -0.0058,
+     "ic": [
+      -0.0075,
+      -0.0042
+     ]
+    },
+    "g": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "corr": {
+     "valor": -0.0121,
+     "ic": [
+      -0.0232,
+      -0.0016
+     ]
+    },
+    "rotulo": "sem relação"
+   },
+   "treinado_menos_sem_treino_correlacao": {
+    "valor": 0.7523,
+    "ic": [
+     0.7374,
+     0.7664
+    ]
+   }
+  },
+  "qwen camada 14": {
+   "sem_treino": {
+    "giro": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "linear": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "r2_giro": {
+     "valor": -0.0743,
+     "ic": [
+      -0.0808,
+      -0.0684
+     ]
+    },
+    "r2_linear": {
+     "valor": -0.0064,
+     "ic": [
+      -0.0083,
+      -0.0046
+     ]
+    },
+    "g": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "corr": {
+     "valor": -0.015,
+     "ic": [
+      -0.0266,
+      -0.0043
+     ]
+    },
+    "rotulo": "sem relação"
+   },
+   "treinado_menos_sem_treino_correlacao": {
+    "valor": 0.7555,
+    "ic": [
+     0.7426,
+     0.7691
+    ]
+   }
+  },
+  "qwen camada 22": {
+   "sem_treino": {
+    "giro": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "linear": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "embaralhado": {
+     "valor": 0.004,
+     "ic": [
+      0.0,
+      0.012
+     ]
+    },
+    "r2_giro": {
+     "valor": -0.0788,
+     "ic": [
+      -0.085,
+      -0.0726
+     ]
+    },
+    "r2_linear": {
+     "valor": -0.0065,
+     "ic": [
+      -0.0084,
+      -0.0046
+     ]
+    },
+    "g": {
+     "valor": 0.0,
+     "ic": [
+      0.0,
+      0.0
+     ]
+    },
+    "corr": {
+     "valor": -0.0112,
+     "ic": [
+      -0.0213,
+      -0.0008
+     ]
+    },
+    "rotulo": "sem relação"
+   },
+   "treinado_menos_sem_treino_correlacao": {
+    "valor": 0.7477,
+    "ic": [
+     0.7347,
+     0.7608
+    ]
+   }
+  }
+ },
+ "H12a": "a régua tem piso",
+ "H12c": true,
+ "exploratorio": {
+  "trajetoria_1b": {
+   "pythia-1b-step0": {
+    "gemma camada 6": {
+     "giro": 0.0,
+     "corr": -0.0099,
+     "r2_giro": -0.0725,
+     "g": 0.0
+    },
+    "gemma camada 13": {
+     "giro": 0.002,
+     "corr": -0.0126,
+     "r2_giro": -0.0747,
+     "g": 0.0
+    },
+    "gemma camada 20": {
+     "giro": 0.004,
+     "corr": -0.0089,
+     "r2_giro": -0.1071,
+     "g": 0.0
+    },
+    "qwen camada 6": {
+     "giro": 0.002,
+     "corr": -0.0121,
+     "r2_giro": -0.0741,
+     "g": 0.0
+    },
+    "qwen camada 14": {
+     "giro": 0.0,
+     "corr": -0.015,
+     "r2_giro": -0.0743,
+     "g": 0.0
+    },
+    "qwen camada 22": {
+     "giro": 0.0,
+     "corr": -0.0112,
+     "r2_giro": -0.0788,
+     "g": 0.0
+    }
+   },
+   "pythia-1b-step1000": {
+    "gemma camada 6": {
+     "giro": 0.942,
+     "corr": 0.6159,
+     "r2_giro": 0.3619,
+     "g": 0.7434
+    },
+    "gemma camada 13": {
+     "giro": 0.936,
+     "corr": 0.6535,
+     "r2_giro": 0.4151,
+     "g": 0.754
+    },
+    "gemma camada 20": {
+     "giro": 0.904,
+     "corr": 0.6446,
+     "r2_giro": 0.3686,
+     "g": 0.7115
+    },
+    "qwen camada 6": {
+     "giro": 0.892,
+     "corr": 0.5743,
+     "r2_giro": 0.3114,
+     "g": 0.7827
+    },
+    "qwen camada 14": {
+     "giro": 0.9,
+     "corr": 0.5883,
+     "r2_giro": 0.3351,
+     "g": 0.8174
+    },
+    "qwen camada 22": {
+     "giro": 0.85,
+     "corr": 0.5682,
+     "r2_giro": 0.3048,
+     "g": 0.7859
+    }
+   },
+   "pythia-1b-step8000": {
+    "gemma camada 6": {
+     "giro": 0.984,
+     "corr": 0.7293,
+     "r2_giro": 0.5318,
+     "g": 0.8646
+    },
+    "gemma camada 13": {
+     "giro": 0.982,
+     "corr": 0.7792,
+     "r2_giro": 0.607,
+     "g": 0.8596
+    },
+    "gemma camada 20": {
+     "giro": 0.984,
+     "corr": 0.7943,
+     "r2_giro": 0.6218,
+     "g": 0.8975
+    },
+    "qwen camada 6": {
+     "giro": 0.986,
+     "corr": 0.7061,
+     "r2_giro": 0.4986,
+     "g": 0.913
+    },
+    "qwen camada 14": {
+     "giro": 0.98,
+     "corr": 0.7147,
+     "r2_giro": 0.5105,
+     "g": 0.9304
+    },
+    "qwen camada 22": {
+     "giro": 0.956,
+     "corr": 0.6968,
+     "r2_giro": 0.4855,
+     "g": 0.9202
+    }
+   },
+   "pythia-1b-step32000": {
+    "gemma camada 6": {
+     "giro": 0.978,
+     "corr": 0.7557,
+     "r2_giro": 0.5699,
+     "g": 0.8692
+    },
+    "gemma camada 13": {
+     "giro": 0.986,
+     "corr": 0.801,
+     "r2_giro": 0.6406,
+     "g": 0.8823
+    },
+    "gemma camada 20": {
+     "giro": 0.984,
+     "corr": 0.8207,
+     "r2_giro": 0.6667,
+     "g": 0.9146
+    },
+    "qwen camada 6": {
+     "giro": 0.982,
+     "corr": 0.725,
+     "r2_giro": 0.5246,
+     "g": 0.9455
+    },
+    "qwen camada 14": {
+     "giro": 0.978,
+     "corr": 0.7306,
+     "r2_giro": 0.5327,
+     "g": 0.9519
+    },
+    "qwen camada 22": {
+     "giro": 0.968,
+     "corr": 0.7219,
+     "r2_giro": 0.5211,
+     "g": 0.9441
+    }
+   },
+   "pythia-1b": {
+    "gemma camada 6": {
+     "giro": 0.982,
+     "corr": 0.7777,
+     "r2_giro": 0.6018,
+     "g": 0.8904
+    },
+    "gemma camada 13": {
+     "giro": 0.99,
+     "corr": 0.8152,
+     "r2_giro": 0.6629,
+     "g": 0.8921
+    },
+    "gemma camada 20": {
+     "giro": 0.99,
+     "corr": 0.8371,
+     "r2_giro": 0.6948,
+     "g": 0.928
+    },
+    "qwen camada 6": {
+     "giro": 0.98,
+     "corr": 0.7401,
+     "r2_giro": 0.5457,
+     "g": 0.9112
+    },
+    "qwen camada 14": {
+     "giro": 0.978,
+     "corr": 0.7404,
+     "r2_giro": 0.5468,
+     "g": 0.9139
+    },
+    "qwen camada 22": {
+     "giro": 0.968,
+     "corr": 0.7365,
+     "r2_giro": 0.5423,
+     "g": 0.9524
+    }
+   }
+  },
+  "pythia-2.8b_qwen_por_camada": [
+   {
+    "pythia": 0,
+    "qwen": 0,
+    "giro": 0.96,
+    "corr": 0.6621,
+    "r2_giro": 0.429,
+    "g": 0.8674
+   },
+   {
+    "pythia": 1,
+    "qwen": 1,
+    "giro": 0.988,
+    "corr": 0.7463,
+    "r2_giro": 0.5518,
+    "g": 0.8965
+   },
+   {
+    "pythia": 2,
+    "qwen": 2,
+    "giro": 0.986,
+    "corr": 0.7484,
+    "r2_giro": 0.5533,
+    "g": 0.8937
+   },
+   {
+    "pythia": 3,
+    "qwen": 3,
+    "giro": 0.988,
+    "corr": 0.7498,
+    "r2_giro": 0.5611,
+    "g": 0.9555
+   },
+   {
+    "pythia": 4,
+    "qwen": 4,
+    "giro": 0.984,
+    "corr": 0.767,
+    "r2_giro": 0.5869,
+    "g": 0.9216
+   },
+   {
+    "pythia": 5,
+    "qwen": 4,
+    "giro": 0.982,
+    "corr": 0.7703,
+    "r2_giro": 0.5928,
+    "g": 0.9222
+   },
+   {
+    "pythia": 6,
+    "qwen": 5,
+    "giro": 0.982,
+    "corr": 0.7671,
+    "r2_giro": 0.5879,
+    "g": 0.9263
+   },
+   {
+    "pythia": 7,
+    "qwen": 6,
+    "giro": 0.982,
+    "corr": 0.7489,
+    "r2_giro": 0.5598,
+    "g": 0.9219
+   },
+   {
+    "pythia": 8,
+    "qwen": 7,
+    "giro": 0.982,
+    "corr": 0.7543,
+    "r2_giro": 0.5676,
+    "g": 0.9245
+   },
+   {
+    "pythia": 9,
+    "qwen": 8,
+    "giro": 0.982,
+    "corr": 0.7551,
+    "r2_giro": 0.5688,
+    "g": 0.9281
+   },
+   {
+    "pythia": 10,
+    "qwen": 9,
+    "giro": 0.978,
+    "corr": 0.7672,
+    "r2_giro": 0.5876,
+    "g": 0.9342
+   },
+   {
+    "pythia": 11,
+    "qwen": 10,
+    "giro": 0.982,
+    "corr": 0.7629,
+    "r2_giro": 0.5812,
+    "g": 0.9278
+   },
+   {
+    "pythia": 12,
+    "qwen": 10,
+    "giro": 0.98,
+    "corr": 0.7718,
+    "r2_giro": 0.595,
+    "g": 0.9342
+   },
+   {
+    "pythia": 13,
+    "qwen": 11,
+    "giro": 0.986,
+    "corr": 0.7765,
+    "r2_giro": 0.6022,
+    "g": 0.938
+   },
+   {
+    "pythia": 14,
+    "qwen": 12,
+    "giro": 0.984,
+    "corr": 0.7683,
+    "r2_giro": 0.5892,
+    "g": 0.929
+   },
+   {
+    "pythia": 15,
+    "qwen": 13,
+    "giro": 0.984,
+    "corr": 0.7688,
+    "r2_giro": 0.5895,
+    "g": 0.9305
+   },
+   {
+    "pythia": 16,
+    "qwen": 14,
+    "giro": 0.986,
+    "corr": 0.7585,
+    "r2_giro": 0.5736,
+    "g": 0.9246
+   },
+   {
+    "pythia": 17,
+    "qwen": 15,
+    "giro": 0.982,
+    "corr": 0.7559,
+    "r2_giro": 0.5697,
+    "g": 0.9204
+   },
+   {
+    "pythia": 18,
+    "qwen": 16,
+    "giro": 0.98,
+    "corr": 0.75,
+    "r2_giro": 0.5606,
+    "g": 0.9088
+   },
+   {
+    "pythia": 19,
+    "qwen": 17,
+    "giro": 0.98,
+    "corr": 0.7507,
+    "r2_giro": 0.5616,
+    "g": 0.9091
+   },
+   {
+    "pythia": 20,
+    "qwen": 18,
+    "giro": 0.984,
+    "corr": 0.7579,
+    "r2_giro": 0.5718,
+    "g": 0.9058
+   },
+   {
+    "pythia": 21,
+    "qwen": 18,
+    "giro": 0.978,
+    "corr": 0.7525,
+    "r2_giro": 0.5639,
+    "g": 0.9017
+   },
+   {
+    "pythia": 22,
+    "qwen": 19,
+    "giro": 0.976,
+    "corr": 0.7608,
+    "r2_giro": 0.5761,
+    "g": 0.8993
+   },
+   {
+    "pythia": 23,
+    "qwen": 20,
+    "giro": 0.964,
+    "corr": 0.7191,
+    "r2_giro": 0.5166,
+    "g": 0.9462
+   },
+   {
+    "pythia": 24,
+    "qwen": 21,
+    "giro": 0.962,
+    "corr": 0.7222,
+    "r2_giro": 0.5212,
+    "g": 0.9457
+   },
+   {
+    "pythia": 25,
+    "qwen": 22,
+    "giro": 0.962,
+    "corr": 0.7201,
+    "r2_giro": 0.5186,
+    "g": 0.9462
+   },
+   {
+    "pythia": 26,
+    "qwen": 23,
+    "giro": 0.968,
+    "corr": 0.7394,
+    "r2_giro": 0.5465,
+    "g": 0.9064
+   },
+   {
+    "pythia": 27,
+    "qwen": 24,
+    "giro": 0.968,
+    "corr": 0.7583,
+    "r2_giro": 0.5743,
+    "g": 0.9122
+   },
+   {
+    "pythia": 28,
+    "qwen": 24,
+    "giro": 0.972,
+    "corr": 0.7518,
+    "r2_giro": 0.5641,
+    "g": 0.9039
+   },
+   {
+    "pythia": 29,
+    "qwen": 25,
+    "giro": 0.972,
+    "corr": 0.7696,
+    "r2_giro": 0.5908,
+    "g": 0.9019
+   },
+   {
+    "pythia": 30,
+    "qwen": 26,
+    "giro": 0.982,
+    "corr": 0.7979,
+    "r2_giro": 0.6348,
+    "g": 0.9068
+   },
+   {
+    "pythia": 31,
+    "qwen": 27,
+    "giro": 0.978,
+    "corr": 0.8135,
+    "r2_giro": 0.6593,
+    "g": 0.9154
+   },
+   {
+    "pythia": 32,
+    "qwen": 28,
+    "giro": 0.972,
+    "corr": 0.8658,
+    "r2_giro": 0.7494,
+    "g": 0.9262
+   }
+  ],
+  "pythia-1.4b_2.8b_por_camada": [
+   {
+    "1.4b": 0,
+    "2.8b": 0,
+    "giro": 0.992,
+    "corr": 0.809,
+    "r2_giro": 0.6538,
+    "g": 0.9371
+   },
+   {
+    "1.4b": 1,
+    "2.8b": 1,
+    "giro": 0.994,
+    "corr": 0.8479,
+    "r2_giro": 0.7186,
+    "g": 0.9494
+   },
+   {
+    "1.4b": 2,
+    "2.8b": 3,
+    "giro": 0.992,
+    "corr": 0.8482,
+    "r2_giro": 0.7193,
+    "g": 0.9389
+   },
+   {
+    "1.4b": 3,
+    "2.8b": 4,
+    "giro": 0.994,
+    "corr": 0.8588,
+    "r2_giro": 0.7374,
+    "g": 0.9496
+   },
+   {
+    "1.4b": 4,
+    "2.8b": 5,
+    "giro": 0.994,
+    "corr": 0.8641,
+    "r2_giro": 0.7464,
+    "g": 0.9517
+   },
+   {
+    "1.4b": 5,
+    "2.8b": 7,
+    "giro": 0.992,
+    "corr": 0.8671,
+    "r2_giro": 0.7516,
+    "g": 0.9496
+   },
+   {
+    "1.4b": 6,
+    "2.8b": 8,
+    "giro": 0.99,
+    "corr": 0.8718,
+    "r2_giro": 0.7595,
+    "g": 0.9498
+   },
+   {
+    "1.4b": 7,
+    "2.8b": 9,
+    "giro": 0.99,
+    "corr": 0.8768,
+    "r2_giro": 0.7682,
+    "g": 0.955
+   },
+   {
+    "1.4b": 8,
+    "2.8b": 11,
+    "giro": 0.996,
+    "corr": 0.887,
+    "r2_giro": 0.7867,
+    "g": 0.9593
+   },
+   {
+    "1.4b": 9,
+    "2.8b": 12,
+    "giro": 0.992,
+    "corr": 0.886,
+    "r2_giro": 0.7848,
+    "g": 0.9638
+   },
+   {
+    "1.4b": 10,
+    "2.8b": 13,
+    "giro": 0.992,
+    "corr": 0.8872,
+    "r2_giro": 0.7867,
+    "g": 0.9632
+   },
+   {
+    "1.4b": 11,
+    "2.8b": 15,
+    "giro": 0.992,
+    "corr": 0.8888,
+    "r2_giro": 0.7887,
+    "g": 0.968
+   },
+   {
+    "1.4b": 12,
+    "2.8b": 16,
+    "giro": 0.992,
+    "corr": 0.8869,
+    "r2_giro": 0.784,
+    "g": 0.9654
+   },
+   {
+    "1.4b": 13,
+    "2.8b": 17,
+    "giro": 0.992,
+    "corr": 0.8905,
+    "r2_giro": 0.7908,
+    "g": 0.9647
+   },
+   {
+    "1.4b": 14,
+    "2.8b": 19,
+    "giro": 0.992,
+    "corr": 0.8879,
+    "r2_giro": 0.786,
+    "g": 0.9583
+   },
+   {
+    "1.4b": 15,
+    "2.8b": 20,
+    "giro": 0.996,
+    "corr": 0.8949,
+    "r2_giro": 0.7985,
+    "g": 0.966
+   },
+   {
+    "1.4b": 16,
+    "2.8b": 21,
+    "giro": 0.996,
+    "corr": 0.8963,
+    "r2_giro": 0.8018,
+    "g": 0.9644
+   },
+   {
+    "1.4b": 17,
+    "2.8b": 23,
+    "giro": 0.992,
+    "corr": 0.9015,
+    "r2_giro": 0.8116,
+    "g": 0.9668
+   },
+   {
+    "1.4b": 18,
+    "2.8b": 24,
+    "giro": 0.992,
+    "corr": 0.9055,
+    "r2_giro": 0.8192,
+    "g": 0.9693
+   },
+   {
+    "1.4b": 19,
+    "2.8b": 25,
+    "giro": 0.992,
+    "corr": 0.909,
+    "r2_giro": 0.8257,
+    "g": 0.9719
+   },
+   {
+    "1.4b": 20,
+    "2.8b": 27,
+    "giro": 0.992,
+    "corr": 0.909,
+    "r2_giro": 0.8258,
+    "g": 0.9674
+   },
+   {
+    "1.4b": 21,
+    "2.8b": 28,
+    "giro": 0.992,
+    "corr": 0.9124,
+    "r2_giro": 0.8321,
+    "g": 0.9706
+   },
+   {
+    "1.4b": 22,
+    "2.8b": 29,
+    "giro": 0.99,
+    "corr": 0.9137,
+    "r2_giro": 0.8344,
+    "g": 0.9706
+   },
+   {
+    "1.4b": 23,
+    "2.8b": 31,
+    "giro": 0.99,
+    "corr": 0.917,
+    "r2_giro": 0.8409,
+    "g": 0.9644
+   },
+   {
+    "1.4b": 24,
+    "2.8b": 32,
+    "giro": 0.996,
+    "corr": 0.922,
+    "r2_giro": 0.8499,
+    "g": 0.9737
+   }
+  ],
+  "rsa_meio_qwen": {
+   "pythia-70m": {
+    "rho": 0.5831,
+    "nulo_99": 0.006
+   },
+   "pythia-160m": {
+    "rho": 0.7012,
+    "nulo_99": 0.0074
+   },
+   "pythia-410m": {
+    "rho": 0.7681,
+    "nulo_99": 0.0085
+   },
+   "pythia-1b": {
+    "rho": 0.7577,
+    "nulo_99": 0.0073
+   },
+   "pythia-1.4b": {
+    "rho": 0.7726,
+    "nulo_99": 0.0075
+   },
+   "pythia-2.8b": {
+    "rho": 0.7783,
+    "nulo_99": 0.0069
+   }
+  }
+ }
+}

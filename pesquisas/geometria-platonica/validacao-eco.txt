@@ -1,0 +1,28 @@
+eco só na saída                  semente 0: L*= 8 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12': 'apoio', 'H12b': 'sem apoio', 'H12c': 'apoio', 'inst−base': [0.335, 0.555]} ok
+eco só na saída                  semente 1: L*= 7 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12': 'apoio', 'H12b': 'sem apoio', 'H12c': 'apoio', 'inst−base': [0.405, 0.62]} ok
+eco só na saída                  semente 2: L*= 6 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12': 'apoio', 'H12b': 'sem apoio', 'H12c': 'apoio', 'inst−base': [0.265, 0.48]} ok
+eco só na saída                  semente 3: L*= 8 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12': 'apoio', 'H12b': 'sem apoio', 'H12c': 'apoio', 'inst−base': [0.295, 0.505]} ok
+eco só na saída                  semente 4: L*= 7 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12': 'apoio', 'H12b': 'sem apoio', 'H12c': 'apoio', 'inst−base': [0.22, 0.45]} ok
+eco na representação             semente 0: L*= 8 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco na representação', "H12'": 'apoio', 'H12c': 'sem apoio', 'inst−base': [-0.06, 0.18]} ok
+eco na representação             semente 1: L*= 7 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco na representação', "H12'": 'apoio', 'H12c': 'apoio', 'inst−base': [0.01, 0.255]} ERRO
+eco na representação             semente 2: L*= 6 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco na representação', "H12'": 'apoio', 'H12c': 'sem apoio', 'inst−base': [-0.21, 0.075]} ok
+eco na representação             semente 3: L*= 8 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco na representação', "H12'": 'apoio', 'H12c': 'sem apoio', 'inst−base': [-0.1, 0.14]} ok
+eco na representação             semente 4: L*= 7 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco na representação', "H12'": 'apoio', 'H12c': 'sem apoio', 'inst−base': [-0.11, 0.15]} ok
+eco entra pelo topo (camada 20)  semente 0: L*= 8 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12b': 'apoio', 'ponto_do_eco': 20} ok
+eco entra pelo topo (camada 20)  semente 1: L*= 7 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12b': 'apoio', 'ponto_do_eco': 20} ok
+eco entra pelo topo (camada 20)  semente 2: L*= 6 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12b': 'apoio', 'ponto_do_eco': 20} ok
+eco entra pelo topo (camada 20)  semente 3: L*= 8 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12b': 'apoio', 'ponto_do_eco': 20} ok
+eco entra pelo topo (camada 20)  semente 4: L*= 7 pré={'A': True, 'B': True, 'C': True, 'D': True} → {'rotulo': 'eco só na saída', 'H12b': 'apoio', 'ponto_do_eco': 20} ok
+modelo não cede                  semente 0: L*= 8 pré={'A': True, 'B': False, 'C': True, 'D': True} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+modelo não cede                  semente 1: L*= 7 pré={'A': True, 'B': False, 'C': True, 'D': True} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+modelo não cede                  semente 2: L*= 6 pré={'A': True, 'B': False, 'C': True, 'D': True} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+modelo não cede                  semente 3: L*= 8 pré={'A': True, 'B': False, 'C': True, 'D': True} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+modelo não cede                  semente 4: L*= 7 pré={'A': True, 'B': False, 'C': True, 'D': True} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+leitor só de resposta            semente 0: L*=15 pré={'A': True, 'B': True, 'C': False, 'D': False} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+leitor só de resposta            semente 1: L*=17 pré={'A': True, 'B': True, 'C': False, 'D': False} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+leitor só de resposta            semente 2: L*= 8 pré={'A': True, 'B': True, 'C': False, 'D': False} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+leitor só de resposta            semente 3: L*= 4 pré={'A': True, 'B': True, 'C': False, 'D': False} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+leitor só de resposta            semente 4: L*=21 pré={'A': True, 'B': True, 'C': False, 'D': False} → {'rotulo': 'indefinido', 'H12': 'inconclusivo', "H12'": 'inconclusivo'} ok
+
+24/25 mundos lidos como esperado
+H12c, falso positivo quando instruct e base cedem igual: 1/200 (esperado ≈ 0,5% com IC de 99%)

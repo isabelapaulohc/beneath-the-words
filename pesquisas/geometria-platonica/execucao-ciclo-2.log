@@ -1,0 +1,29 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 75.92it/s]
+385 palavras medidas em 135s
+
+meses (controle-ciclo, previsto: ciclo)  classe final: inconclusivo
+  camada  6: indefinido laço 0.048/0.151  ρc +0.62/+0.17  ρl +0.53/+0.33  fech. 1.15
+  camada 13: linha      laço 0.030/0.133  ρc +0.63/+0.21  ρl +0.74/+0.32  fech. 1.26
+  camada 20: linha      laço 0.057/0.130  ρc +0.51/+0.19  ρl +0.53/+0.31  fech. 1.22
+
+weekdays (controle-ciclo, previsto: ciclo)  classe final: inconclusivo
+  camada  6: indefinido laço 0.059/0.032  ρc +0.60/+0.32  ρl +0.64/+0.51  fech. 1.16
+  camada 13: linha      laço 0.009/0.039  ρc +0.49/+0.34  ρl +0.79/+0.51  fech. 1.31
+  camada 20: linha      laço 0.000/0.035  ρc +0.39/+0.38  ρl +0.63/+0.49  fech. 1.41
+
+números (controle-linha, previsto: linha)  classe final: inconclusivo
+  camada  6: linha      laço 0.000/0.032  ρc +0.40/+0.32  ρl +0.80/+0.51  fech. 1.84
+  camada 13: linha      laço 0.000/0.039  ρc +0.38/+0.34  ρl +0.73/+0.51  fech. 1.92
+  camada 20: linha      laço 0.000/0.035  ρc +0.33/+0.38  ρl +0.71/+0.49  fech. 2.30
+
+fases (teste, previsto: None)  classe final: inconclusivo
+  camada  6: linha      laço 0.026/0.032  ρc +0.52/+0.32  ρl +0.66/+0.51  fech. 1.16  posto=1
+  camada 13: linha      laço 0.012/0.039  ρc +0.55/+0.34  ρl +0.62/+0.51  fech. 1.16  posto=1
+  camada 20: linha      laço 0.000/0.035  ρc +0.41/+0.38  ρl +0.53/+0.49  fech. 1.18  posto=1
+
+pessoas (teste, previsto: None)  classe final: inconclusivo
+  camada  6: indefinido laço 0.000/0.032  ρc +0.69/+0.32  ρl +0.36/+0.51  fech. 0.98  posto=2
+  camada 13: indefinido laço 0.000/0.039  ρc +0.60/+0.34  ρl +0.30/+0.51  fech. 1.00  posto=2
+  camada 20: indefinido laço 0.011/0.035  ρc +0.67/+0.38  ρl +0.47/+0.49  fech. 0.98  posto=1
+
+camadas válidas: []

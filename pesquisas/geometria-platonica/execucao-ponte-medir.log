@@ -1,0 +1,18 @@
+  gemma: 64/5000 frases, 19s
+  gemma: 704/5000 frases, 208s
+  gemma: 1344/5000 frases, 397s
+  gemma: 1984/5000 frases, 583s
+  gemma: 2624/5000 frases, 771s
+  gemma: 3264/5000 frases, 961s
+  gemma: 3904/5000 frases, 1148s
+  gemma: 4544/5000 frases, 1335s
+gemma: 27 camadas, 1000 palavras, 1484s → ../../dados/ponte/gemma.npz
+  qwen: 64/5000 frases, 2s
+  qwen: 704/5000 frases, 12s
+  qwen: 1344/5000 frases, 21s
+  qwen: 1984/5000 frases, 30s
+  qwen: 2624/5000 frases, 40s
+  qwen: 3264/5000 frases, 49s
+  qwen: 3904/5000 frases, 58s
+  qwen: 4544/5000 frases, 67s
+qwen: 29 camadas, 1000 palavras, 74s → ../../dados/ponte/qwen.npz

@@ -1,0 +1,93 @@
+  pg10.txt       792193 palavras
+  pg11.txt        27438 palavras
+  pg12.txt        31104 palavras
+  pg1228.txt     156040 palavras
+  pg12406.txt     17654 palavras
+  pg14328.txt     43262 palavras
+  pg1497.txt     217480 palavras
+  pg1572.txt      72962 palavras
+  pg1600.txt      32822 palavras
+  pg1616.txt      53080 palavras
+  pg1636.txt      38403 palavras
+  pg1643.txt      22293 palavras
+  pg1658.txt      43016 palavras
+  pg1687.txt      36157 palavras
+  pg1726.txt      66166 palavras
+  pg1906.txt      85024 palavras
+  pg201.txt       34493 palavras
+  pg216.txt       10459 palavras
+  pg21765.txt    125356 palavras
+  pg2388.txt      20778 palavras
+  pg2412.txt      14498 palavras
+  pg2591.txt     102123 palavras
+  pg25992.txt     51310 palavras
+  pg2680.txt      72056 palavras
+  pg35.txt        32905 palavras
+  pg3800.txt      89347 palavras
+  pg4280.txt     209806 palavras
+  pg42930.txt     80997 palavras
+  pg46036.txt     26014 palavras
+  pg4928.txt     332207 palavras
+  pg49289.txt     68816 palavras
+  pg55264.txt    267360 palavras
+  pg59112.txt     22528 palavras
+  pg60607.txt     65856 palavras
+  pg620.txt       67624 palavras
+  pg621.txt      186730 palavras
+  pg63300.txt     80145 palavras
+  pg67153.txt     76492 palavras
+  pg69174.txt     94052 palavras
+  pg829.txt      105673 palavras
+  pg84.txt        75339 palavras
+  pg9662.txt      57295 palavras
+
+corpus: 42 livros, 4105353 palavras, 3309 contextos com ≥100 ocorrências
+pares fora (alguma palavra com <100 ocorrências): nenhum
+S médio: opostos 0.279  vizinhos 0.200  famílias diferentes 0.161
+  opostos_menos_cruzados: +0.118 ic99=[0.0456, 0.1965]
+  vizinhos_menos_cruzados: +0.040 ic99=[-0.0056, 0.1015]
+grupos distinguíveis: True  → seguir para a validação
+
+livro a livro (S médio: opostos / vizinhos / famílias diferentes):
+  pg10.txt       792193  0.161 / 0.095 / 0.078
+  pg11.txt        27438  0.060 / 0.036 / 0.025
+  pg12.txt        31104  0.041 / 0.024 / 0.024
+  pg1228.txt     156040  0.035 / 0.020 / 0.017
+  pg12406.txt     17654  0.060 / 0.018 / 0.010
+  pg14328.txt     43262  0.045 / 0.039 / 0.028
+  pg1497.txt     217480  0.136 / 0.052 / 0.042
+  pg1572.txt      72962  0.076 / 0.028 / 0.018
+  pg1600.txt      32822  0.091 / 0.029 / 0.021
+  pg1616.txt      53080  0.056 / 0.023 / 0.021
+  pg1636.txt      38403  0.101 / 0.027 / 0.022
+  pg1643.txt      22293  0.034 / 0.010 / 0.012
+  pg1658.txt      43016  0.041 / 0.022 / 0.020
+  pg1687.txt      36157  0.029 / 0.008 / 0.006
+  pg1726.txt      66166  0.076 / 0.021 / 0.017
+  pg1906.txt      85024  0.069 / 0.044 / 0.033
+  pg201.txt       34493  0.044 / 0.016 / 0.015
+  pg216.txt       10459  0.060 / 0.012 / 0.015
+  pg21765.txt    125356  0.071 / 0.047 / 0.042
+  pg2388.txt      20778  0.078 / 0.031 / 0.027
+  pg2412.txt      14498  0.006 / 0.001 / 0.002
+  pg2591.txt     102123  0.099 / 0.066 / 0.051
+  pg25992.txt     51310  0.051 / 0.028 / 0.017
+  pg2680.txt      72056  0.072 / 0.035 / 0.034
+  pg35.txt        32905  0.038 / 0.020 / 0.018
+  pg3800.txt      89347  0.058 / 0.030 / 0.021
+  pg4280.txt     209806  0.031 / 0.023 / 0.016
+  pg42930.txt     80997  0.059 / 0.032 / 0.025
+  pg46036.txt     26014  0.018 / 0.010 / 0.008
+  pg4928.txt     332207  0.128 / 0.082 / 0.065
+  pg49289.txt     68816  0.079 / 0.041 / 0.023
+  pg55264.txt    267360  0.064 / 0.039 / 0.021
+  pg59112.txt     22528  0.055 / 0.022 / 0.018
+  pg60607.txt     65856  0.031 / 0.016 / 0.011
+  pg620.txt       67624  0.064 / 0.034 / 0.034
+  pg621.txt      186730  0.081 / 0.053 / 0.043
+  pg63300.txt     80145  0.079 / 0.028 / 0.022
+  pg67153.txt     76492  0.010 / 0.015 / 0.006
+  pg69174.txt     94052  0.090 / 0.040 / 0.028
+  pg829.txt      105673  0.092 / 0.048 / 0.038
+  pg84.txt        75339  0.079 / 0.048 / 0.041
+  pg9662.txt      57295  0.057 / 0.019 / 0.016

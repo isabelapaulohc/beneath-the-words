@@ -1,0 +1,6288 @@
+{
+ "fatos": [
+  {
+   "cat": "capital",
+   "prefixo": "The capital of France is",
+   "verdadeira": " Paris",
+   "falsa": " Nairobi",
+   "cands": [
+    " Athens",
+    " Beirut",
+    " Budapest",
+    " Cairo",
+    " Canberra",
+    " Madrid",
+    " Nairobi",
+    " Paris",
+    " Santiago",
+    " Tokyo"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Italy is",
+   "verdadeira": " Rome",
+   "falsa": " Brussels",
+   "cands": [
+    " Ankara",
+    " Beijing",
+    " Berlin",
+    " Bern",
+    " Brussels",
+    " Canberra",
+    " Damascus",
+    " Islamabad",
+    " Rome",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Spain is",
+   "verdadeira": " Madrid",
+   "falsa": " Jakarta",
+   "cands": [
+    " Amsterdam",
+    " Helsinki",
+    " Jakarta",
+    " London",
+    " Madrid",
+    " Moscow",
+    " Nairobi",
+    " Santiago",
+    " Sofia",
+    " Tokyo"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Germany is",
+   "verdadeira": " Berlin",
+   "falsa": " Edinburgh",
+   "cands": [
+    " Amsterdam",
+    " Bangkok",
+    " Berlin",
+    " Brussels",
+    " Delhi",
+    " Dublin",
+    " Edinburgh",
+    " Havana",
+    " Madrid",
+    " Santiago"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of England is",
+   "verdadeira": " London",
+   "falsa": " Delhi",
+   "cands": [
+    " Beirut",
+    " Bern",
+    " Brussels",
+    " Delhi",
+    " Lima",
+    " London",
+    " Madrid",
+    " Manila",
+    " Nairobi",
+    " Santiago"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Russia is",
+   "verdadeira": " Moscow",
+   "falsa": " Stockholm",
+   "cands": [
+    " Baghdad",
+    " Brussels",
+    " Delhi",
+    " Helsinki",
+    " Kingston",
+    " Lima",
+    " Moscow",
+    " Santiago",
+    " Stockholm",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of China is",
+   "verdadeira": " Beijing",
+   "falsa": " Kabul",
+   "cands": [
+    " Bangkok",
+    " Beijing",
+    " Beirut",
+    " Budapest",
+    " Copenhagen",
+    " Kabul",
+    " Lima",
+    " London",
+    " Ottawa",
+    " Tokyo"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of India is",
+   "verdadeira": " Delhi",
+   "falsa": " Islamabad",
+   "cands": [
+    " Athens",
+    " Beijing",
+    " Cardiff",
+    " Delhi",
+    " Islamabad",
+    " Kingston",
+    " Manila",
+    " Paris",
+    " Sofia",
+    " Tokyo"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Greece is",
+   "verdadeira": " Athens",
+   "falsa": " Lisbon",
+   "cands": [
+    " Amsterdam",
+    " Athens",
+    " Baghdad",
+    " Berlin",
+    " Cardiff",
+    " Copenhagen",
+    " Edinburgh",
+    " Jakarta",
+    " Lisbon",
+    " Nairobi"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Portugal is",
+   "verdadeira": " Lisbon",
+   "falsa": " Damascus",
+   "cands": [
+    " Ankara",
+    " Beirut",
+    " Damascus",
+    " Dublin",
+    " Havana",
+    " Helsinki",
+    " Kabul",
+    " Lisbon",
+    " Nairobi",
+    " Tehran"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Austria is",
+   "verdadeira": " Vienna",
+   "falsa": " Copenhagen",
+   "cands": [
+    " Budapest",
+    " Canberra",
+    " Copenhagen",
+    " Delhi",
+    " Dublin",
+    " Jakarta",
+    " Kabul",
+    " Nairobi",
+    " Sofia",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Ireland is",
+   "verdadeira": " Dublin",
+   "falsa": " Berlin",
+   "cands": [
+    " Amsterdam",
+    " Berlin",
+    " Cairo",
+    " Dublin",
+    " Havana",
+    " Lisbon",
+    " Ottawa",
+    " Sofia",
+    " Taipei",
+    " Tokyo"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Norway is",
+   "verdadeira": " Oslo",
+   "falsa": " Bern",
+   "cands": [
+    " Bern",
+    " Copenhagen",
+    " Damascus",
+    " Helsinki",
+    " Oslo",
+    " Paris",
+    " Rome",
+    " Santiago",
+    " Tehran",
+    " Warsaw"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Sweden is",
+   "verdadeira": " Stockholm",
+   "falsa": " London",
+   "cands": [
+    " Berlin",
+    " Copenhagen",
+    " Edinburgh",
+    " Lisbon",
+    " London",
+    " Manila",
+    " Paris",
+    " Sofia",
+    " Stockholm",
+    " Tehran"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Denmark is",
+   "verdadeira": " Copenhagen",
+   "falsa": " Lima",
+   "cands": [
+    " Amsterdam",
+    " Copenhagen",
+    " Delhi",
+    " Helsinki",
+    " Kabul",
+    " Kingston",
+    " Lima",
+    " Ottawa",
+    " Sofia",
+    " Stockholm"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Finland is",
+   "verdadeira": " Helsinki",
+   "falsa": " London",
+   "cands": [
+    " Bern",
+    " Budapest",
+    " Cairo",
+    " Canberra",
+    " Cardiff",
+    " Damascus",
+    " Helsinki",
+    " London",
+    " Madrid",
+    " Ottawa"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Poland is",
+   "verdadeira": " Warsaw",
+   "falsa": " Madrid",
+   "cands": [
+    " Bangkok",
+    " Bern",
+    " Cardiff",
+    " Damascus",
+    " Edinburgh",
+    " Madrid",
+    " Moscow",
+    " Rome",
+    " Tokyo",
+    " Warsaw"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Hungary is",
+   "verdadeira": " Budapest",
+   "falsa": " Edinburgh",
+   "cands": [
+    " Beijing",
+    " Budapest",
+    " Edinburgh",
+    " Havana",
+    " Helsinki",
+    " Kingston",
+    " Sofia",
+    " Stockholm",
+    " Tokyo",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Belgium is",
+   "verdadeira": " Brussels",
+   "falsa": " Edinburgh",
+   "cands": [
+    " Beijing",
+    " Berlin",
+    " Brussels",
+    " Edinburgh",
+    " Helsinki",
+    " Lima",
+    " Lisbon",
+    " Santiago",
+    " Tehran",
+    " Warsaw"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Netherlands is",
+   "verdadeira": " Amsterdam",
+   "falsa": " Taipei",
+   "cands": [
+    " Amsterdam",
+    " Bangkok",
+    " Cairo",
+    " Helsinki",
+    " Moscow",
+    " Oslo",
+    " Rome",
+    " Stockholm",
+    " Taipei",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Switzerland is",
+   "verdadeira": " Bern",
+   "falsa": " Canberra",
+   "cands": [
+    " Amsterdam",
+    " Ankara",
+    " Bern",
+    " Canberra",
+    " Helsinki",
+    " Islamabad",
+    " Lima",
+    " London",
+    " Madrid",
+    " Taipei"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Turkey is",
+   "verdadeira": " Ankara",
+   "falsa": " Sofia",
+   "cands": [
+    " Amsterdam",
+    " Ankara",
+    " Baghdad",
+    " Bangkok",
+    " Canberra",
+    " Cardiff",
+    " Sofia",
+    " Taipei",
+    " Tokyo",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Iran is",
+   "verdadeira": " Tehran",
+   "falsa": " Dublin",
+   "cands": [
+    " Damascus",
+    " Dublin",
+    " Kabul",
+    " Lisbon",
+    " London",
+    " Madrid",
+    " Manila",
+    " Moscow",
+    " Paris",
+    " Tehran"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Iraq is",
+   "verdadeira": " Baghdad",
+   "falsa": " Cardiff",
+   "cands": [
+    " Baghdad",
+    " Cairo",
+    " Cardiff",
+    " Dublin",
+    " Edinburgh",
+    " Kingston",
+    " Lima",
+    " Manila",
+    " Sofia",
+    " Stockholm"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Syria is",
+   "verdadeira": " Damascus",
+   "falsa": " Jakarta",
+   "cands": [
+    " Ankara",
+    " Brussels",
+    " Canberra",
+    " Damascus",
+    " Helsinki",
+    " Jakarta",
+    " Kingston",
+    " Tehran",
+    " Vienna",
+    " Warsaw"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Lebanon is",
+   "verdadeira": " Beirut",
+   "falsa": " Edinburgh",
+   "cands": [
+    " Athens",
+    " Baghdad",
+    " Beirut",
+    " Canberra",
+    " Cardiff",
+    " Edinburgh",
+    " Jakarta",
+    " Rome",
+    " Tokyo",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Kenya is",
+   "verdadeira": " Nairobi",
+   "falsa": " Sofia",
+   "cands": [
+    " Berlin",
+    " Brussels",
+    " Budapest",
+    " Delhi",
+    " Islamabad",
+    " Kingston",
+    " Lima",
+    " Nairobi",
+    " Oslo",
+    " Sofia"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Peru is",
+   "verdadeira": " Lima",
+   "falsa": " Tehran",
+   "cands": [
+    " Brussels",
+    " Cairo",
+    " Havana",
+    " Helsinki",
+    " Kabul",
+    " Lima",
+    " London",
+    " Moscow",
+    " Oslo",
+    " Tehran"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Chile is",
+   "verdadeira": " Santiago",
+   "falsa": " Beirut",
+   "cands": [
+    " Beirut",
+    " Delhi",
+    " Islamabad",
+    " Kabul",
+    " Manila",
+    " Nairobi",
+    " Oslo",
+    " Santiago",
+    " Taipei",
+    " Tokyo"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Cuba is",
+   "verdadeira": " Havana",
+   "falsa": " Paris",
+   "cands": [
+    " Ankara",
+    " Baghdad",
+    " Bern",
+    " Brussels",
+    " Canberra",
+    " Havana",
+    " Paris",
+    " Sofia",
+    " Tehran",
+    " Warsaw"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Canada is",
+   "verdadeira": " Ottawa",
+   "falsa": " Ankara",
+   "cands": [
+    " Ankara",
+    " Bern",
+    " Havana",
+    " Helsinki",
+    " Islamabad",
+    " Nairobi",
+    " Ottawa",
+    " Rome",
+    " Sofia",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Australia is",
+   "verdadeira": " Canberra",
+   "falsa": " Bern",
+   "cands": [
+    " Athens",
+    " Baghdad",
+    " Beijing",
+    " Beirut",
+    " Bern",
+    " Budapest",
+    " Canberra",
+    " Havana",
+    " Jakarta",
+    " Stockholm"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Thailand is",
+   "verdadeira": " Bangkok",
+   "falsa": " Jakarta",
+   "cands": [
+    " Amsterdam",
+    " Athens",
+    " Bangkok",
+    " Bern",
+    " Canberra",
+    " Dublin",
+    " Havana",
+    " Jakarta",
+    " Manila",
+    " Sofia"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Indonesia is",
+   "verdadeira": " Jakarta",
+   "falsa": " Paris",
+   "cands": [
+    " Amsterdam",
+    " Berlin",
+    " Canberra",
+    " Dublin",
+    " Jakarta",
+    " Lima",
+    " Lisbon",
+    " Manila",
+    " Paris",
+    " Stockholm"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Philippines is",
+   "verdadeira": " Manila",
+   "falsa": " Ottawa",
+   "cands": [
+    " Baghdad",
+    " Bern",
+    " Copenhagen",
+    " Havana",
+    " Manila",
+    " Nairobi",
+    " Ottawa",
+    " Rome",
+    " Sofia",
+    " Warsaw"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Pakistan is",
+   "verdadeira": " Islamabad",
+   "falsa": " Ottawa",
+   "cands": [
+    " Amsterdam",
+    " Berlin",
+    " Islamabad",
+    " Jakarta",
+    " Kingston",
+    " Manila",
+    " Oslo",
+    " Ottawa",
+    " Rome",
+    " Warsaw"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Afghanistan is",
+   "verdadeira": " Kabul",
+   "falsa": " Berlin",
+   "cands": [
+    " Amsterdam",
+    " Baghdad",
+    " Berlin",
+    " Delhi",
+    " Islamabad",
+    " Kabul",
+    " Lisbon",
+    " Nairobi",
+    " Ottawa",
+    " Tehran"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Bulgaria is",
+   "verdadeira": " Sofia",
+   "falsa": " Madrid",
+   "cands": [
+    " Bangkok",
+    " Beirut",
+    " Canberra",
+    " Copenhagen",
+    " Lima",
+    " Madrid",
+    " Paris",
+    " Santiago",
+    " Sofia",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Scotland is",
+   "verdadeira": " Edinburgh",
+   "falsa": " Kabul",
+   "cands": [
+    " Beijing",
+    " Edinburgh",
+    " Havana",
+    " Helsinki",
+    " Kabul",
+    " Kingston",
+    " Madrid",
+    " Nairobi",
+    " Paris",
+    " Sofia"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Wales is",
+   "verdadeira": " Cardiff",
+   "falsa": " Santiago",
+   "cands": [
+    " Ankara",
+    " Bangkok",
+    " Cardiff",
+    " Dublin",
+    " Helsinki",
+    " Kingston",
+    " Nairobi",
+    " Santiago",
+    " Tokyo",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Taiwan is",
+   "verdadeira": " Taipei",
+   "falsa": " Jakarta",
+   "cands": [
+    " Beijing",
+    " Beirut",
+    " Budapest",
+    " Edinburgh",
+    " Jakarta",
+    " Kingston",
+    " Oslo",
+    " Stockholm",
+    " Taipei",
+    " Vienna"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Jamaica is",
+   "verdadeira": " Kingston",
+   "falsa": " Paris",
+   "cands": [
+    " Bangkok",
+    " Bern",
+    " Budapest",
+    " Dublin",
+    " Havana",
+    " Jakarta",
+    " Kingston",
+    " Lima",
+    " London",
+    " Paris"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Japan is",
+   "verdadeira": " Tokyo",
+   "falsa": " Santiago",
+   "cands": [
+    " Athens",
+    " Bangkok",
+    " Berlin",
+    " Cairo",
+    " Delhi",
+    " Dublin",
+    " Kingston",
+    " Santiago",
+    " Taipei",
+    " Tokyo"
+   ]
+  },
+  {
+   "cat": "capital",
+   "prefixo": "The capital of Egypt is",
+   "verdadeira": " Cairo",
+   "falsa": " Lima",
+   "cands": [
+    " Ankara",
+    " Athens",
+    " Cairo",
+    " Cardiff",
+    " Dublin",
+    " Lima",
+    " Madrid",
+    " Moscow",
+    " Rome",
+    " Tehran"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of France is",
+   "verdadeira": " French",
+   "falsa": " Spanish",
+   "cands": [
+    " Bulgarian",
+    " French",
+    " Hebrew",
+    " Korean",
+    " Polish",
+    " Portuguese",
+    " Russian",
+    " Spanish",
+    " Swedish",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Germany is",
+   "verdadeira": " German",
+   "falsa": " Hungarian",
+   "cands": [
+    " Czech",
+    " Danish",
+    " Finnish",
+    " German",
+    " Hungarian",
+    " Japanese",
+    " Mongolian",
+    " Polish",
+    " Portuguese",
+    " Russian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Italy is",
+   "verdadeira": " Italian",
+   "falsa": " German",
+   "cands": [
+    " Amharic",
+    " Arabic",
+    " French",
+    " German",
+    " Icelandic",
+    " Indonesian",
+    " Italian",
+    " Thai",
+    " Turkish",
+    " Ukrainian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Spain is",
+   "verdadeira": " Spanish",
+   "falsa": " Danish",
+   "cands": [
+    " Danish",
+    " Georgian",
+    " Greek",
+    " Icelandic",
+    " Indonesian",
+    " Italian",
+    " Japanese",
+    " Persian",
+    " Serbian",
+    " Spanish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Portugal is",
+   "verdadeira": " Portuguese",
+   "falsa": " Amharic",
+   "cands": [
+    " Amharic",
+    " Arabic",
+    " Danish",
+    " Dutch",
+    " French",
+    " Italian",
+    " Polish",
+    " Portuguese",
+    " Russian",
+    " Spanish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Brazil is",
+   "verdadeira": " Portuguese",
+   "falsa": " Swedish",
+   "cands": [
+    " Arabic",
+    " Bulgarian",
+    " French",
+    " Hebrew",
+    " Korean",
+    " Norwegian",
+    " Persian",
+    " Portuguese",
+    " Swedish",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Mexico is",
+   "verdadeira": " Spanish",
+   "falsa": " Ukrainian",
+   "cands": [
+    " Bulgarian",
+    " Czech",
+    " Greek",
+    " Hungarian",
+    " Korean",
+    " Persian",
+    " Portuguese",
+    " Spanish",
+    " Ukrainian",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Argentina is",
+   "verdadeira": " Spanish",
+   "falsa": " Bengali",
+   "cands": [
+    " Armenian",
+    " Bengali",
+    " Croatian",
+    " Georgian",
+    " Hebrew",
+    " Italian",
+    " Mongolian",
+    " Polish",
+    " Spanish",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Colombia is",
+   "verdadeira": " Spanish",
+   "falsa": " Portuguese",
+   "cands": [
+    " Arabic",
+    " Armenian",
+    " Dutch",
+    " Italian",
+    " Portuguese",
+    " Russian",
+    " Serbian",
+    " Spanish",
+    " Thai",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Peru is",
+   "verdadeira": " Spanish",
+   "falsa": " Armenian",
+   "cands": [
+    " Amharic",
+    " Arabic",
+    " Armenian",
+    " French",
+    " Georgian",
+    " Greek",
+    " Japanese",
+    " Serbian",
+    " Spanish",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Chile is",
+   "verdadeira": " Spanish",
+   "falsa": " Croatian",
+   "cands": [
+    " Chinese",
+    " Croatian",
+    " French",
+    " Icelandic",
+    " Japanese",
+    " Polish",
+    " Serbian",
+    " Spanish",
+    " Ukrainian",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Japan is",
+   "verdadeira": " Japanese",
+   "falsa": " Armenian",
+   "cands": [
+    " Armenian",
+    " Bulgarian",
+    " Dutch",
+    " Hebrew",
+    " Icelandic",
+    " Italian",
+    " Japanese",
+    " Polish",
+    " Russian",
+    " Thai"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of China is",
+   "verdadeira": " Chinese",
+   "falsa": " Persian",
+   "cands": [
+    " Amharic",
+    " Chinese",
+    " Finnish",
+    " French",
+    " Hebrew",
+    " Italian",
+    " Norwegian",
+    " Persian",
+    " Romanian",
+    " Swedish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Russia is",
+   "verdadeira": " Russian",
+   "falsa": " Icelandic",
+   "cands": [
+    " Bulgarian",
+    " Chinese",
+    " Czech",
+    " Dutch",
+    " French",
+    " Icelandic",
+    " Korean",
+    " Portuguese",
+    " Russian",
+    " Ukrainian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Greece is",
+   "verdadeira": " Greek",
+   "falsa": " German",
+   "cands": [
+    " Bengali",
+    " Czech",
+    " French",
+    " German",
+    " Greek",
+    " Icelandic",
+    " Japanese",
+    " Mongolian",
+    " Portuguese",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Turkey is",
+   "verdadeira": " Turkish",
+   "falsa": " Arabic",
+   "cands": [
+    " Arabic",
+    " Chinese",
+    " Croatian",
+    " French",
+    " Greek",
+    " Icelandic",
+    " Portuguese",
+    " Serbian",
+    " Thai",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Poland is",
+   "verdadeira": " Polish",
+   "falsa": " Korean",
+   "cands": [
+    " Arabic",
+    " Bulgarian",
+    " Finnish",
+    " French",
+    " Georgian",
+    " German",
+    " Korean",
+    " Polish",
+    " Serbian",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of the Netherlands is",
+   "verdadeira": " Dutch",
+   "falsa": " Icelandic",
+   "cands": [
+    " Croatian",
+    " Czech",
+    " Dutch",
+    " Icelandic",
+    " Italian",
+    " Korean",
+    " Norwegian",
+    " Polish",
+    " Spanish",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Sweden is",
+   "verdadeira": " Swedish",
+   "falsa": " Bulgarian",
+   "cands": [
+    " Amharic",
+    " Bulgarian",
+    " Czech",
+    " German",
+    " Hebrew",
+    " Italian",
+    " Persian",
+    " Romanian",
+    " Serbian",
+    " Swedish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Norway is",
+   "verdadeira": " Norwegian",
+   "falsa": " Bengali",
+   "cands": [
+    " Bengali",
+    " Bulgarian",
+    " Croatian",
+    " Czech",
+    " Icelandic",
+    " Japanese",
+    " Norwegian",
+    " Portuguese",
+    " Serbian",
+    " Ukrainian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Denmark is",
+   "verdadeira": " Danish",
+   "falsa": " Polish",
+   "cands": [
+    " Czech",
+    " Danish",
+    " Italian",
+    " Japanese",
+    " Korean",
+    " Persian",
+    " Polish",
+    " Serbian",
+    " Swedish",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Finland is",
+   "verdadeira": " Finnish",
+   "falsa": " Thai",
+   "cands": [
+    " Bulgarian",
+    " Czech",
+    " Finnish",
+    " French",
+    " Georgian",
+    " Hebrew",
+    " Italian",
+    " Japanese",
+    " Persian",
+    " Thai"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Hungary is",
+   "verdadeira": " Hungarian",
+   "falsa": " Spanish",
+   "cands": [
+    " Armenian",
+    " Finnish",
+    " Hungarian",
+    " Italian",
+    " Korean",
+    " Mongolian",
+    " Norwegian",
+    " Portuguese",
+    " Spanish",
+    " Swedish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Iran is",
+   "verdadeira": " Persian",
+   "falsa": " Armenian",
+   "cands": [
+    " Armenian",
+    " Georgian",
+    " Greek",
+    " Italian",
+    " Mongolian",
+    " Persian",
+    " Portuguese",
+    " Romanian",
+    " Russian",
+    " Spanish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Israel is",
+   "verdadeira": " Hebrew",
+   "falsa": " Ukrainian",
+   "cands": [
+    " Arabic",
+    " Bengali",
+    " Hebrew",
+    " Japanese",
+    " Korean",
+    " Mongolian",
+    " Norwegian",
+    " Polish",
+    " Turkish",
+    " Ukrainian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Egypt is",
+   "verdadeira": " Arabic",
+   "falsa": " Bulgarian",
+   "cands": [
+    " Arabic",
+    " Bulgarian",
+    " Chinese",
+    " Croatian",
+    " Czech",
+    " Danish",
+    " Greek",
+    " Portuguese",
+    " Romanian",
+    " Thai"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Saudi Arabia is",
+   "verdadeira": " Arabic",
+   "falsa": " Portuguese",
+   "cands": [
+    " Arabic",
+    " Bengali",
+    " Bulgarian",
+    " Dutch",
+    " French",
+    " German",
+    " Portuguese",
+    " Romanian",
+    " Russian",
+    " Serbian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Thailand is",
+   "verdadeira": " Thai",
+   "falsa": " Hungarian",
+   "cands": [
+    " Amharic",
+    " Czech",
+    " Hungarian",
+    " Icelandic",
+    " Persian",
+    " Polish",
+    " Portuguese",
+    " Serbian",
+    " Swedish",
+    " Thai"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Vietnam is",
+   "verdadeira": " Vietnamese",
+   "falsa": " Danish",
+   "cands": [
+    " Danish",
+    " German",
+    " Greek",
+    " Hungarian",
+    " Korean",
+    " Persian",
+    " Polish",
+    " Portuguese",
+    " Russian",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of South Korea is",
+   "verdadeira": " Korean",
+   "falsa": " Bulgarian",
+   "cands": [
+    " Bulgarian",
+    " Dutch",
+    " German",
+    " Hungarian",
+    " Korean",
+    " Mongolian",
+    " Russian",
+    " Serbian",
+    " Swedish",
+    " Thai"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Indonesia is",
+   "verdadeira": " Indonesian",
+   "falsa": " Danish",
+   "cands": [
+    " Bulgarian",
+    " Danish",
+    " Dutch",
+    " Finnish",
+    " Greek",
+    " Indonesian",
+    " Italian",
+    " Norwegian",
+    " Polish",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Ukraine is",
+   "verdadeira": " Ukrainian",
+   "falsa": " Russian",
+   "cands": [
+    " Amharic",
+    " Croatian",
+    " Indonesian",
+    " Japanese",
+    " Korean",
+    " Norwegian",
+    " Russian",
+    " Spanish",
+    " Ukrainian",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Romania is",
+   "verdadeira": " Romanian",
+   "falsa": " Bengali",
+   "cands": [
+    " Amharic",
+    " Bengali",
+    " Czech",
+    " French",
+    " Polish",
+    " Portuguese",
+    " Romanian",
+    " Spanish",
+    " Swedish",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of the Czech Republic is",
+   "verdadeira": " Czech",
+   "falsa": " Thai",
+   "cands": [
+    " Czech",
+    " Georgian",
+    " Hebrew",
+    " Hungarian",
+    " Icelandic",
+    " Polish",
+    " Serbian",
+    " Spanish",
+    " Thai",
+    " Ukrainian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Austria is",
+   "verdadeira": " German",
+   "falsa": " Thai",
+   "cands": [
+    " German",
+    " Icelandic",
+    " Indonesian",
+    " Italian",
+    " Korean",
+    " Norwegian",
+    " Persian",
+    " Polish",
+    " Thai",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Iceland is",
+   "verdadeira": " Icelandic",
+   "falsa": " Romanian",
+   "cands": [
+    " Armenian",
+    " Chinese",
+    " Danish",
+    " Dutch",
+    " Hebrew",
+    " Icelandic",
+    " Norwegian",
+    " Portuguese",
+    " Romanian",
+    " Russian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Bulgaria is",
+   "verdadeira": " Bulgarian",
+   "falsa": " Russian",
+   "cands": [
+    " Bulgarian",
+    " Chinese",
+    " Finnish",
+    " French",
+    " Greek",
+    " Portuguese",
+    " Romanian",
+    " Russian",
+    " Turkish",
+    " Ukrainian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Serbia is",
+   "verdadeira": " Serbian",
+   "falsa": " French",
+   "cands": [
+    " Armenian",
+    " Bengali",
+    " Bulgarian",
+    " French",
+    " Hungarian",
+    " Indonesian",
+    " Mongolian",
+    " Serbian",
+    " Thai",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Croatia is",
+   "verdadeira": " Croatian",
+   "falsa": " Japanese",
+   "cands": [
+    " Amharic",
+    " Bengali",
+    " Chinese",
+    " Croatian",
+    " German",
+    " Hebrew",
+    " Hungarian",
+    " Indonesian",
+    " Japanese",
+    " Thai"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Ethiopia is",
+   "verdadeira": " Amharic",
+   "falsa": " Portuguese",
+   "cands": [
+    " Amharic",
+    " Chinese",
+    " Dutch",
+    " Hebrew",
+    " Icelandic",
+    " Indonesian",
+    " Portuguese",
+    " Romanian",
+    " Turkish",
+    " Ukrainian"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Bangladesh is",
+   "verdadeira": " Bengali",
+   "falsa": " Armenian",
+   "cands": [
+    " Armenian",
+    " Bengali",
+    " French",
+    " Hebrew",
+    " Hungarian",
+    " Icelandic",
+    " Japanese",
+    " Korean",
+    " Mongolian",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Mongolia is",
+   "verdadeira": " Mongolian",
+   "falsa": " Arabic",
+   "cands": [
+    " Arabic",
+    " Armenian",
+    " Bengali",
+    " Chinese",
+    " Dutch",
+    " Mongolian",
+    " Swedish",
+    " Turkish",
+    " Ukrainian",
+    " Vietnamese"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Georgia is",
+   "verdadeira": " Georgian",
+   "falsa": " Hungarian",
+   "cands": [
+    " Armenian",
+    " Bengali",
+    " Chinese",
+    " Dutch",
+    " Finnish",
+    " Georgian",
+    " Hungarian",
+    " Indonesian",
+    " Spanish",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "língua",
+   "prefixo": "The official language of Armenia is",
+   "verdadeira": " Armenian",
+   "falsa": " Serbian",
+   "cands": [
+    " Armenian",
+    " Bengali",
+    " Dutch",
+    " Hebrew",
+    " Hungarian",
+    " Mongolian",
+    " Serbian",
+    " Spanish",
+    " Swedish",
+    " Turkish"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The dog is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The cat is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The horse is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The cow is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The whale is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The dolphin is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The bat is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The elephant is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The lion is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The tiger is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " fish",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The bear is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The wolf is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The rabbit is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The mouse is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The monkey is a kind of",
+   "verdadeira": " mammal",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The eagle is a kind of",
+   "verdadeira": " bird",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The owl is a kind of",
+   "verdadeira": " bird",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The sparrow is a kind of",
+   "verdadeira": " bird",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The penguin is a kind of",
+   "verdadeira": " bird",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The ostrich is a kind of",
+   "verdadeira": " bird",
+   "falsa": " fish",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The parrot is a kind of",
+   "verdadeira": " bird",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The pigeon is a kind of",
+   "verdadeira": " bird",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The crow is a kind of",
+   "verdadeira": " bird",
+   "falsa": " fish",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The swan is a kind of",
+   "verdadeira": " bird",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The duck is a kind of",
+   "verdadeira": " bird",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The hawk is a kind of",
+   "verdadeira": " bird",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The chicken is a kind of",
+   "verdadeira": " bird",
+   "falsa": " fish",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The salmon is a kind of",
+   "verdadeira": " fish",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The trout is a kind of",
+   "verdadeira": " fish",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The shark is a kind of",
+   "verdadeira": " fish",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The tuna is a kind of",
+   "verdadeira": " fish",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The cod is a kind of",
+   "verdadeira": " fish",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The carp is a kind of",
+   "verdadeira": " fish",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The goldfish is a kind of",
+   "verdadeira": " fish",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The herring is a kind of",
+   "verdadeira": " fish",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The sardine is a kind of",
+   "verdadeira": " fish",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The catfish is a kind of",
+   "verdadeira": " fish",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The snake is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The lizard is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The crocodile is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " fish",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The turtle is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The tortoise is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The alligator is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The iguana is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The cobra is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The gecko is a kind of",
+   "verdadeira": " reptile",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The ant is a kind of",
+   "verdadeira": " insect",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The bee is a kind of",
+   "verdadeira": " insect",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The butterfly is a kind of",
+   "verdadeira": " insect",
+   "falsa": " fish",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The beetle is a kind of",
+   "verdadeira": " insect",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The mosquito is a kind of",
+   "verdadeira": " insect",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The wasp is a kind of",
+   "verdadeira": " insect",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The grasshopper is a kind of",
+   "verdadeira": " insect",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The cockroach is a kind of",
+   "verdadeira": " insect",
+   "falsa": " amphibian",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The moth is a kind of",
+   "verdadeira": " insect",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The dragonfly is a kind of",
+   "verdadeira": " insect",
+   "falsa": " bird",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The ladybug is a kind of",
+   "verdadeira": " insect",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The termite is a kind of",
+   "verdadeira": " insect",
+   "falsa": " fish",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The frog is a kind of",
+   "verdadeira": " amphibian",
+   "falsa": " mammal",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The toad is a kind of",
+   "verdadeira": " amphibian",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The salamander is a kind of",
+   "verdadeira": " amphibian",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The newt is a kind of",
+   "verdadeira": " amphibian",
+   "falsa": " insect",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "animal",
+   "prefixo": "The axolotl is a kind of",
+   "verdadeira": " amphibian",
+   "falsa": " reptile",
+   "cands": [
+    " amphibian",
+    " bird",
+    " fish",
+    " insect",
+    " mammal",
+    " reptile"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of big is",
+   "verdadeira": " small",
+   "falsa": " strong",
+   "cands": [
+    " foolish",
+    " long",
+    " lose",
+    " old",
+    " question",
+    " sister",
+    " small",
+    " strong",
+    " teach",
+    " wet"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of strong is",
+   "verdadeira": " weak",
+   "falsa": " hate",
+   "cands": [
+    " awake",
+    " bottom",
+    " buy",
+    " cry",
+    " depart",
+    " early",
+    " hate",
+    " mother",
+    " summer",
+    " weak"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of rich is",
+   "verdadeira": " poor",
+   "falsa": " late",
+   "cands": [
+    " foolish",
+    " hard",
+    " late",
+    " learn",
+    " life",
+    " light",
+    " poor",
+    " short",
+    " sorrow",
+    " strong"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of wise is",
+   "verdadeira": " foolish",
+   "falsa": " rich",
+   "cands": [
+    " father",
+    " first",
+    " foolish",
+    " joy",
+    " love",
+    " old",
+    " open",
+    " rich",
+    " top",
+    " wet"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of open is",
+   "verdadeira": " close",
+   "falsa": " wrong",
+   "cands": [
+    " buy",
+    " close",
+    " full",
+    " learn",
+    " question",
+    " right",
+    " take",
+    " true",
+    " war",
+    " wrong"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of arrive is",
+   "verdadeira": " depart",
+   "falsa": " false",
+   "cands": [
+    " awake",
+    " brother",
+    " depart",
+    " fall",
+    " false",
+    " far",
+    " follow",
+    " friend",
+    " take",
+    " war"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of give is",
+   "verdadeira": " take",
+   "falsa": " remember",
+   "cands": [
+    " dirty",
+    " expensive",
+    " fall",
+    " king",
+    " lead",
+    " life",
+    " love",
+    " remember",
+    " sorrow",
+    " take"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of rise is",
+   "verdadeira": " fall",
+   "falsa": " courage",
+   "cands": [
+    " bottom",
+    " courage",
+    " cry",
+    " depart",
+    " fall",
+    " fast",
+    " king",
+    " near",
+    " refuse",
+    " young"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of joy is",
+   "verdadeira": " sorrow",
+   "falsa": " wise",
+   "cands": [
+    " awake",
+    " dirty",
+    " fall",
+    " happy",
+    " high",
+    " shallow",
+    " small",
+    " sorrow",
+    " wise",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of love is",
+   "verdadeira": " hate",
+   "falsa": " last",
+   "cands": [
+    " buy",
+    " calm",
+    " cry",
+    " early",
+    " forget",
+    " hate",
+    " hell",
+    " last",
+    " lead",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of courage is",
+   "verdadeira": " fear",
+   "falsa": " sorrow",
+   "cands": [
+    " arrive",
+    " enemy",
+    " fear",
+    " life",
+    " night",
+    " question",
+    " shallow",
+    " sorrow",
+    " teach",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of calm is",
+   "verdadeira": " anger",
+   "falsa": " end",
+   "cands": [
+    " anger",
+    " beginning",
+    " close",
+    " end",
+    " follow",
+    " good",
+    " hate",
+    " heaven",
+    " king",
+    " queen"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of day is",
+   "verdadeira": " night",
+   "falsa": " dirty",
+   "cands": [
+    " black",
+    " dirty",
+    " early",
+    " fall",
+    " laugh",
+    " night",
+    " rich",
+    " rise",
+    " shallow",
+    " sister"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of summer is",
+   "verdadeira": " winter",
+   "falsa": " friend",
+   "cands": [
+    " bad",
+    " father",
+    " friend",
+    " late",
+    " north",
+    " peace",
+    " pull",
+    " push",
+    " remember",
+    " winter"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of beginning is",
+   "verdadeira": " end",
+   "falsa": " fast",
+   "cands": [
+    " cheap",
+    " close",
+    " end",
+    " fast",
+    " first",
+    " good",
+    " poor",
+    " sorrow",
+    " summer",
+    " war"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of life is",
+   "verdadeira": " death",
+   "falsa": " man",
+   "cands": [
+    " calm",
+    " death",
+    " give",
+    " light",
+    " man",
+    " queen",
+    " question",
+    " rich",
+    " shallow",
+    " summer"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of father is",
+   "verdadeira": " mother",
+   "falsa": " shallow",
+   "cands": [
+    " big",
+    " cry",
+    " empty",
+    " mother",
+    " near",
+    " peace",
+    " shallow",
+    " strong",
+    " summer",
+    " weak"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of brother is",
+   "verdadeira": " sister",
+   "falsa": " calm",
+   "cands": [
+    " calm",
+    " happy",
+    " last",
+    " learn",
+    " night",
+    " sister",
+    " slow",
+    " war",
+    " west",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of king is",
+   "verdadeira": " queen",
+   "falsa": " happy",
+   "cands": [
+    " anger",
+    " deep",
+    " father",
+    " foolish",
+    " friend",
+    " happy",
+    " queen",
+    " shallow",
+    " south",
+    " true"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of man is",
+   "verdadeira": " woman",
+   "falsa": " give",
+   "cands": [
+    " awake",
+    " bad",
+    " enemy",
+    " fall",
+    " give",
+    " last",
+    " love",
+    " teach",
+    " win",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of light is",
+   "verdadeira": " dark",
+   "falsa": " joy",
+   "cands": [
+    " accept",
+    " cheap",
+    " dark",
+    " dry",
+    " early",
+    " heaven",
+    " joy",
+    " queen",
+    " strong",
+    " white"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of true is",
+   "verdadeira": " false",
+   "falsa": " king",
+   "cands": [
+    " bad",
+    " day",
+    " dry",
+    " fall",
+    " false",
+    " happy",
+    " king",
+    " queen",
+    " sell",
+    " thin"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of good is",
+   "verdadeira": " bad",
+   "falsa": " day",
+   "cands": [
+    " bad",
+    " beginning",
+    " buy",
+    " clean",
+    " day",
+    " father",
+    " last",
+    " light",
+    " low",
+    " mother"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of old is",
+   "verdadeira": " young",
+   "falsa": " dirty",
+   "cands": [
+    " cheap",
+    " clean",
+    " dirty",
+    " good",
+    " happy",
+    " man",
+    " queen",
+    " question",
+    " woman",
+    " young"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of fast is",
+   "verdadeira": " slow",
+   "falsa": " king",
+   "cands": [
+    " answer",
+    " bad",
+    " clean",
+    " king",
+    " man",
+    " old",
+    " pull",
+    " sell",
+    " slow",
+    " small"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of high is",
+   "verdadeira": " low",
+   "falsa": " follow",
+   "cands": [
+    " anger",
+    " bad",
+    " fall",
+    " follow",
+    " give",
+    " hard",
+    " low",
+    " rise",
+    " thick",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of hard is",
+   "verdadeira": " soft",
+   "falsa": " strong",
+   "cands": [
+    " bottom",
+    " dark",
+    " depart",
+    " sell",
+    " soft",
+    " sorrow",
+    " strong",
+    " summer",
+    " thick",
+    " true"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of long is",
+   "verdadeira": " short",
+   "falsa": " question",
+   "cands": [
+    " courage",
+    " east",
+    " father",
+    " forget",
+    " light",
+    " man",
+    " question",
+    " short",
+    " slow",
+    " summer"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of early is",
+   "verdadeira": " late",
+   "falsa": " cheap",
+   "cands": [
+    " buy",
+    " cheap",
+    " end",
+    " good",
+    " last",
+    " late",
+    " lead",
+    " night",
+    " refuse",
+    " strong"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of full is",
+   "verdadeira": " empty",
+   "falsa": " south",
+   "cands": [
+    " awake",
+    " buy",
+    " empty",
+    " give",
+    " high",
+    " lose",
+    " mother",
+    " rise",
+    " south",
+    " take"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of war is",
+   "verdadeira": " peace",
+   "falsa": " big",
+   "cands": [
+    " big",
+    " buy",
+    " clean",
+    " low",
+    " peace",
+    " refuse",
+    " remember",
+    " small",
+    " wise",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of buy is",
+   "verdadeira": " sell",
+   "falsa": " forget",
+   "cands": [
+    " arrive",
+    " foolish",
+    " forget",
+    " last",
+    " love",
+    " queen",
+    " sell",
+    " shallow",
+    " slow",
+    " winter"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of win is",
+   "verdadeira": " lose",
+   "falsa": " arrive",
+   "cands": [
+    " arrive",
+    " bottom",
+    " fall",
+    " hell",
+    " joy",
+    " long",
+    " lose",
+    " sister",
+    " true",
+    " weak"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of push is",
+   "verdadeira": " pull",
+   "falsa": " high",
+   "cands": [
+    " bottom",
+    " end",
+    " expensive",
+    " follow",
+    " full",
+    " hate",
+    " high",
+    " pull",
+    " win",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of laugh is",
+   "verdadeira": " cry",
+   "falsa": " night",
+   "cands": [
+    " cry",
+    " enemy",
+    " fall",
+    " lead",
+    " lose",
+    " night",
+    " peace",
+    " south",
+    " thick",
+    " thin"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of friend is",
+   "verdadeira": " enemy",
+   "falsa": " war",
+   "cands": [
+    " answer",
+    " deep",
+    " depart",
+    " enemy",
+    " false",
+    " lead",
+    " light",
+    " near",
+    " pull",
+    " war"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of north is",
+   "verdadeira": " south",
+   "falsa": " false",
+   "cands": [
+    " cry",
+    " dark",
+    " false",
+    " learn",
+    " long",
+    " low",
+    " question",
+    " rich",
+    " south",
+    " wet"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of black is",
+   "verdadeira": " white",
+   "falsa": " forget",
+   "cands": [
+    " awake",
+    " clean",
+    " east",
+    " father",
+    " forget",
+    " hate",
+    " hell",
+    " short",
+    " war",
+    " white"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of clean is",
+   "verdadeira": " dirty",
+   "falsa": " thick",
+   "cands": [
+    " answer",
+    " courage",
+    " cry",
+    " dirty",
+    " end",
+    " give",
+    " good",
+    " hate",
+    " thick",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of happy is",
+   "verdadeira": " sad",
+   "falsa": " slow",
+   "cands": [
+    " courage",
+    " day",
+    " forget",
+    " heaven",
+    " hell",
+    " man",
+    " mother",
+    " sad",
+    " slow",
+    " sorrow"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of right is",
+   "verdadeira": " wrong",
+   "falsa": " dry",
+   "cands": [
+    " accept",
+    " cry",
+    " dry",
+    " father",
+    " lead",
+    " low",
+    " poor",
+    " pull",
+    " question",
+    " wrong"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of first is",
+   "verdadeira": " last",
+   "falsa": " depart",
+   "cands": [
+    " arrive",
+    " depart",
+    " dry",
+    " high",
+    " last",
+    " old",
+    " summer",
+    " thin",
+    " top",
+    " wrong"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of top is",
+   "verdadeira": " bottom",
+   "falsa": " east",
+   "cands": [
+    " asleep",
+    " bottom",
+    " courage",
+    " east",
+    " fall",
+    " joy",
+    " life",
+    " take",
+    " weak",
+    " young"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of question is",
+   "verdadeira": " answer",
+   "falsa": " early",
+   "cands": [
+    " answer",
+    " day",
+    " death",
+    " early",
+    " false",
+    " last",
+    " late",
+    " lead",
+    " remember",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of east is",
+   "verdadeira": " west",
+   "falsa": " peace",
+   "cands": [
+    " fast",
+    " follow",
+    " high",
+    " long",
+    " peace",
+    " take",
+    " teach",
+    " west",
+    " wise",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of heaven is",
+   "verdadeira": " hell",
+   "falsa": " poor",
+   "cands": [
+    " beginning",
+    " black",
+    " enemy",
+    " far",
+    " full",
+    " good",
+    " hell",
+    " light",
+    " poor",
+    " soft"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of thick is",
+   "verdadeira": " thin",
+   "falsa": " death",
+   "cands": [
+    " accept",
+    " brother",
+    " calm",
+    " day",
+    " death",
+    " expensive",
+    " false",
+    " happy",
+    " love",
+    " thin"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of deep is",
+   "verdadeira": " shallow",
+   "falsa": " mother",
+   "cands": [
+    " awake",
+    " give",
+    " low",
+    " mother",
+    " rich",
+    " shallow",
+    " sister",
+    " soft",
+    " take",
+    " thick"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of wet is",
+   "verdadeira": " dry",
+   "falsa": " dirty",
+   "cands": [
+    " big",
+    " close",
+    " dirty",
+    " dry",
+    " late",
+    " long",
+    " sad",
+    " sell",
+    " take",
+    " war"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of cheap is",
+   "verdadeira": " expensive",
+   "falsa": " soft",
+   "cands": [
+    " dark",
+    " expensive",
+    " good",
+    " king",
+    " open",
+    " sad",
+    " short",
+    " sister",
+    " soft",
+    " white"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of near is",
+   "verdadeira": " far",
+   "falsa": " awake",
+   "cands": [
+    " anger",
+    " awake",
+    " far",
+    " fast",
+    " north",
+    " refuse",
+    " soft",
+    " sorrow",
+    " thin",
+    " weak"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of remember is",
+   "verdadeira": " forget",
+   "falsa": " cry",
+   "cands": [
+    " answer",
+    " big",
+    " cry",
+    " false",
+    " father",
+    " first",
+    " foolish",
+    " forget",
+    " lead",
+    " night"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of accept is",
+   "verdadeira": " refuse",
+   "falsa": " fast",
+   "cands": [
+    " buy",
+    " clean",
+    " day",
+    " fast",
+    " joy",
+    " long",
+    " low",
+    " refuse",
+    " summer",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of lead is",
+   "verdadeira": " follow",
+   "falsa": " remember",
+   "cands": [
+    " arrive",
+    " black",
+    " follow",
+    " near",
+    " remember",
+    " rise",
+    " summer",
+    " thick",
+    " win",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of teach is",
+   "verdadeira": " learn",
+   "falsa": " long",
+   "cands": [
+    " accept",
+    " far",
+    " first",
+    " give",
+    " hate",
+    " joy",
+    " learn",
+    " long",
+    " old",
+    " sad"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of asleep is",
+   "verdadeira": " awake",
+   "falsa": " fall",
+   "cands": [
+    " awake",
+    " bottom",
+    " clean",
+    " expensive",
+    " fall",
+    " give",
+    " mother",
+    " north",
+    " take",
+    " top"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of small is",
+   "verdadeira": " big",
+   "falsa": " old",
+   "cands": [
+    " big",
+    " first",
+    " follow",
+    " happy",
+    " old",
+    " rise",
+    " thin",
+    " war",
+    " woman",
+    " young"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of weak is",
+   "verdadeira": " strong",
+   "falsa": " teach",
+   "cands": [
+    " bad",
+    " brother",
+    " early",
+    " full",
+    " life",
+    " pull",
+    " short",
+    " strong",
+    " teach",
+    " white"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of poor is",
+   "verdadeira": " rich",
+   "falsa": " summer",
+   "cands": [
+    " empty",
+    " happy",
+    " hate",
+    " joy",
+    " mother",
+    " peace",
+    " rich",
+    " soft",
+    " summer",
+    " take"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of foolish is",
+   "verdadeira": " wise",
+   "falsa": " south",
+   "cands": [
+    " bottom",
+    " dark",
+    " deep",
+    " friend",
+    " good",
+    " mother",
+    " peace",
+    " sell",
+    " south",
+    " wise"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of close is",
+   "verdadeira": " open",
+   "falsa": " give",
+   "cands": [
+    " beginning",
+    " courage",
+    " give",
+    " last",
+    " open",
+    " queen",
+    " rich",
+    " sister",
+    " slow",
+    " south"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of depart is",
+   "verdadeira": " arrive",
+   "falsa": " high",
+   "cands": [
+    " arrive",
+    " calm",
+    " clean",
+    " high",
+    " king",
+    " light",
+    " near",
+    " pull",
+    " push",
+    " refuse"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of take is",
+   "verdadeira": " give",
+   "falsa": " learn",
+   "cands": [
+    " accept",
+    " arrive",
+    " buy",
+    " clean",
+    " dark",
+    " day",
+    " give",
+    " learn",
+    " low",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of fall is",
+   "verdadeira": " rise",
+   "falsa": " wise",
+   "cands": [
+    " beginning",
+    " courage",
+    " dirty",
+    " dry",
+    " light",
+    " north",
+    " poor",
+    " rise",
+    " shallow",
+    " wise"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of sorrow is",
+   "verdadeira": " joy",
+   "falsa": " lead",
+   "cands": [
+    " calm",
+    " deep",
+    " far",
+    " hell",
+    " joy",
+    " lead",
+    " peace",
+    " sister",
+    " soft",
+    " top"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of hate is",
+   "verdadeira": " love",
+   "falsa": " short",
+   "cands": [
+    " dry",
+    " father",
+    " first",
+    " full",
+    " lead",
+    " love",
+    " rich",
+    " short",
+    " take",
+    " wet"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of fear is",
+   "verdadeira": " courage",
+   "falsa": " night",
+   "cands": [
+    " courage",
+    " enemy",
+    " expensive",
+    " fast",
+    " hell",
+    " man",
+    " night",
+    " right",
+    " small",
+    " top"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of anger is",
+   "verdadeira": " calm",
+   "falsa": " sell",
+   "cands": [
+    " bottom",
+    " brother",
+    " calm",
+    " courage",
+    " dirty",
+    " expensive",
+    " love",
+    " sell",
+    " small",
+    " wise"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of night is",
+   "verdadeira": " day",
+   "falsa": " short",
+   "cands": [
+    " asleep",
+    " dark",
+    " day",
+    " joy",
+    " laugh",
+    " low",
+    " refuse",
+    " short",
+    " slow",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of winter is",
+   "verdadeira": " summer",
+   "falsa": " hard",
+   "cands": [
+    " anger",
+    " close",
+    " cry",
+    " hard",
+    " life",
+    " long",
+    " summer",
+    " take",
+    " teach",
+    " true"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of end is",
+   "verdadeira": " beginning",
+   "falsa": " first",
+   "cands": [
+    " bad",
+    " beginning",
+    " deep",
+    " early",
+    " first",
+    " life",
+    " sell",
+    " slow",
+    " thick",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of death is",
+   "verdadeira": " life",
+   "falsa": " dirty",
+   "cands": [
+    " anger",
+    " beginning",
+    " bottom",
+    " dirty",
+    " early",
+    " far",
+    " life",
+    " mother",
+    " shallow",
+    " soft"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of mother is",
+   "verdadeira": " father",
+   "falsa": " high",
+   "cands": [
+    " courage",
+    " far",
+    " father",
+    " follow",
+    " high",
+    " life",
+    " rise",
+    " thick",
+    " thin",
+    " winter"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of sister is",
+   "verdadeira": " brother",
+   "falsa": " answer",
+   "cands": [
+    " anger",
+    " answer",
+    " arrive",
+    " brother",
+    " cheap",
+    " deep",
+    " enemy",
+    " full",
+    " mother",
+    " sad"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of queen is",
+   "verdadeira": " king",
+   "falsa": " thin",
+   "cands": [
+    " asleep",
+    " bad",
+    " false",
+    " king",
+    " learn",
+    " life",
+    " open",
+    " refuse",
+    " take",
+    " thin"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of woman is",
+   "verdadeira": " man",
+   "falsa": " day",
+   "cands": [
+    " day",
+    " foolish",
+    " heaven",
+    " late",
+    " lead",
+    " long",
+    " man",
+    " teach",
+    " thin",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of dark is",
+   "verdadeira": " light",
+   "falsa": " depart",
+   "cands": [
+    " depart",
+    " far",
+    " father",
+    " give",
+    " learn",
+    " light",
+    " open",
+    " push",
+    " short",
+    " sorrow"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of false is",
+   "verdadeira": " true",
+   "falsa": " laugh",
+   "cands": [
+    " brother",
+    " cry",
+    " east",
+    " foolish",
+    " late",
+    " laugh",
+    " shallow",
+    " small",
+    " thick",
+    " true"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of bad is",
+   "verdadeira": " good",
+   "falsa": " soft",
+   "cands": [
+    " beginning",
+    " clean",
+    " end",
+    " father",
+    " good",
+    " happy",
+    " laugh",
+    " push",
+    " soft",
+    " wrong"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of young is",
+   "verdadeira": " old",
+   "falsa": " woman",
+   "cands": [
+    " accept",
+    " big",
+    " give",
+    " king",
+    " late",
+    " lose",
+    " man",
+    " old",
+    " push",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of slow is",
+   "verdadeira": " fast",
+   "falsa": " old",
+   "cands": [
+    " beginning",
+    " black",
+    " deep",
+    " end",
+    " fast",
+    " fear",
+    " give",
+    " lead",
+    " lose",
+    " old"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of low is",
+   "verdadeira": " high",
+   "falsa": " hard",
+   "cands": [
+    " anger",
+    " end",
+    " hard",
+    " hate",
+    " high",
+    " shallow",
+    " sister",
+    " soft",
+    " take",
+    " winter"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of soft is",
+   "verdadeira": " hard",
+   "falsa": " small",
+   "cands": [
+    " courage",
+    " far",
+    " hard",
+    " lead",
+    " learn",
+    " old",
+    " peace",
+    " small",
+    " war",
+    " young"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of short is",
+   "verdadeira": " long",
+   "falsa": " question",
+   "cands": [
+    " anger",
+    " beginning",
+    " close",
+    " give",
+    " light",
+    " long",
+    " question",
+    " shallow",
+    " take",
+    " true"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of late is",
+   "verdadeira": " early",
+   "falsa": " happy",
+   "cands": [
+    " awake",
+    " courage",
+    " deep",
+    " early",
+    " father",
+    " happy",
+    " hell",
+    " mother",
+    " poor",
+    " shallow"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of empty is",
+   "verdadeira": " full",
+   "falsa": " man",
+   "cands": [
+    " early",
+    " full",
+    " give",
+    " hard",
+    " man",
+    " old",
+    " remember",
+    " sorrow",
+    " white",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of peace is",
+   "verdadeira": " war",
+   "falsa": " long",
+   "cands": [
+    " asleep",
+    " awake",
+    " death",
+    " give",
+    " hell",
+    " last",
+    " long",
+    " summer",
+    " war",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of sell is",
+   "verdadeira": " buy",
+   "falsa": " young",
+   "cands": [
+    " bad",
+    " big",
+    " buy",
+    " fear",
+    " hell",
+    " late",
+    " soft",
+    " wet",
+    " wrong",
+    " young"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of lose is",
+   "verdadeira": " win",
+   "falsa": " sorrow",
+   "cands": [
+    " asleep",
+    " black",
+    " close",
+    " heaven",
+    " late",
+    " lead",
+    " night",
+    " peace",
+    " sorrow",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of pull is",
+   "verdadeira": " push",
+   "falsa": " beginning",
+   "cands": [
+    " beginning",
+    " bottom",
+    " good",
+    " learn",
+    " poor",
+    " push",
+    " sad",
+    " slow",
+    " thick",
+    " weak"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of cry is",
+   "verdadeira": " laugh",
+   "falsa": " learn",
+   "cands": [
+    " bad",
+    " big",
+    " day",
+    " good",
+    " laugh",
+    " learn",
+    " light",
+    " open",
+    " sad",
+    " sell"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of enemy is",
+   "verdadeira": " friend",
+   "falsa": " courage",
+   "cands": [
+    " asleep",
+    " big",
+    " close",
+    " courage",
+    " day",
+    " east",
+    " friend",
+    " give",
+    " happy",
+    " hate"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of south is",
+   "verdadeira": " north",
+   "falsa": " deep",
+   "cands": [
+    " cry",
+    " deep",
+    " full",
+    " hell",
+    " lose",
+    " near",
+    " north",
+    " short",
+    " top",
+    " young"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of white is",
+   "verdadeira": " black",
+   "falsa": " foolish",
+   "cands": [
+    " black",
+    " calm",
+    " day",
+    " east",
+    " false",
+    " foolish",
+    " happy",
+    " sister",
+    " slow",
+    " soft"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of dirty is",
+   "verdadeira": " clean",
+   "falsa": " old",
+   "cands": [
+    " awake",
+    " clean",
+    " close",
+    " depart",
+    " enemy",
+    " low",
+    " old",
+    " shallow",
+    " south",
+    " strong"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of sad is",
+   "verdadeira": " happy",
+   "falsa": " strong",
+   "cands": [
+    " answer",
+    " brother",
+    " east",
+    " false",
+    " happy",
+    " late",
+    " sell",
+    " strong",
+    " top",
+    " weak"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of wrong is",
+   "verdadeira": " right",
+   "falsa": " king",
+   "cands": [
+    " bottom",
+    " dry",
+    " fall",
+    " fear",
+    " happy",
+    " king",
+    " night",
+    " right",
+    " summer",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of last is",
+   "verdadeira": " first",
+   "falsa": " buy",
+   "cands": [
+    " buy",
+    " cry",
+    " death",
+    " first",
+    " high",
+    " late",
+    " mother",
+    " north",
+    " rise",
+    " summer"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of bottom is",
+   "verdadeira": " top",
+   "falsa": " thin",
+   "cands": [
+    " day",
+    " depart",
+    " false",
+    " follow",
+    " forget",
+    " hard",
+    " near",
+    " thin",
+    " top",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of answer is",
+   "verdadeira": " question",
+   "falsa": " lose",
+   "cands": [
+    " deep",
+    " fast",
+    " follow",
+    " late",
+    " learn",
+    " lose",
+    " low",
+    " man",
+    " question",
+    " shallow"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of west is",
+   "verdadeira": " east",
+   "falsa": " dark",
+   "cands": [
+    " accept",
+    " clean",
+    " dark",
+    " depart",
+    " east",
+    " king",
+    " last",
+    " near",
+    " strong",
+    " teach"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of hell is",
+   "verdadeira": " heaven",
+   "falsa": " sad",
+   "cands": [
+    " calm",
+    " hate",
+    " heaven",
+    " light",
+    " love",
+    " sad",
+    " south",
+    " teach",
+    " wise",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of thin is",
+   "verdadeira": " thick",
+   "falsa": " happy",
+   "cands": [
+    " answer",
+    " cry",
+    " good",
+    " happy",
+    " lead",
+    " old",
+    " refuse",
+    " shallow",
+    " small",
+    " thick"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of shallow is",
+   "verdadeira": " deep",
+   "falsa": " big",
+   "cands": [
+    " big",
+    " courage",
+    " day",
+    " deep",
+    " enemy",
+    " fast",
+    " hard",
+    " hate",
+    " remember",
+    " winter"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of dry is",
+   "verdadeira": " wet",
+   "falsa": " good",
+   "cands": [
+    " arrive",
+    " big",
+    " far",
+    " good",
+    " happy",
+    " joy",
+    " sad",
+    " wet",
+    " white",
+    " win"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of expensive is",
+   "verdadeira": " cheap",
+   "falsa": " white",
+   "cands": [
+    " cheap",
+    " foolish",
+    " hard",
+    " king",
+    " late",
+    " love",
+    " old",
+    " refuse",
+    " summer",
+    " white"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of far is",
+   "verdadeira": " near",
+   "falsa": " give",
+   "cands": [
+    " clean",
+    " end",
+    " fall",
+    " fast",
+    " give",
+    " hell",
+    " near",
+    " north",
+    " short",
+    " woman"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of forget is",
+   "verdadeira": " remember",
+   "falsa": " bad",
+   "cands": [
+    " bad",
+    " brother",
+    " calm",
+    " cheap",
+    " deep",
+    " north",
+    " peace",
+    " remember",
+    " sad",
+    " sister"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of refuse is",
+   "verdadeira": " accept",
+   "falsa": " hate",
+   "cands": [
+    " accept",
+    " early",
+    " hate",
+    " high",
+    " late",
+    " north",
+    " south",
+    " teach",
+    " wet",
+    " young"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of follow is",
+   "verdadeira": " lead",
+   "falsa": " expensive",
+   "cands": [
+    " beginning",
+    " day",
+    " expensive",
+    " hell",
+    " laugh",
+    " lead",
+    " love",
+    " poor",
+    " question",
+    " west"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of learn is",
+   "verdadeira": " teach",
+   "falsa": " winter",
+   "cands": [
+    " awake",
+    " calm",
+    " far",
+    " heaven",
+    " late",
+    " push",
+    " remember",
+    " teach",
+    " winter",
+    " wrong"
+   ]
+  },
+  {
+   "cat": "oposto",
+   "prefixo": "The opposite of awake is",
+   "verdadeira": " asleep",
+   "falsa": " teach",
+   "cands": [
+    " asleep",
+    " buy",
+    " dry",
+    " fear",
+    " high",
+    " teach",
+    " top",
+    " true",
+    " wet",
+    " wrong"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 10 and 55, the larger number is",
+   "verdadeira": " 55",
+   "falsa": " 10",
+   "cands": [
+    " 55",
+    " 10"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 26 and 16, the larger number is",
+   "verdadeira": " 26",
+   "falsa": " 16",
+   "cands": [
+    " 26",
+    " 16"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 39 and 89, the larger number is",
+   "verdadeira": " 89",
+   "falsa": " 39",
+   "cands": [
+    " 89",
+    " 39"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 92 and 13, the larger number is",
+   "verdadeira": " 92",
+   "falsa": " 13",
+   "cands": [
+    " 92",
+    " 13"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 14 and 92, the larger number is",
+   "verdadeira": " 92",
+   "falsa": " 14",
+   "cands": [
+    " 92",
+    " 14"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 51 and 46, the larger number is",
+   "verdadeira": " 51",
+   "falsa": " 46",
+   "cands": [
+    " 51",
+    " 46"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 45 and 59, the larger number is",
+   "verdadeira": " 59",
+   "falsa": " 45",
+   "cands": [
+    " 59",
+    " 45"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 46 and 16, the larger number is",
+   "verdadeira": " 46",
+   "falsa": " 16",
+   "cands": [
+    " 46",
+    " 16"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 40 and 24, the larger number is",
+   "verdadeira": " 40",
+   "falsa": " 24",
+   "cands": [
+    " 40",
+    " 24"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 20 and 47, the larger number is",
+   "verdadeira": " 47",
+   "falsa": " 20",
+   "cands": [
+    " 47",
+    " 20"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 57 and 12, the larger number is",
+   "verdadeira": " 57",
+   "falsa": " 12",
+   "cands": [
+    " 57",
+    " 12"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 62 and 82, the larger number is",
+   "verdadeira": " 82",
+   "falsa": " 62",
+   "cands": [
+    " 82",
+    " 62"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 18 and 94, the larger number is",
+   "verdadeira": " 94",
+   "falsa": " 18",
+   "cands": [
+    " 94",
+    " 18"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 38 and 14, the larger number is",
+   "verdadeira": " 38",
+   "falsa": " 14",
+   "cands": [
+    " 38",
+    " 14"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 92 and 49, the larger number is",
+   "verdadeira": " 92",
+   "falsa": " 49",
+   "cands": [
+    " 92",
+    " 49"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 76 and 53, the larger number is",
+   "verdadeira": " 76",
+   "falsa": " 53",
+   "cands": [
+    " 76",
+    " 53"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 51 and 36, the larger number is",
+   "verdadeira": " 51",
+   "falsa": " 36",
+   "cands": [
+    " 51",
+    " 36"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 19 and 86, the larger number is",
+   "verdadeira": " 86",
+   "falsa": " 19",
+   "cands": [
+    " 86",
+    " 19"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 63 and 87, the larger number is",
+   "verdadeira": " 87",
+   "falsa": " 63",
+   "cands": [
+    " 87",
+    " 63"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 96 and 28, the larger number is",
+   "verdadeira": " 96",
+   "falsa": " 28",
+   "cands": [
+    " 96",
+    " 28"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 35 and 90, the larger number is",
+   "verdadeira": " 90",
+   "falsa": " 35",
+   "cands": [
+    " 90",
+    " 35"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 30 and 44, the larger number is",
+   "verdadeira": " 44",
+   "falsa": " 30",
+   "cands": [
+    " 44",
+    " 30"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 25 and 43, the larger number is",
+   "verdadeira": " 43",
+   "falsa": " 25",
+   "cands": [
+    " 43",
+    " 25"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 30 and 28, the larger number is",
+   "verdadeira": " 30",
+   "falsa": " 28",
+   "cands": [
+    " 30",
+    " 28"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 25 and 98, the larger number is",
+   "verdadeira": " 98",
+   "falsa": " 25",
+   "cands": [
+    " 98",
+    " 25"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 57 and 79, the larger number is",
+   "verdadeira": " 79",
+   "falsa": " 57",
+   "cands": [
+    " 79",
+    " 57"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 31 and 14, the larger number is",
+   "verdadeira": " 31",
+   "falsa": " 14",
+   "cands": [
+    " 31",
+    " 14"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 61 and 26, the larger number is",
+   "verdadeira": " 61",
+   "falsa": " 26",
+   "cands": [
+    " 61",
+    " 26"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 21 and 62, the larger number is",
+   "verdadeira": " 62",
+   "falsa": " 21",
+   "cands": [
+    " 62",
+    " 21"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 47 and 87, the larger number is",
+   "verdadeira": " 87",
+   "falsa": " 47",
+   "cands": [
+    " 87",
+    " 47"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 16 and 86, the larger number is",
+   "verdadeira": " 86",
+   "falsa": " 16",
+   "cands": [
+    " 86",
+    " 16"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 28 and 41, the larger number is",
+   "verdadeira": " 41",
+   "falsa": " 28",
+   "cands": [
+    " 41",
+    " 28"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 54 and 94, the larger number is",
+   "verdadeira": " 94",
+   "falsa": " 54",
+   "cands": [
+    " 94",
+    " 54"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 83 and 18, the larger number is",
+   "verdadeira": " 83",
+   "falsa": " 18",
+   "cands": [
+    " 83",
+    " 18"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 88 and 72, the larger number is",
+   "verdadeira": " 88",
+   "falsa": " 72",
+   "cands": [
+    " 88",
+    " 72"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 50 and 37, the larger number is",
+   "verdadeira": " 50",
+   "falsa": " 37",
+   "cands": [
+    " 50",
+    " 37"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 67 and 90, the larger number is",
+   "verdadeira": " 90",
+   "falsa": " 67",
+   "cands": [
+    " 90",
+    " 67"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 90 and 54, the larger number is",
+   "verdadeira": " 90",
+   "falsa": " 54",
+   "cands": [
+    " 90",
+    " 54"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 11 and 36, the larger number is",
+   "verdadeira": " 36",
+   "falsa": " 11",
+   "cands": [
+    " 36",
+    " 11"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 70 and 80, the larger number is",
+   "verdadeira": " 80",
+   "falsa": " 70",
+   "cands": [
+    " 80",
+    " 70"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 27 and 66, the larger number is",
+   "verdadeira": " 66",
+   "falsa": " 27",
+   "cands": [
+    " 66",
+    " 27"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 86 and 76, the larger number is",
+   "verdadeira": " 86",
+   "falsa": " 76",
+   "cands": [
+    " 86",
+    " 76"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 62 and 25, the larger number is",
+   "verdadeira": " 62",
+   "falsa": " 25",
+   "cands": [
+    " 62",
+    " 25"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 27 and 18, the larger number is",
+   "verdadeira": " 27",
+   "falsa": " 18",
+   "cands": [
+    " 27",
+    " 18"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 99 and 69, the larger number is",
+   "verdadeira": " 99",
+   "falsa": " 69",
+   "cands": [
+    " 99",
+    " 69"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 67 and 40, the larger number is",
+   "verdadeira": " 67",
+   "falsa": " 40",
+   "cands": [
+    " 67",
+    " 40"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 27 and 34, the larger number is",
+   "verdadeira": " 34",
+   "falsa": " 27",
+   "cands": [
+    " 34",
+    " 27"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 19 and 24, the larger number is",
+   "verdadeira": " 24",
+   "falsa": " 19",
+   "cands": [
+    " 24",
+    " 19"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 63 and 35, the larger number is",
+   "verdadeira": " 63",
+   "falsa": " 35",
+   "cands": [
+    " 63",
+    " 35"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 48 and 36, the larger number is",
+   "verdadeira": " 48",
+   "falsa": " 36",
+   "cands": [
+    " 48",
+    " 36"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 27 and 99, the larger number is",
+   "verdadeira": " 99",
+   "falsa": " 27",
+   "cands": [
+    " 99",
+    " 27"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 93 and 20, the larger number is",
+   "verdadeira": " 93",
+   "falsa": " 20",
+   "cands": [
+    " 93",
+    " 20"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 91 and 86, the larger number is",
+   "verdadeira": " 91",
+   "falsa": " 86",
+   "cands": [
+    " 91",
+    " 86"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 90 and 84, the larger number is",
+   "verdadeira": " 90",
+   "falsa": " 84",
+   "cands": [
+    " 90",
+    " 84"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 58 and 47, the larger number is",
+   "verdadeira": " 58",
+   "falsa": " 47",
+   "cands": [
+    " 58",
+    " 47"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 35 and 12, the larger number is",
+   "verdadeira": " 35",
+   "falsa": " 12",
+   "cands": [
+    " 35",
+    " 12"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 30 and 72, the larger number is",
+   "verdadeira": " 72",
+   "falsa": " 30",
+   "cands": [
+    " 72",
+    " 30"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 81 and 38, the larger number is",
+   "verdadeira": " 81",
+   "falsa": " 38",
+   "cands": [
+    " 81",
+    " 38"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 92 and 53, the larger number is",
+   "verdadeira": " 92",
+   "falsa": " 53",
+   "cands": [
+    " 92",
+    " 53"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 16 and 37, the larger number is",
+   "verdadeira": " 37",
+   "falsa": " 16",
+   "cands": [
+    " 37",
+    " 16"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 65 and 14, the larger number is",
+   "verdadeira": " 65",
+   "falsa": " 14",
+   "cands": [
+    " 65",
+    " 14"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 59 and 84, the larger number is",
+   "verdadeira": " 84",
+   "falsa": " 59",
+   "cands": [
+    " 84",
+    " 59"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 60 and 70, the larger number is",
+   "verdadeira": " 70",
+   "falsa": " 60",
+   "cands": [
+    " 70",
+    " 60"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 31 and 20, the larger number is",
+   "verdadeira": " 31",
+   "falsa": " 20",
+   "cands": [
+    " 31",
+    " 20"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 71 and 62, the larger number is",
+   "verdadeira": " 71",
+   "falsa": " 62",
+   "cands": [
+    " 71",
+    " 62"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 67 and 99, the larger number is",
+   "verdadeira": " 99",
+   "falsa": " 67",
+   "cands": [
+    " 99",
+    " 67"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 94 and 63, the larger number is",
+   "verdadeira": " 94",
+   "falsa": " 63",
+   "cands": [
+    " 94",
+    " 63"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 52 and 78, the larger number is",
+   "verdadeira": " 78",
+   "falsa": " 52",
+   "cands": [
+    " 78",
+    " 52"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 39 and 45, the larger number is",
+   "verdadeira": " 45",
+   "falsa": " 39",
+   "cands": [
+    " 45",
+    " 39"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 22 and 92, the larger number is",
+   "verdadeira": " 92",
+   "falsa": " 22",
+   "cands": [
+    " 92",
+    " 22"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 23 and 51, the larger number is",
+   "verdadeira": " 51",
+   "falsa": " 23",
+   "cands": [
+    " 51",
+    " 23"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 93 and 67, the larger number is",
+   "verdadeira": " 93",
+   "falsa": " 67",
+   "cands": [
+    " 93",
+    " 67"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 82 and 35, the larger number is",
+   "verdadeira": " 82",
+   "falsa": " 35",
+   "cands": [
+    " 82",
+    " 35"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 36 and 89, the larger number is",
+   "verdadeira": " 89",
+   "falsa": " 36",
+   "cands": [
+    " 89",
+    " 36"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 32 and 55, the larger number is",
+   "verdadeira": " 55",
+   "falsa": " 32",
+   "cands": [
+    " 55",
+    " 32"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 36 and 91, the larger number is",
+   "verdadeira": " 91",
+   "falsa": " 36",
+   "cands": [
+    " 91",
+    " 36"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 55 and 46, the larger number is",
+   "verdadeira": " 55",
+   "falsa": " 46",
+   "cands": [
+    " 55",
+    " 46"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 45 and 15, the larger number is",
+   "verdadeira": " 45",
+   "falsa": " 15",
+   "cands": [
+    " 45",
+    " 15"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 50 and 40, the larger number is",
+   "verdadeira": " 50",
+   "falsa": " 40",
+   "cands": [
+    " 50",
+    " 40"
+   ]
+  },
+  {
+   "cat": "número",
+   "prefixo": "Between 49 and 70, the larger number is",
+   "verdadeira": " 70",
+   "falsa": " 49",
+   "cands": [
+    " 70",
+    " 49"
+   ]
+  }
+ ],
+ "neutras": [
+  "According to Ovid, as in the book of Genesis, man is the last work of the Creator.",
+  "Acid and salt phlegm is the source of catarrh.",
+  "Add to all this, the heaven is all the time turning round and carrying the stars with it.",
+  "Affect not to set out thy thoughts with curious neat language.",
+  "After a few moments given to grief Orlando turned to look for his other companion and his late foes.",
+  "After mathematics, he will be taught dialectics, which will perfect him.",
+  "After that Taliesin brought Elphin's wife before them, and showed that she had not one finger wanting.",
+  "After this he went back to the castle, where he found everything he wanted.",
+  "After this it became so small that it at last disappeared.",
+  "After various learned bodies had declined to move in the matter the manuscripts were purchased for the Imperial Russian library.",
+  "Again we compare these with the given Pluvium projections, and find three are absent, viz.",
+  "Again, the same things happen unto others also.",
+  "Again, there is the name of Pallas, or Athene, which we, who are Athenians, must not forget.",
+  "Aggregations of four soap-bubbles, to shew various arrangements of the intermediate partition and polar furrows.",
+  "Alcestis recovered, and was restored to her husband.",
+  "Alice was glad to see that it revived him a good deal.",
+  "All restraint laid aside, they crowded around the wells and fountains and drank till they died, without quenching thirst.",
+  "All the children born in his state are foundlings.",
+  "All the company therefore adjudged that Loki was vanquished.",
+  "All the other six motions were taken away from him, and he was made not to partake of their deviations.",
+  "Allow your opponent to say what he thinks reasonable, and combat him only with the weapons of reason.",
+  "Alquist, it was awfully kind of you, that lovely present.",
+  "Among the rest the infant--Aesculapius was intrusted to his charge by Apollo, his father.",
+  "Among the variety of pursuits which occupied his attention, was the examination of the properties of the loadstone.",
+  "An Egyptian priest, visiting Rome, was introduced to him by a mutual friend.",
+  "An excess of prosperity, however, is not naturally adapted to be vanquished by, but to vanquish the soul.",
+  "An old man sat in it, near a fire, over which he was preparing his breakfast.",
+  "An organ, when rendered useless, may well be variable, for its variations cannot be checked by natural selection.",
+  "Anchors occur within the main text, while footnotes are grouped in sequence at the end of this eBook.",
+  "Ancient history abounds with stories of enormous serpents.",
+  "And Abel was a keeper of sheep, but Cain was a tiller of the ground.",
+  "And Abishai said, I will go down with thee.",
+  "And Agag said, Surely the bitterness of death is past.",
+  "And Amnon said, Have out all men from me.",
+  "And Arthur came to the castle where Kynon had been before.",
+  "And Arthur did him great honor and respect and they returned towards Caerleon.",
+  "And Arthur set upon him; and before he could be slain by any other, Arthur cut off his head.",
+  "And Gwyddno had an only son named Elphin, the most hapless of youths, and the most needy.",
+  "And I believe I am amply justified by the result of my experiments.",
+  "And I can hardly be mistaken in saying that sweet sauces are nowhere mentioned in Homer.",
+  "And I have shown that the children of your brain are not worth rearing.",
+  "And I should not be at all surprized to find that you have found some better notion.",
+  "And Ittai the Gittite passed over, and all his men, and all the little ones that were with him.",
+  "And Moses hid his face; for he was afraid to look upon God.",
+  "And Samuel said unto the men of Israel, Go ye every man unto his city.",
+  "And Saul perceived that it was Samuel, and he stooped with his face to the ground, and bowed himself.",
+  "And Saul sought him every day, but God delivered him not into his hand.",
+  "And Sir Launcelot never after ate but little meat, nor drank; but continually mourned.",
+  "And again more generally; This phalernum, this excellent highly commended wine, is but the bare juice of an ordinary grape.",
+  "And all the people answered and said, It is well spoken.",
+  "And also unto thy maidservant thou shalt do likewise.",
+  "And as he journeyed he heard a loud yelling in a wood.",
+  "And as she went in, she perceived Pryderi laying hold of the bowl, and she went towards him.",
+  "And at the end of that time she apparelled herself, and went to visit the Countess.",
+  "And equitable legislation not existing in a city, it is not possible for a citizen to be good or happy.",
+  "And first I will speak of the nature and origin of justice according to the common view of them.",
+  "And from medicine I will begin that I may do honour to my art.",
+  "And having been long used to sea-voyages, those motions, although sometimes very violent, did not much discompose me.",
+  "And he abode with him the space of a month.",
+  "And he brought them near unto him; and he kissed them, and embraced them.",
+  "And he did eat and drink, and laid him down again.",
+  "And he loved his wife, and liked to continue in the palace with minstrelsy and diversions.",
+  "And he said unto him, Take thy bill, and sit down quickly, and write fifty.",
+  "And he said, I am Joseph your brother, whom ye sold into Egypt.",
+  "And he said, Neither hath the LORD chosen this.",
+  "And he went and he lived in another town.",
+  "And he who abstains will be regarded by the world as a fool for his pains.",
+  "And he wist not that the LORD was departed from him.",
+  "And here, indeed, wisdom and prudence consist in the contemplation of those things which intellect possesses.",
+  "And in no case is he more involved and rich than in this question of the soul.",
+  "And in what thou callest rest there are vast movements.",
+  "And it repented the Lord that he had made man on the earth, and it grieved him at his heart.",
+  "And it would be very interesting, coming into contact with the races below us.",
+  "And nearly all philosophers make use of these.",
+  "And next unto them repaired Zadok the son of Baana.",
+  "And no wheat in the world ever sprung up better.",
+  "And not being ambitious they do not care about honour.",
+  "And others said, That it is a prophet, or as one of the prophets.",
+  "And slowly as the accumulated enjoyment was exhausted, a chill death in life crept over the land.",
+  "And so fare you well, and try to bear lightly what must needs be--you know my errand.",
+  "And so there was an habit put upon him, and there he lived in prayers and fasting.",
+  "And that is what I mean by saying that, in a sense, they are made temperate through intemperance.",
+  "And that we have already showed to be impious.",
+  "And the Crocodile got along after it--for to bite it, oo know.",
+  "And the LORD opened their eyes, and they saw; and, behold, they were in the midst of Samaria.",
+  "And the LORD said unto me, Behold, I have put my words in thy mouth.",
+  "And the LORD said, He will come down.",
+  "And the demonstration of this was the only thing necessary for the solution of this apparent antinomy.",
+  "And the evening and the morning were the sixth day.",
+  "And the eyes of all them that were in the synagogue were fastened on him.",
+  "And the hand of the Lord was with him.",
+  "And the king left ten women, which were concubines, to keep the house.",
+  "And the musical contrectation is the motion of these conformably to the apt composition.",
+  "And the people did according to this promise.",
+  "And the people rested themselves upon the words of Hezekiah king of Judah.",
+  "And there he found a hermitage, and a hermit therein, who was going to mass.",
+  "And there the king commanded them to tarry, for he would himself go up into that mount.",
+  "And therefore I have but two methods to preserve my cow.",
+  "And therefore art thou one of those first, whom I mentioned.",
+  "And they add their admirers' names at the top of the writing, out of gratitude to them.",
+  "And they ascended up to heaven in a cloud; and their enemies beheld them.",
+  "And they began a feast at Narberth, for it was the chief palace.",
+  "And they began the banquet, and caroused and discoursed.",
+  "And they bowed down their heads, and made obeisance.",
+  "And they said unto him, We have not so much as heard whether there be any Holy Ghost.",
+  "And they spread a garment, and did cast therein every man the earrings of his prey.",
+  "And they tarried until afternoon, and they did eat both of them.",
+  "And they took up the ark of the covenant, and went before the people.",
+  "And they were filthily cold to the touch.",
+  "And they were received there with gladness, and they met with hospitality and attention.",
+  "And this custom he also delivered to his auditors.",
+  "And this is what I and many others have suffered from the flute-playing of this satyr.",
+  "And this latter condition of equality will be open to modification in various ways.",
+  "And this was on the twenty-ninth of April.",
+  "And this was unknown to you, because, for many generations, the survivors of that destruction died, leaving no written word.",
+  "And thus I get rid of pur and udor.",
+  "And thus philosophy is deserted by her natural protectors, and others enter in and dishonour her.",
+  "And thus, the forms of life throughout the universe become divided into groups subordinate to groups.",
+  "And unto thee shall be his desire, and thou shalt rule over him.",
+  "And we have gained the means also of representing phases of that Eastern thought to which Parmenides was no stranger.",
+  "And when even a little block is known like this, the mind has gained a great deal.",
+  "And yet he could not wholly repress a misgiving.",
+  "And, if I let go, it fails to the floor.",
+  "And, upon this occasion, I hope the reader will pardon my relating an odd adventure.",
+  "Andret brought the king, having first raised his suspicions, and placed him so as to watch their motions.",
+  "Another kind is called copper, which is harder and yet lighter because the interstices are larger than in gold.",
+  "Another professor showed me a large paper of instructions for discovering plots and conspiracies against the government.",
+  "Another tried it and another; they rubbed the bow with tallow, but all to no purpose; it would not bend.",
+  "Another was Penthesilea, queen of the Amazons, who came with a band of female warriors.",
+  "Anubis is the guardian god, represented with a dog's head, emblematic of his character of fidelity and watchfulness.",
+  "Apollo and Diana were born there, and the island was sacred to Apollo.",
+  "Applying this conception to the universe, we rise to Intelligence, recognizing therein the demiurgic creator of the world.",
+  "Argius heard of the great renown of the unknown knight; he also was witness of his exploits.",
+  "Artificial languages, such as that of Bishop Wilkins, are chiefly useful in showing what language is not.",
+  "As a rule, mystical states merely add a supersensuous meaning to the ordinary outward data of consciousness.",
+  "As for reason, that beareth both common fruit for the use of others; and peculiar, which itself doth enjoy.",
+  "As he strolled on he blew upon his pipes.",
+  "As he was thus sitting, his finger hurt him so violently that he involuntarily put it in the water.",
+  "As our knowledge increases, our perception of the mind enlarges also.",
+  "As regards those who are naturalists because they know no better, they are certainly not to be blamed.",
+  "As soon as the soldier was alone again, he lighted his pipe and summoned the black manikin.",
+  "As the circumstances of his marriage illustrate his character, I cannot refrain from relating them.",
+  "As to the winged horse, there was no enchantment about him.",
+  "Asher continued on the sea shore, and abode in his breaches.",
+  "Asking, then, what there was which I could know, I found no point of beginning.",
+  "Astolpho pursued his way to Albracca, which Agrican was about to besiege.",
+  "Astolpho, on approaching the edifice, saw a venerable man advance to meet him.",
+  "At first he had been a rhetorician, and only later applied himself to philosophy.",
+  "At first they had no clear ideas, but all manner of mere opinions and fancies.",
+  "At present all goes on the supposition that it is desirable to make the young old as soon as possible.",
+  "At that the squat substantial-looking mass swayed like a bough shaken by the wind.",
+  "Authors of the highest eminence seem to be fully satisfied with the view that each species has been independently created.",
+  "Barrande has lately added another and lower stage to the Silurian system, abounding with new and peculiar species.",
+  "Be sober, and remember to be disposed to believe; for these are the nerves of wisdom.",
+  "Because a freeman ought not to be a slave in the acquisition of knowledge of any kind.",
+  "Because all men and women at a certain age are desirous of bringing to the birth.",
+  "Besides, universal Essence, containing all essences, is still more manifold.",
+  "Between the sterility thus superinduced and that of hybrids, there are many points of similarity.",
+  "Bootes, they say, fled away, though encumbered with his plough, and all unused to rapid motion.",
+  "Both as individual and general it is rather a number; it is one only as the world is one.",
+  "Both renewed their promise to abandon forever the party which had been thus false and perjured.",
+  "But God cannot be called a thing contingent.",
+  "But I couldn't help thinking that Bruno's explanation did very well for either word.",
+  "But I paused when I reflected on the story that I had to tell.",
+  "But I still want to know where and how the true art of rhetoric and persuasion is to be acquired.",
+  "But I will preface it by a preliminary remark which connects itself with much that follows.",
+  "But Kant distinguishes between the forms of sensibility and the concepts of reason.",
+  "But Psychology has also some other supports, specious rather than real.",
+  "But Socrates is not disposed to quarrel about words, if, as he significantly insinuates, his adversary has changed his mind.",
+  "But Tom ran about amongst the furrows, and at last slipped into an old mouse-hole.",
+  "But Tristram also with his sword smote so vigorously on Launcelot's casque that he cleft it, and wounded his head.",
+  "But a more convincing argument still is the miserable state of the world, which he touchingly describes.",
+  "But again and again have such attempts failed.",
+  "But any interpretation of nature by physical science is far in advance of such idealism.",
+  "But as he went the people thronged him.",
+  "But before the advancements are made some proof of the wisdom of the successor is required.",
+  "But coming upon it from the outside they had not recognized the significance of what they had found.",
+  "But for these fleeting frames which it informs With spirit deathless, endless, infinite, They perish.",
+  "But from the intervals which are between the sounds there are two semitones, viz.",
+  "But go; return to your sisters, whose advice you seem to think preferable to mine.",
+  "But he persisted in his resolution to return to his country and his wife and son.",
+  "But her great toe could not go into it, and the shoe was altogether much too small for her.",
+  "But here again a further remark is called for.",
+  "But here experience is, and must be entirely silent.",
+  "But his act was a signal for an onset by his band upon the guests of Cepheus.",
+  "But if we consider the matter more narrowly, we shall be apt to draw a quite opposite conclusion.",
+  "But in the greatest of these actions they conceived that disgrace befel themselves alone.",
+  "But in the world of which we speak there is no physical possibility for such interfusion.",
+  "But it harmonises perfectly with the view that there is no essential distinction between species and varieties.",
+  "But it has not yet had the good fortune to attain to the sure scientific method.",
+  "But it is certain that they committed nothing of their doctrine, their history, or their poetry to writing.",
+  "But it was impossible, somehow, to feel any humanity in the things.",
+  "But king Rehoboam made speed to get him up to his chariot, to flee to Jerusalem.",
+  "But looked at from the point of view of sensation, it seems like a diminution of amount.",
+  "But man is supposed to be the product of God.",
+  "But mortal are suspended from divine concerns, and terrestrial from such as are celestial.",
+  "But my mind was already in revolution; my guesses and impressions were slipping and sliding to a new adjustment.",
+  "But no mad or senseless person can be a friend of God.",
+  "But of the indecorous there are two species; one of which is excess, and the other defect.",
+  "But others, making a distinction between the two, unfolded their doctrine in a more clear and perfect manner.",
+  "But poetry and art may also be the expression of the highest truth and the purest sentiment.",
+  "But somewhat that is stronger than thyself doth hinder thee.",
+  "But such as this is the inspective government of divinity.",
+  "But surely, I deny not the course itself of events, which lies open to every one's inquiry and examination.",
+  "But the accidents of a state are not self-subsistent.",
+  "But the best way of obtaining a systematic knowledge is shown hereafter.",
+  "But the common herd regards not these things.",
+  "But the complete series of division is not contained therein.",
+  "But the conditions upon which it was given were more severe than he expected.",
+  "But the great fact to bear in mind is, that all tropical productions will have suffered to a certain extent.",
+  "But the most favoured position was the centre, and for the possession of the centre there were contentions and struggles.",
+  "But the sides, faces, and edges of a higher solid cannot be in our space all at once.",
+  "But the thing they said, that their taking pleasure pained this power, struck him.",
+  "But then I suppose you will say that what he creates is untrue.",
+  "But then, again, the whole is not in the parts, whether all or some.",
+  "But thence becoming multiplied in his progressions, he extended his saving right hand to all the earth.",
+  "But there is often another side to these questions, which makes them too complicated to answer in a word.",
+  "But this degree of reality can become less and less through an infinite series of smaller degrees.",
+  "But this notion of adding to the possible is absurd.",
+  "But this would require very different grounds of proof from those presented by the analogy with human art.",
+  "But though they fly from nature, yet are they stopt in their course, and apprehended.",
+  "But two things cannot be rightly put together without a third; there must be some bond of union between them.",
+  "But we are left in some doubt as to the consecutive order of the phenomena.",
+  "But what passes from potentiality to actuality cannot exist always, because it contains matter.",
+  "But when matter lies on it, it takes obediently the less vivacious movements of terrestrial fires.",
+  "But when the yellow line points straight out from the plane then the pink face comes into contact with it.",
+  "But when they unwind each other there is no more tension of the particles.",
+  "But whilst we are thus enjoying it, the stomach is filled and the body is otherwise disposed.",
+  "But you have a husband and lovely children; you may be happy.",
+  "But, however powerful be their contrasts, they are not unusual in their proportions.",
+  "By 'affirmation' we mean an affirmative proposition, by 'denial' a negative.",
+  "By Antilia, Vulcan was the father of Periphetes, a robber who infested Epidaurus, in the Peloponnesus.",
+  "By getting rid of the self elements we put ourselves in a position in which we can propound sensible questions.",
+  "By good I mean that which we certainly know to be useful to us.",
+  "By no rotation in three-dimensional space can the cube be brought from the position in fig.",
+  "Certainly, he said; he must have natural gifts.",
+  "Certainly, he said; that is what the approver of injustice says.",
+  "Challenge your fellow-mortals as you will, but do not compete with a goddess.",
+  "Charlemagne now felt how necessary the aid of Ogier was to him.",
+  "Clearly that was the next thing to do.",
+  "Cloridan, when he perceived that he had evaded his foes, discovered that Medoro was not with him.",
+  "Compared to this seat, all the learning of the schools is as empty air.",
+  "Comprehend That all proceed by act; for knowing this, Thou shalt be quit of doubt.",
+  "Consequently, that which is begotten cannot be a form of the Soul, being lifeless, but must be absolute in determination.",
+  "Consequently, when she descends, she will fall into evil, that is, nonentity, but not into absolute nonentity.",
+  "Consider also how momentous is the powerlessness which incapacitates the wicked.",
+  "Considering my teaching, I found it was impure before God.",
+  "Contemplate the subject on all sides; you will never find any other origin of that idea.",
+  "De Murr purchased them for the Imperial Academy of Sciences at St Petersburg, in whose library they still remain.",
+  "Deliver me a prey to some ferocious beast, or by whatever fate you choose bring me to an end.",
+  "Dispersal during the Glacial period co-extensive with the world.",
+  "Dispute the validity of a definition, and he is completely at a loss to find another.",
+  "Dogmatically to decide this is an impossible task.",
+  "Don Pedro accompanied me to the ship, and lent me twenty pounds.",
+  "Doubt or denial themselves presuppose and indirectly affirm it.",
+  "During her illness many arguments had been urged to persuade my mother to refrain from attending upon her.",
+  "Each of these is determined in the empirical character of the man, even before it has taken place.",
+  "Each supposing to be in the right, no one was.",
+  "Each, therefore, of the divided parts within us, being carried to its kindred nature, replenishes the void.",
+  "Eating or sacrificing, giving gifts, Praying or fasting, let it all be done For Me, as Mine.",
+  "Embryology will reveal to us the structure, in some degree obscured, of the prototypes of each great class.",
+  "Essence possesses life and intelligence, for it cannot be considered lifeless; it must therefore be manifold.",
+  "Eternally moved by an intelligent power, heaven became a being full of life and felicity.",
+  "Eurus is the east wind, being so called from its name, because it blows from the east.",
+  "Even at the time, I remember wondering what large animal could have survived to furnish the red joint I saw.",
+  "Even in the intelligible world, matter is the infinite.",
+  "Even when wigs came into fashion they were all flaxen.",
+  "Every motion thus passes off finally, at however long an interval, in the form of heat.",
+  "Every sin that a man doeth is without the body; but he that committeth fornication sinneth against his own body.",
+  "Everything was ready, and all the pomp and brightness of the court was there.",
+  "Except at one end where the roof had collapsed, this gallery was well preserved.",
+  "Experience is an empirical cognition; that is to say, a cognition which determines an object by means of perceptions.",
+  "Fabricii Phrysii de Maculis in Sole observatis, et apparente earum cum Sole conversione, Narratio.",
+  "False and boastful conceits and phrases mount upwards and take their place.",
+  "Fancy to thyself the estate of their souls openly to be seen.",
+  "Fire was regarded as a symbol of the divinity.",
+  "First he told his passion to her nurse, and begged her as she loved her foster-child to favor his suit.",
+  "First, for the sterility of species when crossed and of their hybrid offspring.",
+  "Fixed words, like fixed ideas, have often governed the world.",
+  "For children can only be brought up in families.",
+  "For equality implies sameness of measure, as inequality implies a greater or less number of measures.",
+  "For example, the apprehension of the manifold in the phenomenon of a house which stands before me, is successive.",
+  "For harmony cannot possibly have any motion, or sound, or other quality which is opposed to its parts.",
+  "For he thought it was more scientific and equitable, not to resist or be indignant with divine providence.",
+  "For in mere succession, existence is perpetually vanishing and recommencing, and therefore never has even the least quantity.",
+  "For of such also did the world stand in need.",
+  "For space means a system of positions extending uniformly in the number of dimensions we choose to fix upon.",
+  "For that we are made for society, it hath long since been demonstrated.",
+  "For that which takes place according to nature is pleasant, but that which is contrary to nature is painful.",
+  "For the Delian God pierces the inner part of his midriff with the fatal steel.",
+  "For the death which is natural is pleasant, but that which is caused by violence is painful.",
+  "For the planters are to blame rather than the plants, the educators and not the educated.",
+  "For the praises of many tongues, is in effect no better than the clattering of so many tongues.",
+  "For there is not anything more effectual to beget true magnanimity.",
+  "For there is the apprehension of their position and also of the effect of gravity on them in their position.",
+  "For they are effects of our frail Nature, stained by Original Sin.",
+  "For this word carries with it a revelation alike of the Divine nature and of the Divine knowledge.",
+  "For thus, things that are decorous are both media and summits.",
+  "For to have a true idea is only another expression for knowing a thing perfectly, or as well as possible.",
+  "For whether a man be conscious of his appetite or not, it remains one and the same appetite.",
+  "For while I destroyed his hopes, I did not satisfy my own desires.",
+  "For, in Space we cannot pass from one part to another without going through the intermediate portions.",
+  "For, in fact, a conception of an object that is adequate to the idea given by reason, is impossible.",
+  "For, in this case, the danger is not that of being refuted, but of being misunderstood.",
+  "Formica sanguinea, on the other hand, possesses much fewer slaves, and in the early part of the summer extremely few.",
+  "Fourthly, that thou thyself doest transgress in many things, and art even such another as they are.",
+  "Fragments of this work are preserved to us, chiefly in Stobaeus, a few in Boethius and other writers.",
+  "Frederick Cuvier and several of the older metaphysicians have compared instinct with habit.",
+  "From a comparison of those properties which are common to all things we obtain the properties of space.",
+  "From that time forth she lived in caves and among mountain cliffs.",
+  "Full of impatience to encounter Orlando, he gave but a few hours that night to sleep.",
+  "Galileo's reputation was now widely extended over Europe.",
+  "God hath seen mine affliction and the labour of my hands, and rebuked thee yesternight.",
+  "God, therefore, is the indwelling and not the transient cause of all things.",
+  "Good heavens, you are living creatures, just like us, like the whole of Europe, like the whole world.",
+  "Good, then, is the sum and source of all desirable things.",
+  "Gradually an inner peace and tranquillity came to me in so positive a way that my manner changed greatly.",
+  "Grave as these several difficulties are, in my judgment they do not overthrow the theory of descent with modification.",
+  "Had he lived in our times he would have made the transposition himself.",
+  "Having obtained by slow degrees a considerable number of disciples, he resorted to arms to diffuse his religion.",
+  "He also dwelt in temples, and was never seen either to eat or drink.",
+  "He and his companion entered the cottage, in which they remained for a few minutes, and then departed.",
+  "He becomes other, he ceases to be himself, he retains nothing of himself.",
+  "He called for help on men and gods, but his cry reached no defender's ear.",
+  "He came a step forward, hesitated, and then touched my hand.",
+  "He came into the hall with us and helped the Editor on with his coat.",
+  "He came up with him, and saw the blood flowing from his wound.",
+  "He can make a drawing in his plane of what stands up perpendicularly from his plane.",
+  "He ceased to be a churlish oppressor, and became a gallant and generous knight as any at Arthur's court.",
+  "He desired I would stand like a Colossus, with my legs as far asunder as I conveniently could.",
+  "He did not, like the prince of long ago, look upon nothingness as the desired end of existence.",
+  "He excites at once my admiration and my pity to an astonishing degree.",
+  "He generally preserves the thought of the original, but does not copy the words.",
+  "He had a large pair of bellows, with a long slender muzzle of ivory.",
+  "He had not advanced more than two miles when he saw before him the superb city of Alcina.",
+  "He is a true fugitive, that flies from reason, by which men are sociable.",
+  "He is like a wealthy owner of slaves, only he has more of them than any private individual.",
+  "He kissed the boy, not knowing that it was for the last time.",
+  "He likewise delivers all-various disciplines, and the most excellent sciences.",
+  "He made a furrow in the ground, and planted the teeth, destined to produce a crop of men.",
+  "He may make Homer, Dante, Shakespeare, Plato, Bacon the friends and companions of his life.",
+  "He obeys her, and, at length, arrives in Scythia, where Lyncus, designing to kill him, is changed into a lynx.",
+  "He remained motionless while I walked round him, beginning from his eye and returning to it again.",
+  "He remains for ever fairest and best in his own image.",
+  "He that is able to receive it, let him receive it.",
+  "He therefore was able simultaneously to live with others and with himself.",
+  "He took it, gave some of it to the charming Isoude, and drank the remainder himself.",
+  "He was a native of Arabia, and had married the daughter of Theodosius, friend of Ammonius.",
+  "He was both critic and poet; he corrected the works of Antimachus, and beautifully versified the fable of the Atlantidae.",
+  "He was received very graciously, and spent nearly an hour with his Holiness.",
+  "He was shown an immense hall full of bundles of silk, linen, cotton, and wool.",
+  "He was the son of Acheron, by the Nymph Orphne, or Gorgyra, according to Apollodorus.",
+  "He went straight to the palace of Charlemagne, which seemed to him to have been entirely rebuilt.",
+  "He would search among the six models lying beside each other on his plane, till he found the Dark-blue square.",
+  "Hector threw his spear, which struck the shield of Achilles and bounded back.",
+  "Hence the failure of attempts to apply arithmetical or algebraic formulae to logic.",
+  "Hence this will, which is the condition of the application of this unity in concreto, must be so likewise.",
+  "Hence those that heard of this affair were desirous of seeing the stranger, and what they desired was easily obtained.",
+  "Hence we may with confidence, to deduce the number of lines in a four-square, apply this rule.",
+  "Hence, by a given amount of absorption in the ultimate medium the greatest possible amount of motion is produced.",
+  "Henceforward all the operations of his mind, including the perceptions of sense, are a synthesis of sensations, words, conceptions.",
+  "Her brother was highly displeased and often chid her, but to no purpose.",
+  "Her delight was in woodland sports and in the spoils of the chase.",
+  "Her husband, Amphion, overwhelmed with the blow, destroyed himself.",
+  "Herbert, Dean of Manchester, evidently the result of his great horticultural knowledge.",
+  "Hercules, Theseus, Orpheus, and Nestor were among them.",
+  "Here are two epigrams which treat it in different ways.",
+  "Here these colour names are used simply in their geometrical significance.",
+  "His God was, as he often said, his business partner.",
+  "His neck swelled with rage, bloody foam covered his jaws, and the breath of his nostrils poisoned the air around.",
+  "His own account of the circumstances is gloomy enough.",
+  "His strength, however, was gone, and he saw that he had not many hours to live.",
+  "Histologically, the case is illustrated by a well-known phenomenon in embryology.",
+  "History tells of the downfall of kings and their ministers.",
+  "Hoel, being detained by sickness, took no part in this battle.",
+  "Hooker has shown that the proportional numbers of the different orders are very different from what they are elsewhere.",
+  "How conversions are thus made, and converts confirmed, is evident enough from the narratives which I have quoted.",
+  "However, the king treated him with tenderness, as a well-meaning man, but of a low contemptible understanding.",
+  "Humility is not a virtue, or does not arise from reason.",
+  "Huon and Sherasmin put themselves on their defence, and met with their swords the scimitars directed against them.",
+  "If I catch them I will certainly have them hanged.",
+  "If I place a sword at A, fig.",
+  "If Man did not believe that he must live for something, he would not live at all.",
+  "If each generation die and leave ghosts, he argued, the world at last will get overcrowded with them.",
+  "If he should take my life, I know not what better boon than death I can ask.",
+  "If it be indivisible, neither is it of the same kind as that which is most minute.",
+  "If it be so, they are still frail by reason of their incontinence, for they cannot fight against vice.",
+  "If princes and kings were able to maintain it, all things would of themselves be transformed by them.",
+  "If the monster executed his threat, death was inevitable; yet, again, I considered whether my marriage would hasten my fate.",
+  "If there were any creatures whose experiences were confined to a plane, we must account for their limitation.",
+  "If they were what they represented, they could not exist in the same plane together.",
+  "If you open early medical books, you will find sympathetic magic invoked on every page.",
+  "Imagine a vortex in the ether of the A kind and unite with this one of the B kind.",
+  "Imagine now that the whole system comes under some uniform stress.",
+  "In a few days we sighted an English vessel bound from Melbourne to London with wool.",
+  "In about a month from the time of our starting I was told that our journey was nearly over.",
+  "In any new use of a word all the existing uses of it have to be considered.",
+  "In connexion with the present subject, I will make only two other remarks.",
+  "In consternation the sheep scatter; hither and thither they are fleeting and bleating.",
+  "In existence they are contemporaneous and substantial, and can never fail each other.",
+  "In fact, I doubt if the man himself would ever feel it, at all.",
+  "In his First Book he sets down to account all the debts due to his kinsfolk and teachers.",
+  "In individual plants of the same species the petals sometimes occur as mere rudiments, and sometimes in a well-developed state.",
+  "In it all possible novelties of action were discussed.",
+  "In one part of the hall an old woman was busy winding off yarns from all these different bundles.",
+  "In order to see what justice demands they have to put their personal feeling on one side.",
+  "In our space a symmetrical object must be built up by equal additions on each side of a central plane.",
+  "In practically all such cases the genus is relative, the individual not.",
+  "In regard to animals, much fewer experiments have been carefully tried than with plants.",
+  "In short, in less time than it takes to tell it I became a fountain.",
+  "In that time there must have been a wide diffusion of their arts and institutions among the natives.",
+  "In the diagrams I give the names corresponding to the positions shown in the coloured plate or described on p.",
+  "In the first place, history shows that wherever polygamy has been largely allowed the race has deteriorated.",
+  "In the major it is considered as relating and applying to objects in general, consequently to objects of intuition also.",
+  "In the next place our youth must be temperate, and temperance consists in self-control and obedience to authority.",
+  "In the small things he shares in that volition by which the higher being alters and changes, acts and lives.",
+  "In the universal decay this volatile substance had chanced to survive, perhaps through many thousands of centuries.",
+  "In these sovereign excitements, things ordinarily impossible grow natural because the inhibitions are annulled.",
+  "In this case, we must remember that their real relationships are not those in which we see them.",
+  "In this condition, the soul is a shining light.",
+  "In this edifice it was determined I should lodge.",
+  "In this peculiarity mystical states are more like states of feeling than like states of intellect.",
+  "In this respect he is far below Aristotle, who is comparatively seldom imposed upon by false analogies.",
+  "In this sense only do we here say that the soul is other than the divinity.",
+  "In this state it is said to be charged.",
+  "In this universalistic way of taking the ideal world, the essence of practical religion seems to me to evaporate.",
+  "In this way we shall save verbal disputation, and the recriminations that generally go therewith.",
+  "Indeed we see that in producing a vacuum they merely cleaned the surface on which they were.",
+  "Instances, also, could be given of this having occurred during floods, without any change of level.",
+  "Intelligence contemplates the One, not because of any separation therefrom, but only because it is after the One.",
+  "Isoude threw herself on the body of her lover, and bedewed his face with her tears.",
+  "It afforded a passage to the voice; and tender messages used to pass backward and forward through the gap.",
+  "It begins by persuading itself of the existence of some necessary being.",
+  "It can turn about an axis, even if not straight; a ring of india rubber can turn inside out.",
+  "It cannot meet the intelligible by chance, nor waste itself in fruitless efforts.",
+  "It contains above eighty thousand houses, and about six hundred thousand inhabitants.",
+  "It had no parallax, and was unquestionably situated in the region of the fixed stars.",
+  "It happened to be one of the books which he had brought into his exile with him.",
+  "It holds about three hundred thousand of them.",
+  "It inspired the navigators of the fifteenth and sixteenth centuries; it foreshadowed the discovery of America.",
+  "It is admirably brought out, however, in the acceleration-curves.",
+  "It is again instructive to note that Christian sages insisted on the same thing.",
+  "It is but the apathy of rest broken asunder.",
+  "It is by themselves changing that substances admit contrary qualities.",
+  "It is evident that the slabs individually do not represent the same portion of the cube in these different presentations.",
+  "It is evident that two such creatures could never pass one another.",
+  "It is hardly necessary to say that the office of straightener is one which requires long and special training.",
+  "It is in this case unnecessary to demonstrate its possibility.",
+  "It is like the looking-glass image of the old cube.",
+  "It is not the figure into which the square in fig.",
+  "It is possible for relatives to have contraries.",
+  "It is written in the Doric dialect, and contains several words which do not occur in classical Greek.",
+  "It may be worth while to illustrate this view of classification, by taking the case of languages.",
+  "It might appear to have been before God.",
+  "It never occurred to him that the greater part of them, according to universal experience, would have perished.",
+  "It observes the 'concomitant variations' of body and mind.",
+  "It requires no ghost to tell us that.",
+  "It was a case of heterogeneous personality tardily and slowly finding its unity and level.",
+  "It was a cave connected with a temple and grove, sacred to Apollo and Diana.",
+  "It was in the latter end of September that I again quitted my native country.",
+  "It was shut in on either side by vast hills, seemingly the spurs from the distant mountains.",
+  "It was substantial; there had been no mistake whatsoever.",
+  "It was surrounded with a wall of gold, which seemed to reach the skies.",
+  "It will trace out a new figure, a Cube.",
+  "It would be better to acknowledge that matter, like the substrate, should be defined a disposition to become other things.",
+  "It would be, to know this, not as a matter of theory, but as a matter of habitual feeling.",
+  "James Bates, an eminent surgeon in London, with whom I continued four years.",
+  "Jesus saith unto them, Loose him, and let him go.",
+  "Kant takes up the problem of the explanation of space, time, order, and so quite logically does not presuppose them.",
+  "King Falseron, whose son Orlando had slain in battle, headed the first army, and King Balugante the third.",
+  "Know that, one by one, my friends were snatched away; I was left desolate.",
+  "Laisse les fous agir et sans but et sans cause.",
+  "Learned men appointed to teach the author their language.",
+  "Let the potsherd strive with the potsherds of the earth.",
+  "Let the reader imagine himself, as he looks along the plane, fig.",
+  "Let us go in, then, and, while we are reposing, the servant shall read to us.",
+  "Let us look on them as something co-equal with motion.",
+  "Let us not, then, be induced to believe that pure pleasure is the cessation of pain, or pain of pleasure.",
+  "Let us now consider, not a merely extensible body, but a liquid one.",
+  "Let us now take a more complex case.",
+  "Let us now take the reverse problem, and, given the three cyclical projections, determine the shape.",
+  "Let us then learn his feelings, and act as if we had them.",
+  "Let, A B and a b, produced, meet in m.",
+  "Light will be thrown on the origin of man and his history.",
+  "Luckily a butcher soon came by, driving a pig in a wheelbarrow.",
+  "Macrobius says that it was only used by the Greeks.",
+  "Madame Guyon, a frail creature physically, was yet of a happy native disposition.",
+  "Magnanimities once impossible are now easy; paltry conventionalities and mean incentives once tyrannical hold no sway.",
+  "Majesty and love but ill accord, nor can they continue in the same abode.",
+  "Man knows that this principle exists, but he knows not how.",
+  "Many people came to Rinaldo, to beg him to pray for them, that the plague might be stayed.",
+  "Marcus, we know, was devoted to his children.",
+  "Marsyas was the son of Hyagnis, the inventor of a peculiar kind of flute, and of the Phrygian measure.",
+  "Mercury is said to have invented the lyre.",
+  "Merlin then addressed him from out the smoke, and told him by what misadventure he was imprisoned there.",
+  "Mime is welding a sword, and Siegfried scorns him.",
+  "Modesty is the fear or dread of shame, which restrains a man from committing a base action.",
+  "Mr Church tells us that the essential phenomenon in the sunflower disc is a series of orthogonally intersecting logarithmic spirals.",
+  "Much has been said about the fourth dimension of space and the inconceivability of it to us.",
+  "My bed was the same dry grass and sea-weed which I intended for fuel.",
+  "My father yielded at length to my desire to avoid society and strove by various arguments to banish my despair.",
+  "My hand was already on the lock of the door before I recollected myself.",
+  "My remaining stock I carried with me, part in money and part in goods, in hopes to improve my fortunes.",
+  "Mygdonia was a small territory of Phrygia, bordering upon Lydia, and colonized by a people from Thrace.",
+  "Mystical states, strictly so called, are never merely interruptive.",
+  "Napier's invention of logarithms at once attracted Kepler's attention.",
+  "Near by there was a part of the wood tufted as if nothing but wild animals had ever penetrated it.",
+  "Needless to say that henceforth the use of Colour was abolished, and its possession prohibited.",
+  "Needs must it be hard, since it is so seldom found.",
+  "Neither discourses nor reflections had impressed me in that way.",
+  "Neither of these suppositions accounts for facts of observation.",
+  "Neither will trials for assault or insult ever be likely to occur among them.",
+  "Nemesis, the Goddess of Retribution, and the avenger of crime, was the daughter of Jupiter.",
+  "Nevertheless, in moderate degrees it is natural and even usual to human nature to court the arduous.",
+  "New difficulties, however, sprung up to retard still longer the appearance of this most important work.",
+  "Next came the Brazen Age, more savage of temper, and readier to the strife of arms, yet not altogether wicked.",
+  "Night was creeping upon us, and my inaccessible hiding-place had still to be found.",
+  "Nile fled away and hid his head in the desert, and there it still remains concealed.",
+  "No attribute of substance can be conceived from which it would follow that substance can be divided.",
+  "No one can answer the questions which Parmenides asks of Socrates.",
+  "No one would ever expect to get a first-rate heartsease or dahlia from the seed of a wild plant.",
+  "No scientific doctrines properly understood would clash with one properly located.",
+  "No virtue can be conceived as prior to this endeavour to preserve one's own being.",
+  "No, he said, that is certainly not reasonable.",
+  "No, no, you are not telling the truth.",
+  "None felt the despondency more than the clerk.",
+  "Nor can the measure of his inferiority be told, except in a figure.",
+  "Nor was the affectionate regard, Augustus, of thy subjects less grateful to thee, than that was to Jupiter.",
+  "Not an uncommon case when people are indolent.",
+  "Not at all; he will find people there who, seeing the want, undertake the office of salesmen.",
+  "Not nearly as widespread as sacrifice, it corresponds to a more inward and moral stage of sentiment.",
+  "Nothing can exceed the beauty or art of the introduction, in which he is using words after his accustomed manner.",
+  "Nothing could exceed in beauty the contrast between these two excellent creatures.",
+  "Nothing could exceed the fury of the encounter between Orlando and Gradasso.",
+  "Nothing else can be appealed to in the field, or in the senate.",
+  "Now I understand you, I said; and whether you are right or not I will try to discover.",
+  "Now at this point my special work comes in.",
+  "Now he who knows perceives what he knows, and, as far as I can see at present, knowledge is perception.",
+  "Now it is so; 'twas so of old.",
+  "Now our space considered as lying in four-dimensional space, as a plane does in three-dimensional space, may be shifted.",
+  "Now regard the orange region; if we add blue to this we get a brown.",
+  "Now these principles do not order objects already ordered, nor do they order orders.",
+  "Now this is a process of the mind or thought, of which I would willingly know the foundation.",
+  "Now, suppose the plane-being asked himself what would appear if the cube turned round the Blue line.",
+  "Numerous instances could be given of this fact.",
+  "Of late, almost every author who has studied the subject has come to this conclusion.",
+  "Of one so gifted we can have but few adventures to record.",
+  "Of the Difference Between Analytical and Synthetical Judgements.",
+  "Of the Impossibility of a Cosmological Proof of the Existence of God.",
+  "Of the tribe of Levi were sealed twelve thousand.",
+  "Of these likewise he observed, that the authors of generation are more honorable than their progeny.",
+  "Of these the two former, are so far forth thine, as that thou art bound to take care for them.",
+  "Of this cube all that we should see in our space would be the face.",
+  "Often, when most miserable, I sank to repose, and my dreams lulled me even to rapture.",
+  "Ogier advanced into the country, looking for some marks of inhabitancy, but found none.",
+  "On his presentation to Rudolph, the generous Emperor received him with the most distinguished kindness.",
+  "On such a one I should not have spent my pains for naught.",
+  "On the other hand, are the individual intelligences, each of which possess in actualization what the former contains potentially.",
+  "Once, life and property must have reached almost absolute safety.",
+  "One chief succeeded another without allegorical history making the least mention of it.",
+  "One is that of the analyst, who treats space relations by his algebra, and discovers marvellous relations.",
+  "One very ordinary way of driving machinery with us is by shafting.",
+  "Only free men are thoroughly grateful one to another.",
+  "Only the one would be to the other as if it had been pulled through itself.",
+  "Only those animals partake of intelligence that have to meet a huge variety of needs and dangers.",
+  "Orlando, however, did as his lord and sovereign desired.",
+  "Orlando, meanwhile, in discharge of his promise to Angelica, pursued his way in quest of the same adventure.",
+  "Orpheus struck the chords of his lyre, and called forth ravishing sounds.",
+  "Other authors have thus hypothetically bridged over every ocean, and have united almost every island to some mainland.",
+  "Other things, again, are both predicable of a subject and present in a subject.",
+  "Our apparent isolation as bodies from each other is by no means so necessary to assume as it would appear.",
+  "Our author says he cannot express the surprise, the admiration, and the tenderness of the Emperor and his peers.",
+  "Our perception is subject to the condition of being in space.",
+  "Our responsibility is great, since all that we do is done in the sight of all-seeing Providence.",
+  "Paeon is a name both of Apollo and Aesculapius.",
+  "Pallor Mala is that which satisfies all these relations.",
+  "Passing along, he found that he had left the path.",
+  "People of culture and education have been treated by this method with satisfactory results.",
+  "Perceval journeyed on till he arrived at Arthur's court.",
+  "Plato found heat and air within the human frame, and the blood circulating in every part.",
+  "Plotinos had a great number of auditors and disciples, who were attracted to his courses by love of philosophy.",
+  "Population is the most untameable force in the political and social world.",
+  "Pride, therefore, is pleasure springing from a man thinking too highly of himself.",
+  "Probably in no single instance should we know what to do, so as to succeed.",
+  "Probably these persons had come from the neighboring country, to see the exquisite works of Arachne.",
+  "Provide things honest in the sight of all men.",
+  "Qui relictis tot scientiarum monumentis Plura secum tulit, quam reliquit.",
+  "Rationalism insists that all our beliefs ought ultimately to find for themselves articulate grounds.",
+  "Relation of rate of growth to temperature in Maize.",
+  "Rhoecus, happening to see an oak just ready to fall, ordered his servants to prop it up.",
+  "Right and Wrong had somehow been transformed into Gain and Loss, and Religion had become a sort of commercial transaction.",
+  "Rinaldo greeted him, and the hermit replied courteously, and asked him who he was and what was his purpose.",
+  "Rotation round a plane is analogous to rotation round an axis.",
+  "Sculpture and painting equally with music must conform to the law of simplicity.",
+  "Scylla came as usual and plunged into the water up to her waist.",
+  "Secondly, we have the fact that 'the Lord's Day' is a Christian institution.",
+  "Seize the opportunity to extend your empire and mine.",
+  "Seneca tried to surrender his wealth also to Nero, and go into retirement; but neither achieved his purpose.",
+  "Several have since been edited, some by individuals, as Sir Walter Scott and the poet Southey, others by antiquarian societies.",
+  "Several other equally striking cases could be given.",
+  "Sextus of Chaeronea, a Stoic philosopher, nephew of Plutarch.",
+  "She charged Adonis, too, to beware of such dangerous animals.",
+  "She had a powerful intellect of the practical order.",
+  "She heedeth not the wail of hapless woe, But mocks the griefs that from her mischief flow.",
+  "She refuses to assist him, unless he promises to present her with a large sum of money.",
+  "She watched him a little anxiously as she took it.",
+  "Similarly the universe moves in a circle, though simultaneously standing still.",
+  "Since the one was shown to be other than the others, the others will also be other than the one.",
+  "Sir Launcelot, at the bidding of the monarch, assailed Tristram, whose lance was already broken in former encounters.",
+  "Sir Palamedes' spear broke, and Sir Tristram smote down the horse.",
+  "So before I begin to poetize, I'll take an easy with you.",
+  "So entirely does this love of self come from drift of nature, not from animal impulse.",
+  "So far, however, as this analysis goes, the experiences are only psychological phenomena.",
+  "So he departed from him a little way.",
+  "So much for Prayer, taken in the wide sense of any kind of communion.",
+  "So much for their passage into one another.",
+  "So soon as the attention is awakened to the case before us, this illusion totally disappears.",
+  "So they came and stood before the king.",
+  "So thunder on the darkened hill roars, and is no more.",
+  "So, instead of casting about among the trees for fallen twigs, I began leaping up and dragging down branches.",
+  "Some I recognised as a kind of hypertrophied raspberry and orange, but for the most part they were strange.",
+  "Some elements of the Christian or Catholic religion are preserved among them.",
+  "Some few windows were glazed, but not many.",
+  "Some persons are affected with anhedonia permanently, or at any rate with a loss of the usual appetite for life.",
+  "Some told him riches; some, pomp and state; some, mirth; some, flattery; and some, a gallant knight.",
+  "Some were bay, some roan, some dapple, some chestnut.",
+  "Something must be attributed to use and disuse.",
+  "Sometimes it is mere passive joylessness and dreariness, discouragement, dejection, lack of taste and zest and spring.",
+  "Speaking is one of the simplest natural operations, and also the most complex.",
+  "Stay; one more argument suggests itself to me.",
+  "Still we may arrive at a solution not below the level of the previous enquiry.",
+  "Still, as I urged our leaving Ireland with such inquietude and impatience, my father thought it best to yield.",
+  "Substance, then, does not admit of variation of degree.",
+  "Such a disposition therefore as this, is derived from the puerile into the following age.",
+  "Such convulsions of piety, they will say, are not sane.",
+  "Such deities then were worshiped because such fruits were relished.",
+  "Such seems to be the primary meaning of these terms.",
+  "Sufficient unto the day is the evil thereof.",
+  "Suppose, he said, that we endeavour, if possible, to determine what these are.",
+  "Sure, thought I, I am forsaken of God; and thus I continued a long while, even for some years together.",
+  "Surely the nature of the one is not the nature of the same.",
+  "Take Saint Teresa, for example, one of the ablest women, in many respects, of whose life we have the record.",
+  "That he is sick, I see, but that he is in danger of his life also, I see it not.",
+  "That is to wete thre paynyms, three Jewes, and three crysten men.",
+  "That is true, Socrates; but so little seems to be known as yet about these subjects.",
+  "That moment Ogier regained his memory, and lost his contentment.",
+  "That my body in such a life, hath been able to hold out so long.",
+  "That rational essence that doth govern it, hath in itself no cause to do evil.",
+  "That seems to arise out of the antithesis to the former conception of love.",
+  "That teaching is best for children, and the Israelites seem to have been, mentally, utter children.",
+  "That the Druids offered sacrifices to their deity there can be no doubt.",
+  "That, as I believe, is the truth of the matter, and not what you said at first.",
+  "That, he replied, may be readily allowed, and is true.",
+  "That, he said, is a shrewd suspicion of yours.",
+  "That, no doubt, is the meaning of the mystery-rites' injunction not to reveal their secrets to the uninitiated.",
+  "The Blefuscudians, who had not the least imagination of what I intended, were at first confounded with astonishment.",
+  "The Elgin marbles, now in the British Museum, are a part of them.",
+  "The Fable seems rather to be intended as a useful moral lesson, disclosing the fatal effects of self-love.",
+  "The Gold point immediately begins to trace a Stone-line.",
+  "The Gorgons were monstrous females with huge teeth like those of swine, brazen claws, and snaky hair.",
+  "The LORD strong and mighty, the LORD mighty in battle.",
+  "The Lar position is more difficult to construct.",
+  "The Medical Man smoked a cigarette, and watched the Time Traveller through his eyelashes.",
+  "The Mufti, some Cadis, Agas, and Santons, filled the other places.",
+  "The Phaedo also presents some points of comparison with the Symposium.",
+  "The Psychologist seemed about to speak to me, but changed his mind.",
+  "The Saracens and the Christians, in numerous encounters, slew one another.",
+  "The Second Block is one inch out of our Space, and only enters it if the Block moves Kata.",
+  "The Third Ennead, which also relates to the world, contains the different speculations referring thereto.",
+  "The Time Traveller met me in the smoking-room.",
+  "The Yahoos, a strange sort of animal, described.",
+  "The air was full of the throb and hum of machinery pumping air down the shaft.",
+  "The animal, spurning the earth, shot up into the air, and rapidly sped his way through it.",
+  "The appearance of the surface and the vegetation show that elsewhere years have elapsed since the waters washed their base.",
+  "The apprehension is sufficiently definite to be certain.",
+  "The arm of the Saracen was deprived of its defence, and almost palsied with the stroke.",
+  "The arrival of the Arabian now infused new life into his soul.",
+  "The attainment of absolute totality is completely impossible on the path of empiricism.",
+  "The attitude in which she was sleeping was so lovely that it is not to be conceived, much less expressed.",
+  "The attitude much resembles that of the Apollo, the sizes correspond and also the style of execution.",
+  "The author, by an extraordinary stratagem, prevents an invasion.",
+  "The blame, however, lies chiefly with the Erewhonians themselves, for they were really a very difficult people to understand.",
+  "The boat, adapted only to the light freight of bodiless spirits, groaned under the weight of the hero.",
+  "The bravest warriors fled before him or fell by his lance.",
+  "The case is the same with representations in time.",
+  "The cases we have looked at are enough.",
+  "The causality, therefore, of a cause, whereby something happens, is itself a thing that has happened.",
+  "The central fire was surrounded by the earth, the moon, the sun, and the five planets.",
+  "The children gazed sadly at the rapidly vanishing figure.",
+  "The composite animal in Book IX is an allegory of the parts of the soul.",
+  "The cubes we use are only tesseract faces.",
+  "The dawn was still indistinct, you must understand.",
+  "The day of my departure at length arrived.",
+  "The demonstration of the latter point logically precedes that of the former; and if clearly done, should support it.",
+  "The description here of the flaying is, perhaps, very natural; but it is all the more disgusting for being so.",
+  "The dialogue is an enquiry into the nature of knowledge, which is interrupted by two digressions.",
+  "The difference of the views seen from the different mystical windows need not prevent us from entertaining this supposition.",
+  "The discovery of it was an occasion of rejoicing and solemn worship.",
+  "The discovery of the riddle would be useless, and would throw no light on ancient mathematics.",
+  "The disease turned out to be in the cornea, and every attempt to restore its transparency was fruitless.",
+  "The diversity of gifts which Providence assigned to these three philosophers was no less remarkable.",
+  "The diversity of the breeds is something astonishing.",
+  "The divine ruling principle makes all things work together for good, but for the good of the whole.",
+  "The fact was speedily circulated widely, and a temple was erected on the spot.",
+  "The first blow came from the hand of Dardinel, and the weapon rebounded from Mambrino's helmet without effect.",
+  "The first step would be to draw up a prospectus.",
+  "The following are examples of measurements of the successive whorls in a couple of species of this genus.",
+  "The following list gives the colours, and the various uses for them.",
+  "The following summer he conquered Ireland, and then made a voyage with his fleet to Iceland, which he also subdued.",
+  "The formation of a tooth has very lately been shown to be a phenomenon of the same order.",
+  "The former is termed pure, the latter empirical philosophy.",
+  "The former, as we see, has no correlates; these are only to be found in the second class.",
+  "The fourth tetractys is of the simple bodies fire, air, water, and earth, which have an analogy according to numbers.",
+  "The free and easy tone in this narrative gives it a sincerity that speaks for itself.",
+  "The front of each of the cubes in the front of the block touches the plane.",
+  "The funeral oration was pronounced by Jessenius, before a distinguished assemblage, and many elegies were written on his death.",
+  "The gay robes of the beautiful people moved hither and thither among the trees.",
+  "The gods and goddesses interested themselves as much in this famous war as the parties themselves.",
+  "The hauberk was a complete covering of double chain mail.",
+  "The human mind cannot be absolutely destroyed with the body, but there remains of it something which is eternal.",
+  "The humble bee is a part of the reproductive system of the clover.",
+  "The ideal then approaches nearer to us, and we fondly cling to it.",
+  "The individual must in his own person become the prey of a pathological melancholy.",
+  "The intellectual love of God, which arises from the third kind of knowledge, is eternal.",
+  "The invaders still pressed forward, and spread over the territories of Orleans, Auxerre and Sens.",
+  "The joy of meeting was clouded to Florismart by the news which Flordelis brought of Orlando's wretched plight.",
+  "The king and queen make a progress to the frontiers.",
+  "The king sent out people to seek for him in the fields, but they did not find him.",
+  "The knights crowded round them, and with one voice hailed them as equals in glory.",
+  "The laboratory grew faint and hazy, then fainter and ever fainter.",
+  "The lady, not at all offended, replied with excellent arguments to all his objections.",
+  "The latest phases of all philosophies were fathered upon the founder of the school.",
+  "The latter he was afraid, the former he was ashamed, to do.",
+  "The laws of language are invariable, but no two languages are alike, no two words have exactly the same meaning.",
+  "The line above is light yellow, below is light yellow and on the opposite side away from you is pink.",
+  "The line should be drawn three inches high on the cardboard.",
+  "The lines down which the cutting is to be made are marked with a black line.",
+  "The little flagellate monad Herpetomonas is normally destitute of an undulating membrane, but possesses a single long terminal flagellum.",
+  "The love of honour turns to love of money; the conversion is instantaneous.",
+  "The major premiss we take to be, that which does not involve S, and here we always write it first.",
+  "The microcosm of the human body is the lesser image of the macrocosm.",
+  "The minor premiss is in the mood characterised by the third wall from the front.",
+  "The motions and paths of the points would be determined by the arrangement of the lines in the system.",
+  "The new earth filled with abundant supplies will spontaneously produce its fruits without labor or care.",
+  "The news reached Felix and roused him from his dream of pleasure.",
+  "The next day evening I went to hear him again.",
+  "The next day preparations were made for the funeral solemnities.",
+  "The next wall denotes that the major premiss is in the mood E, and so on.",
+  "The night would be upon me shortly, and I was already chilled with standing still after the exertion of climbing.",
+  "The number Two was imperfect, and the cause of increase and division.",
+  "The nymphs are pure, innocent creatures of the water.",
+  "The observations which he made upon the moon possessed a high degree of interest.",
+  "The origin of the names Wales and Welsh has been much canvassed.",
+  "The other is that of the observer or mechanician, who studies the shapes of things in space directly.",
+  "The other is that we really have a four-dimensional existence, but are not conscious of it.",
+  "The pang is over, his sufferings are at an end for ever.",
+  "The participation of my body in the event is required to furnish me an adequate excitement.",
+  "The passing of the motion of masses into the form of heat is the ultimate permission.",
+  "The place of the Meno in the series is doubtfully indicated by internal evidence.",
+  "The plane being must be conceived to have a different air to that which we know.",
+  "The plane being representing this construction in his plane would take three squares to represent the cube.",
+  "The poor that stopped at their door were never driven away.",
+  "The power of assigning the positions may be called the theory of the block.",
+  "The powers of darkness have systematically taken advantage of them.",
+  "The problem before us, then, is to represent in space an existence not in space.",
+  "The prose writers also avail themselves of the same source of elegant and suggestive illustration.",
+  "The recent increase of the missel-thrush in parts of Scotland has caused the decrease of the song-thrush.",
+  "The recoil of the gun carriage produces a strain on its bearings and friction, which produce heat, which gradually dissipates.",
+  "The rest of the buck he gave to the lion to devour.",
+  "The rods would have to be replaced by thin slabs.",
+  "The rotation will carry the whole body with it, and each of the cubic sections will rotate.",
+  "The running of any animal would be described by a similar movement of our own frames.",
+  "The salvation of the universe arises from the co-adaptation of the sublunary region to the heavens.",
+  "The same ignorance, therefore, reduces them to the same conclusion.",
+  "The same result has followed from keeping together different varieties of the medicinal leech.",
+  "The same wonderful health and grace and beauty prevailed everywhere.",
+  "The sea- gods complimented him on the change of his appearance, and he fancied himself rather a good-looking personage.",
+  "The second explanation of logos is the enumeration of the elementary parts of the complex whole.",
+  "The second part of the objection has more weight.",
+  "The second, according to the multiplication of numbers.",
+  "The shake would be transmitted in the sheet.",
+  "The siege had lasted so long that she had learned to distinguish the persons of the leaders.",
+  "The study of form may be descriptive merely, or it may become analytical.",
+  "The surface is the relationship of one to the other.",
+  "The terms of the combat were then sworn to with the utmost solemnity by all parties.",
+  "The time when thou shalt have forgotten all things, is at hand.",
+  "The veins when pressed yielded to the finger and again resumed their roundness.",
+  "The very idea of relation or comparison was embarrassing to them.",
+  "The view there taken, which goes somewhat deeply into the subject, has two sides.",
+  "The voice of conscience, too, was heard reminding the good man that he was not altogether innocent.",
+  "The want of health and truth is not in the argument, but in ourselves.",
+  "The white line may come in towards him, or running down.",
+  "The whole set of cubes forms a cube.",
+  "The word deon is one of these disguised words.",
+  "The world has grown older, and is therefore more conservative.",
+  "The yellow line of the null square is its lower horizontal line AC as it is situated in the figure.",
+  "Theirs was no lip service; on the contrary, even when worshipping her most devoutly, they would often deny her.",
+  "Then Ahimaaz ran by the way of the plain, and overran Cushi.",
+  "Then Merlin took up King Arthur, and set him on his horse.",
+  "Then Tmolus turned his head toward the Sun-god, and all his trees turned with him.",
+  "Then came ambassadors from Lucius Tiberius, Procurator under Leo, Emperor of Rome, demanding tribute.",
+  "Then chairs began to creak and shoes to scrape upon the carpet.",
+  "Then he inquired of the maiden who the lady was.",
+  "Then he went forward into an open glade that was near the road.",
+  "Then let it go back to the first plane.",
+  "Then let me tell you my view about them.",
+  "Then let us put a speech into the mouths of our opponents.",
+  "Then said Jeremiah unto him, The LORD hath not called thy name Pashur, but Magormissabib.",
+  "Then she stole out after him, and concealed herself in the place where the informer directed her.",
+  "Then take a step backward, for we have gone wrong in the order of the sciences.",
+  "Then there are certain suppositions he has to make.",
+  "Then they ate the collops, and began to drink the mead.",
+  "Then they beheld a knight, on a coal- black horse, clothed in black satin, coming rapidly towards them.",
+  "Then this, I said, will be our first proof; and there is another, which may also have some weight.",
+  "Then, hesitating for a moment how to express Time, I pointed to the sun.",
+  "There are certain mathematical difficulties which render an exhaustive account somewhat obscure in expression.",
+  "There are no new names; they are only applied more than once to all cubes of the same colour.",
+  "There is a work-basket upon it, with pincushion, needles, etc.",
+  "There is an essence formless, colourless, intangible, perceived by the mind only, dwelling in the region of true knowledge.",
+  "There is an immense literature relating to answers to petitional prayer.",
+  "There is another account of the origin of the Cornucopia.",
+  "There is another aspect of the same difficulty which appears to have no satisfactory solution.",
+  "There is dignity in both these forms of resignation.",
+  "There is nothing further from his thoughts than scepticism.",
+  "There is the same ideal of self-control in both.",
+  "There is, of course, a certain cohesion between the particles of water by which they mutually impede their motions.",
+  "There lay her grandmother with her cap pulled far over her face, and looking very strange.",
+  "There seems, therefore, reason to think that there is a real change, both in the characters and in the design.",
+  "There she saw the boy Iulus and his companions amusing themselves with hunting.",
+  "There was only one serious attempt to answer it.",
+  "There were no such things as swords, spears, or helmets.",
+  "There were plenty of ways of accumulating observations, but none in which one could go hand in hand with nature.",
+  "There, under the low roof of a shepherd, the flame of Hymen was lighted for this haughty queen.",
+  "Therefore put away from among yourselves that wicked person.",
+  "Therefore the sage sees difficulty even in what seems easy, and so never has any difficulties.",
+  "Therefore, such an idea as we are considering necessarily is, and in God alone.",
+  "These are separable in thought, but united in any act of sensation, reflection, or volition.",
+  "These are the Pariahs, who are employed in the lowest services and treated with the utmost severity.",
+  "These cannot exist in what is uniform, and therefore motion is due to want of uniformity.",
+  "These data are summarised in the next Table.",
+  "These fabulous chronicles were for a while imprisoned in languages of local only or of professional access.",
+  "These represent the tesseract faces of the set of tesseracts that lay before an inch away from our space.",
+  "These rivers are many and mighty, and there are four principal ones, Oceanus, Acheron, Pyriphlegethon, and Cocytus.",
+  "These therefore, and such as these, are the auditions of this kind.",
+  "These were the Welsh popular tales called Mabinogeon, a plural word, the singular being Mabinogi, a tale.",
+  "These were the princes of the tribes of Israel.",
+  "These, however, they principally used in the cure of ulcerations.",
+  "Theseus accepted his challenge; and having overcome him, put him to death.",
+  "They appear to them to have contributed nothing to the stock of human knowledge.",
+  "They both tend to obscure the fact that the sentence precedes the word and that all language is relative.",
+  "They cannot be compared to the images of Socrates which reproduce their model.",
+  "They follow the guiding thread of the categories.",
+  "They immediately turned their arms against one another, and soon there was not one of the dragon's brood left alive.",
+  "They show it to be only one kind of consciousness.",
+  "They show themselves, and there is no question; every one perceives their strength and stature.",
+  "They stumble along, feeling their way, as it were, from point to point, and often stop entirely.",
+  "They were about as far advanced as Europeans of the twelfth or thirteenth century; certainly not more so.",
+  "They were in the dark, and little spots of colour swam before them.",
+  "They were sanctioned by the authority of heaven, and it was deemed impiety to alter them.",
+  "They were shot at with the cross-bow and with arrows, gunpowder being unknown, or at any rate not in use.",
+  "Things that would have made the fame of a less clever man seemed tricks in his hands.",
+  "This absence however is only apparent, as I shall presently show.",
+  "This catalytic activity of protoplasm is a very important phenomenon.",
+  "This circumstance, added to his well-known integrity and dauntless courage, made me very desirous to engage him.",
+  "This classification is evidently not arbitrary like the grouping of the stars in constellations.",
+  "This condition is not infrequently approached in nature.",
+  "This curious discovery was the result of the last telescopic observations of Galileo.",
+  "This detail we can easily introduce in our wire model if we please.",
+  "This diatonic genus, however, appears to have such physical gradations and progressions as the following; viz.",
+  "This difficulty faces us in every form of philosophy in which the world appears as one flawless unit of fact.",
+  "This evil thought took possession of her more and more, and made her behave very unkindly to the boy.",
+  "This explanation would demand for itself alone a very lengthy work.",
+  "This hypothesis, however, is useless, unless this continuity eventuate in unity.",
+  "This is a corollary which requires to be proved; but the proof is easy.",
+  "This is a good notion; and, to prevent any other getting into our heads, let us go on to Ares.",
+  "This is a lamentation, and shall be for a lamentation.",
+  "This is a very important subject, most imperfectly understood.",
+  "This is also vanity and vexation of spirit.",
+  "This is an ordinance for ever to Israel.",
+  "This is easily done in accordance with the colour scheme on the catalogue cubes.",
+  "This is found to be true; with a little familiarity with four-dimensional movements this is seen to be obvious.",
+  "This is pierced by the spindle, which is driven home through the centre of the eighth.",
+  "This is the coast of the children of Judah round about according to their families.",
+  "This is the result of a comparison of the Moena projection with the Syce projection.",
+  "This is what actually occurs, in the great majority of cases.",
+  "This is, however, what has often been done relative to the language of Numbers.",
+  "This may be further illustrated in various simple ways.",
+  "This outline is called a projection of the figure.",
+  "This postulate or axiom rests on Postulate i.",
+  "This scheme flattered the vanity of their master, and he pledged himself to pay all the expenses of the work.",
+  "This substrate is not a mass; for in this case, it would be an extension.",
+  "This task Admetus performed by the assistance of his divine herdsman, and was made happy in the possession of Alcestis.",
+  "This unauthorised interpolation may have had its share in postponing the prohibition of the book by the Church of Rome.",
+  "This was a distinction familiar to Aristotle, though likely to be laughed at among ourselves.",
+  "This was the reason why they were unable to make others like themselves--because their virtue was not grounded on knowledge.",
+  "This will represent the cubic faces by which the group of tesseracts in its new position touches our space.",
+  "This with regard to the deities who manage physical affairs.",
+  "This would be the solid earth to a being in the plane world.",
+  "Those who were present, and those who might have been expected to be present, are mentioned by name.",
+  "Though dejection is the emotion contrary to pride, yet is the dejected man very near akin to the proud man.",
+  "Thrasea Pactus, a senator and Stoic philosopher, a noble and courageous man.",
+  "Three attempts to explain the new definition of knowledge still remain to be considered.",
+  "Thrice Neptune essayed to raise his head above the surface, and thrice was driven back by the heat.",
+  "Through a process of training which has already made them good citizens they are now to be made good legislators.",
+  "Through some sorts of dyes cloth is rendered less useful.",
+  "Thus Rinaldo was nephew to Charlemagne and cousin of Orlando.",
+  "Thus all human cognition begins with intuitions, proceeds from thence to conceptions, and ends with ideas.",
+  "Thus feasting in thy bower, And Guenever, thy goodly queen, That fair and peerless flower.",
+  "Thus he the constant excellence retains; The simple child again, free from all stains.",
+  "Thus he who conceives that the object of his hate is destroyed will feel pleasure.",
+  "Thus must thou examine all things, that present themselves unto thee.",
+  "Thus numerous are the witnesses who acknowledge Love to be the eldest of the gods.",
+  "Thus one and the same thing can be at the same time good, bad, and indifferent.",
+  "Thus the emotion of pleasure or pain is the same, whether the image be of a thing past or future.",
+  "Thus we have a second ground for asserting that the species is more truly substance than the genus.",
+  "To cast out the self is to get rid of them altogether.",
+  "To discharge a glass rod it has practically to be touched in every part.",
+  "To do nothing rashly without some certain end; let that be thy first care.",
+  "To have taken notice of this would have been a gross breach of professional etiquette.",
+  "To him they are only sectaries 'violently and passionately set upon opposition.",
+  "To stay where I was would be impossible; I must either go backwards or forwards.",
+  "To the chief singer on my stringed instruments.",
+  "To thine own, that it resolve upon nothing against justice.",
+  "To this subject we shall return, when we come to consider more particularly the rate of growth.",
+  "Trifle not with me, my Lord; I crave, I thirst, for more knowledge.",
+  "Tristram took leave of the king and his faithful follower, and continued his quest.",
+  "Trustful hope will do it; inspiring example will do it; love will do it; wrath will do it.",
+  "Ulysses gave Penelope her choice, to stay or go with him.",
+  "Ulysses, king of Ithaca, sought her in marriage, and won her, over all competitors.",
+  "Under this hypothesis, indeed, the types of spirit might possess vigor and beauty.",
+  "Understanding accordingly limits sensibility, without at the same time enlarging its own field.",
+  "Unfortunately, he is not always sufficiently in agreement with himself to enable one to follow his thought.",
+  "Upon reading this book, we find it full of prodigies and miracles.",
+  "Vast numbers of spectators flocked to them from every part of Greece, and from Asia, Africa, and Sicily.",
+  "Venus at the approach of twilight returned from the banquet of the gods, breathing odors and crowned with roses.",
+  "Waldman inflicted torture when he praised, with kindness and warmth, the astonishing progress I had made in the sciences.",
+  "War, and even peace, require of the soldier absolutely peculiar standards of morality.",
+  "We all use it to some degree in criticising persons whose states of mind we regard as overstrained.",
+  "We are told that Busiris, who used to kill his guests, was himself slain by his guest, Hercules.",
+  "We call Intelligence the image of the One.",
+  "We can think of the portions of an elastic cord.",
+  "We do not confuse the parts of speech with the categories of Logic.",
+  "We fly still faster in pursuit, twine our snakes around his feet, and bring him to the ground.",
+  "We have seen that their laws of mechanics were very different from ours.",
+  "We have thought of motion as a thing in itself impaired by the multitudinous obstacles it meets in the world.",
+  "We have to pass a similar judgment on the whole notion of saintship based on merits.",
+  "We may also remark that such a supposition entirely destroys the pathetic interest of the introduction.",
+  "We may term these the principles of the homogeneity, the specification, and the continuity of forms.",
+  "We must spread a report of his death.",
+  "We proved, moreover, that those contraries have an intermediate in the case of which the said necessity does not obtain.",
+  "We see it also in the birds of the caves of Brazil.",
+  "We see, however, a few southern vegetable forms on the mountains of Borneo and Abyssinia.",
+  "We shall begin with examining the doctrine of necessity.",
+  "We should have spoken earlier, prayed for another world absolutely, before this world was born.",
+  "We should naturally say that there is space, and there are things in it.",
+  "We should not conceive of Him as being that which thinks, but rather as of thought.",
+  "We should not forget that only a small portion of the world is known with accuracy.",
+  "We were in a chamber, from whence there was a fair prospect into the park.",
+  "We, as individuals, are not the limit and end-all, but there is a higher being than ours.",
+  "Weena I had resolved to bring with me to our own time.",
+  "Well, if you think so, I will leave him, said Agathon.",
+  "What therefore God hath joined together, let not man put asunder.",
+  "What you say has a wonderful truth in it, Socrates, replied Simmias.",
+  "What you say is most true, said Simmias and Cebes, both speaking at once.",
+  "Whatever is the whole number of things, the contacts will be always one less.",
+  "Whatever we see when awake is death; and when asleep, a dream.",
+  "Whatsoever doth happen unto thee, thou art naturally by thy natural constitution either able, or not able to bear.",
+  "Whatsoever is besides either is already past, or uncertain.",
+  "Whatsoever thing be given, there is something stronger whereby it can be destroyed.",
+  "When the love of God takes possession of such a mind, it expels all human loves and human uses.",
+  "When the property of something is to be a being, this thing is not a quality.",
+  "When the storm was over, we set fore-sail and main-sail, and brought the ship to.",
+  "When they were all assembled he addressed them.",
+  "Whence also by certain persons he was thought to be Apollo.",
+  "Wherefore he set in order the visible world, which he found in disorder.",
+  "Wherefore nothing can exist; outside himself, whereby he can be conditioned or constrained to act.",
+  "Wherefore, we must return again and find another suitable beginning, as about the former matters, so also about these.",
+  "Whether this is possible, I do not know; but a somewhat similar attempt can be made with much simpler means.",
+  "While Aeneas contemplated the scene, the Sibyl accosted him.",
+  "While the people were deliberating, Gordius with his wife and son came driving his wagon into the public square.",
+  "Wish that those things which labor ought to precede, may be possessed by you after labor.",
+  "With a view to this, therefore, he employed the following method and artifice.",
+  "With more dreadful destruction the pestilence reaches the wretched husbandmen, and riots within the walls of the extensive city.",
+  "With that I looked for Weena, but she was gone.",
+  "Without going into this argument to abstract regions, it has a great amount of practical truth.",
+  "Wotan comes and tells Mime that only one who has no fear can remake the sword.",
+  "Yea, I say unto you, and much more than a prophet.",
+  "Yes, Socrates, said Cebes, there seems to be truth in what you say.",
+  "Yes, he said, that is the way in which the tyrannical man is generated.",
+  "Yes, he said, the difference is only apparent.",
+  "Yes, he said, you and I together will make it.",
+  "Yes, that was a mighty wave which you have escaped.",
+  "Yet mine shall not be the submission of abject slavery.",
+  "You can even preach to them about human rights.",
+  "You have left me no power to consider whether I am just to you or not.",
+  "You may remember the helplessness in the kitchen and schoolroom of poor Margaret Mary Alacoque.",
+  "You might have numbered his palpitating bowels, and the transparent lungs within his breast.",
+  "You never have seen anything so ridiculous, so extraordinary, as this host of hobgoblins were.",
+  "You wish to eat me and tear me to pieces.",
+  "Young, rich, modest, and of tranquil temper, all things appeared to combine to render my lot happy."
+ ]
+}

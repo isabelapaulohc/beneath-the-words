@@ -1,0 +1,24 @@
+
+grade 7×24  limiares fator 1={'laco': 0.0133, 'rho_circular': 0.549, 'rho_linear': 0.4938}  fator 2={'laco': 0.1923, 'rho_circular': 0.085, 'rho_linear': 0.1938}
+  toro 1:1                         ruído 0.15: ciclo      × ciclo       R²=0.96  ok
+  toro 1:1                         ruído 0.50: ciclo      × ciclo       R²=0.73  ok
+  toro, dias com raio 0,35         ruído 0.15: ciclo      × ciclo       R²=0.94  ok
+  toro, dias com raio 0,35         ruído 0.50: ciclo      × ciclo       R²=0.61  ok
+  toro, horas com raio 0,35        ruído 0.15: ciclo      × ciclo       R²=0.94  ok
+  toro, horas com raio 0,35        ruído 0.50: ciclo      × ciclo       R²=0.61  ok
+  dias ao acaso × horas em ciclo   ruído 0.15: indefinido × ciclo       R²=0.92  ok
+  dias ao acaso × horas em ciclo   ruído 0.50: indefinido × ciclo       R²=0.55  ok
+  nulo novo                        ruído 0.00: indefinido × indefinido  R²=1.00  ok
+
+grade 12×14  limiares fator 1={'laco': 0.1739, 'rho_circular': 0.2313, 'rho_linear': 0.3378}  fator 2={'laco': 0.1778, 'rho_circular': 0.1813, 'rho_linear': 0.2345}
+  cilindro, altura 1,5             ruído 0.15: ciclo      × linha       R²=0.97  ok
+  cilindro, altura 1,5             ruído 0.50: ciclo      × linha       R²=0.76  ok
+  cilindro, altura 4               ruído 0.15: ciclo      × linha       R²=0.99  ok
+  cilindro, altura 4               ruído 0.50: ciclo      × linha       R²=0.92  ok
+  meses × arco de 270°             ruído 0.15: ciclo      × indefinido  R²=0.96  ok
+  meses × arco de 270°             ruído 0.50: ciclo      × indefinido  R²=0.71  ok
+  toro meses × anos (falso)        ruído 0.15: ciclo      × ciclo       R²=0.96  ok
+  toro meses × anos (falso)        ruído 0.50: ciclo      × ciclo       R²=0.72  ok
+  nulo novo                        ruído 0.00: indefinido × indefinido  R²=1.00  ok
+
+acertos: 18/18

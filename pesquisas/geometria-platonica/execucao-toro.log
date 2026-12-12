@@ -1,0 +1,35 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  8.62it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 12.68it/s]
+dia × hora: medida em 10s
+  nulo: 10/100 grades (60s)
+  nulo: 20/100 grades (112s)
+  nulo: 30/100 grades (168s)
+  nulo: 40/100 grades (264s)
+  nulo: 50/100 grades (530s)
+  nulo: 60/100 grades (745s)
+  nulo: 70/100 grades (819s)
+  nulo: 80/100 grades (874s)
+  nulo: 90/100 grades (968s)
+  nulo: 100/100 grades (1092s)
+
+dia × hora  (previsto: toro = ciclo × ciclo)
+  camada  6: dias=linha      (laço 0.037/0.043, ρc +0.61, ρl +0.69)  horas=linha      (laço 0.045/0.149, ρc +0.68, ρl +0.85)  R²=0.99  confirma=False
+  camada 13: dias=linha      (laço 0.016/0.050, ρc +0.59, ρl +0.68)  horas=linha      (laço 0.140/0.195, ρc +0.76, ρl +0.88)  R²=0.98  confirma=False
+  camada 20: dias=linha      (laço 0.017/0.062, ρc +0.47, ρl +0.75)  horas=linha      (laço 0.000/0.188, ρc +0.67, ρl +0.87)  R²=0.99  confirma=False
+mês × ano: medida em 1108s
+  nulo: 10/100 grades (1195s)
+  nulo: 20/100 grades (1336s)
+  nulo: 30/100 grades (1451s)
+  nulo: 40/100 grades (1576s)
+  nulo: 50/100 grades (1994s)
+  nulo: 60/100 grades (2314s)
+  nulo: 70/100 grades (2390s)
+  nulo: 80/100 grades (2456s)
+  nulo: 90/100 grades (2531s)
+  nulo: 100/100 grades (2592s)
+
+mês × ano  (previsto: cilindro = ciclo × linha)
+  camada  6: meses=linha      (laço 0.007/0.175, ρc +0.60, ρl +0.81)  anos=linha      (laço 0.000/0.172, ρc +0.55, ρl +0.83)  R²=1.00  confirma=False
+  camada 13: meses=linha      (laço 0.020/0.116, ρc +0.56, ρl +0.76)  anos=linha      (laço 0.000/0.192, ρc +0.53, ρl +0.82)  R²=0.99  confirma=False
+  camada 20: meses=linha      (laço 0.000/0.133, ρc +0.49, ρl +0.76)  anos=linha      (laço 0.000/0.152, ρc +0.50, ρl +0.78)  R²=1.00  confirma=False
+
+toro confirmado: False  cilindro confirmado: False  apoio a H2: False

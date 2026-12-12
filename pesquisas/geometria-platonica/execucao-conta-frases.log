@@ -1,0 +1,12 @@
+1199 itens: {'conta': 420, 'mundo': 479, 'soma': 300}
+   Between 42 and 98, the larger number is 98. | eco: 42 | novo: 54
+   Between 47 and 22, the larger number is 47. | eco: 22 | novo: 84
+   Between 53 and 23, the larger number is 53. | eco: 23 | novo: 33
+   Between 52 and 34, the larger number is 52. | eco: 34 | novo: 25
+   Of Lansing and Nashville, the capital of Michigan is Lansing. | eco: Nashville | novo: Olympia
+   Of Lanzhou and Changchun, the capital of Gansu is Lanzhou. | eco: Changchun | novo: Wuhan
+   Of Bucaramanga and Tunja, the capital of Santander is Bucaramanga. | eco: Tunja | novo: Manizales
+   Of Barquisimeto and San Cristóbal, the capital of Táchira is San Cristóbal. | eco: Barquisimeto | novo: Coro
+   Of Leeuwarden and 's-Hertogenbosch, the capital of North Brabant is 's-Hertogenbosch. | eco: Leeuwarden | novo: Arnhem
+   25 + 38 = 63. | eco: 70 | novo: 70
+   10 + 16 = 26. | eco: 23 | novo: 23

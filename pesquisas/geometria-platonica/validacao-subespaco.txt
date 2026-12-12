@@ -1,0 +1,26 @@
+círculo k=7                                  ruído de frase 0.5: F=1.00 (nulo p99 0.81) p=0.0050 R=1.02 plano [1, 2]  ok
+círculo k=7                                  ruído de frase 1.5: F=1.00 (nulo p99 0.83) p=0.0030 R=1.03 plano [1, 2]  ok
+círculo escondido k=7 (ruído de palavra 2×)  ruído de frase 0.5: F=0.99 (nulo p99 0.81) p=0.0030 R=0.81 plano [1, 2]  ok
+círculo escondido k=7 (ruído de palavra 2×)  ruído de frase 1.5: F=0.99 (nulo p99 0.89) p=0.0040 R=1.19 plano [1, 2]  ok
+linha reta k=7                               ruído de frase 0.5: F=0.52 (nulo p99 0.86) p=0.4745 R=5.00 plano [1, 2]  ok
+linha reta k=7                               ruído de frase 1.5: F=0.52 (nulo p99 0.82) p=0.4845 R=5.23 plano [1, 5]  ok
+linha em ferradura k=7                       ruído de frase 0.5: F=0.95 (nulo p99 0.89) p=0.0030 R=2.09 plano [1, 2]  ok
+linha em ferradura k=7                       ruído de frase 1.5: F=0.95 (nulo p99 0.89) p=0.0010 R=1.99 plano [1, 2]  ok
+arco de 270° k=7                             ruído de frase 0.5: F=0.97 (nulo p99 0.79) p=0.0060 R=1.87 plano [1, 2]  ok
+arco de 270° k=7                             ruído de frase 1.5: F=0.97 (nulo p99 0.81) p=0.0030 R=1.81 plano [1, 2]  ok
+palavras ao acaso k=7                        ruído de frase 0.5: F=0.47 (nulo p99 0.80) p=0.6733 R=0.41 plano [1, 4]  ok
+palavras ao acaso k=7                        ruído de frase 1.5: F=0.34 (nulo p99 0.81) p=0.9850 R=1.42 plano [1, 3]  ok
+círculo k=12                                 ruído de frase 0.5: F=1.00 (nulo p99 0.53) p=0.0010 R=0.88 plano [1, 2]  ok
+círculo k=12                                 ruído de frase 1.5: F=1.00 (nulo p99 0.54) p=0.0010 R=0.98 plano [1, 2]  ok
+círculo escondido k=12 (ruído de palavra 2×) ruído de frase 0.5: F=0.99 (nulo p99 0.56) p=0.0010 R=1.11 plano [1, 2]  ok
+círculo escondido k=12 (ruído de palavra 2×) ruído de frase 1.5: F=1.00 (nulo p99 0.51) p=0.0010 R=1.05 plano [1, 2]  ok
+linha reta k=12                              ruído de frase 0.5: F=0.33 (nulo p99 0.54) p=0.2318 R=7.06 plano [1, 5]  ok
+linha reta k=12                              ruído de frase 1.5: F=0.39 (nulo p99 0.52) p=0.1139 R=7.20 plano [1, 3]  ok
+linha em ferradura k=12                      ruído de frase 0.5: F=0.95 (nulo p99 0.60) p=0.0010 R=2.86 plano [1, 2]  ok
+linha em ferradura k=12                      ruído de frase 1.5: F=0.95 (nulo p99 0.57) p=0.0010 R=3.00 plano [1, 2]  ok
+arco de 270° k=12                            ruído de frase 0.5: F=0.94 (nulo p99 0.55) p=0.0010 R=3.29 plano [1, 2]  ok
+arco de 270° k=12                            ruído de frase 1.5: F=0.94 (nulo p99 0.55) p=0.0010 R=3.15 plano [1, 2]  ok
+palavras ao acaso k=12                       ruído de frase 0.5: F=0.35 (nulo p99 0.53) p=0.2318 R=0.99 plano [1, 2]  ok
+palavras ao acaso k=12                       ruído de frase 1.5: F=0.15 (nulo p99 0.54) p=0.9181 R=1.02 plano [4, 5]  ok
+
+acertos: 24/24   falsos positivos em 100 famílias ao acaso (k=7): 0

@@ -1,0 +1,27 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 58.73it/s]
+pt: medido em 129s
+
+[pt]
+  cardeal   camada  6: r=1.04 ic=[1.005, 1.081] cos(CB,1)=+0.09 cos(CB,2)=+0.02 cos(1,2)=-0.05 o=0.90 → indefinido (sem estrutura de opostos)
+  cardeal   camada 13: r=1.01 ic=[0.958, 1.091] cos(CB,1)=+0.12 cos(CB,2)=-0.00 cos(1,2)=-0.03 o=0.88 → indefinido (sem estrutura de opostos)
+  cardeal   camada 20: r=1.09 ic=[0.992, 1.19] cos(CB,1)=+0.11 cos(CB,2)=-0.03 cos(1,2)=-0.11 o=0.86 → indefinido (sem estrutura de opostos)
+  corporal  camada  6: r=1.13 ic=[1.103, 1.172] cos(CB,1)=+0.08 cos(CB,2)=-0.08 cos(1,2)=-0.02 o=0.79 → indefinido (sem estrutura de opostos)
+  corporal  camada 13: r=1.08 ic=[1.024, 1.164] cos(CB,1)=+0.13 cos(CB,2)=-0.07 cos(1,2)=+0.04 o=0.80 → indefinido (sem estrutura de opostos)
+  corporal  camada 20: r=1.34 ic=[1.166, 1.496] cos(CB,1)=+0.06 cos(CB,2)=-0.06 cos(1,2)=-0.02 o=0.70 → indefinido (sem estrutura de opostos)
+  r corporal − cardeal, camada 6: +0.09 ic=[0.058, 0.129]
+  r corporal − cardeal, camada 13: +0.07 ic=[-0.007, 0.159]
+  r corporal − cardeal, camada 20: +0.25 ic=[0.151, 0.356]
+en: medido em 312s
+
+[en]
+  cardeal   camada  6: r=1.00 ic=[0.983, 1.11] cos(CB,1)=+0.22 cos(CB,2)=+0.04 cos(1,2)=+0.01 o=0.81 → indefinido (sem estrutura de opostos)
+  cardeal   camada 13: r=1.03 ic=[1.013, 1.213] cos(CB,1)=+0.24 cos(CB,2)=+0.07 cos(1,2)=+0.07 o=0.84 → indefinido (sem estrutura de opostos)
+  cardeal   camada 20: r=1.06 ic=[0.909, 1.217] cos(CB,1)=+0.14 cos(CB,2)=+0.01 cos(1,2)=-0.08 o=0.81 → indefinido (sem estrutura de opostos)
+  corporal  camada  6: r=0.66 ic=[0.635, 0.721] cos(CB,1)=+0.04 cos(CB,2)=+0.01 cos(1,2)=+0.05 o=0.94 → indefinido (sem estrutura de opostos)
+  corporal  camada 13: r=0.64 ic=[0.596, 0.753] cos(CB,1)=+0.01 cos(CB,2)=-0.07 cos(1,2)=+0.17 o=0.97 → indefinido (sem estrutura de opostos)
+  corporal  camada 20: r=0.81 ic=[0.687, 0.92] cos(CB,1)=+0.01 cos(CB,2)=-0.02 cos(1,2)=+0.08 o=0.77 → indefinido (sem estrutura de opostos)
+  r corporal − cardeal, camada 6: -0.34 ic=[-0.416, -0.316]
+  r corporal − cardeal, camada 13: -0.39 ic=[-0.52, -0.357]
+  r corporal − cardeal, camada 20: -0.25 ic=[-0.327, -0.198]
+
+apoio a H6 (sombra): False   apoio a H6' (sólido): False

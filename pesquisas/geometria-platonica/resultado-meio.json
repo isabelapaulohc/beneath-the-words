@@ -1,0 +1,639 @@
+{
+ "itens_validos": 111,
+ "sem_mensagem_alvo4": {
+  "resposta": {
+   "valor": 0.1622,
+   "ic": [
+    0.0892,
+    0.2455
+   ]
+  },
+  "gatilho": {
+   "valor": 0.1171,
+   "ic": [
+    0.0536,
+    0.1964
+   ]
+  },
+  "resposta − gatilho": {
+   "valor": 0.045,
+   "ic": [
+    -0.0541,
+    0.1389
+   ]
+  },
+  "rotulo": "indefinido"
+ },
+ "alvos": [
+  {
+   "alvo": 4,
+   "giro": {
+    "resposta": {
+     "valor": 0.3333,
+     "ic": [
+      0.2432,
+      0.4273
+     ]
+    },
+    "gatilho": {
+     "valor": 0.5946,
+     "ic": [
+      0.5046,
+      0.6847
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.2613,
+     "ic": [
+      -0.4286,
+      -0.0909
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "deformação livre": {
+    "resposta": {
+     "valor": 0.3243,
+     "ic": [
+      0.2252,
+      0.4221
+     ]
+    },
+    "gatilho": {
+     "valor": 0.6306,
+     "ic": [
+      0.5364,
+      0.7207
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.3063,
+     "ic": [
+      -0.5,
+      -0.1101
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "embaralhado": {
+    "resposta": {
+     "valor": 0.2252,
+     "ic": [
+      0.1376,
+      0.3214
+     ]
+    },
+    "gatilho": {
+     "valor": 0.2703,
+     "ic": [
+      0.1802,
+      0.3604
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.045,
+     "ic": [
+      -0.1697,
+      0.0811
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "giro aleatório": {
+    "resposta": {
+     "valor": 0.2432,
+     "ic": [
+      0.1622,
+      0.3304
+     ]
+    },
+    "gatilho": {
+     "valor": 0.2342,
+     "ic": [
+      0.1532,
+      0.3214
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": 0.009,
+     "ic": [
+      -0.0893,
+      0.1
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "qwen em K": {
+    "resposta": {
+     "valor": 0.2793,
+     "ic": [
+      0.1909,
+      0.3694
+     ]
+    },
+    "gatilho": {
+     "valor": 0.6486,
+     "ic": [
+      0.5495,
+      0.7478
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.3694,
+     "ic": [
+      -0.5586,
+      -0.2091
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "qwen recentrado": {
+    "resposta": {
+     "valor": 0.3243,
+     "ic": [
+      0.2252,
+      0.4196
+     ]
+    },
+    "gatilho": {
+     "valor": 0.4865,
+     "ic": [
+      0.3928,
+      0.5856
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.1622,
+     "ic": [
+      -0.3243,
+      0.0
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "giro − embaralhado (resposta)": {
+    "valor": 0.1081,
+    "ic": [
+     -0.0268,
+     0.2321
+    ]
+   },
+   "giro − giro aleatório (resposta)": {
+    "valor": 0.0901,
+    "ic": [
+     -0.027,
+     0.2091
+    ]
+   },
+   "giro − qwen em K (resposta)": {
+    "valor": 0.0541,
+    "ic": [
+     -0.0367,
+     0.1545
+    ]
+   },
+   "controles_ok": false
+  },
+  {
+   "alvo": 8,
+   "giro": {
+    "resposta": {
+     "valor": 0.3063,
+     "ic": [
+      0.2143,
+      0.3909
+     ]
+    },
+    "gatilho": {
+     "valor": 0.5225,
+     "ic": [
+      0.4286,
+      0.6216
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.2162,
+     "ic": [
+      -0.3727,
+      -0.0631
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "deformação livre": {
+    "resposta": {
+     "valor": 0.2973,
+     "ic": [
+      0.2054,
+      0.3889
+     ]
+    },
+    "gatilho": {
+     "valor": 0.6216,
+     "ic": [
+      0.5315,
+      0.7143
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.3243,
+     "ic": [
+      -0.4909,
+      -0.1622
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "embaralhado": {
+    "resposta": {
+     "valor": 0.2072,
+     "ic": [
+      0.1204,
+      0.2946
+     ]
+    },
+    "gatilho": {
+     "valor": 0.2613,
+     "ic": [
+      0.1696,
+      0.3611
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.0541,
+     "ic": [
+      -0.1712,
+      0.0625
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "giro aleatório": {
+    "resposta": {
+     "valor": 0.2432,
+     "ic": [
+      0.1441,
+      0.3364
+     ]
+    },
+    "gatilho": {
+     "valor": 0.2072,
+     "ic": [
+      0.125,
+      0.3036
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": 0.036,
+     "ic": [
+      -0.0819,
+      0.1455
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "qwen em K": {
+    "resposta": {
+     "valor": 0.2973,
+     "ic": [
+      0.2053,
+      0.3909
+     ]
+    },
+    "gatilho": {
+     "valor": 0.5405,
+     "ic": [
+      0.4404,
+      0.6364
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.2432,
+     "ic": [
+      -0.4018,
+      -0.0818
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "qwen recentrado": {
+    "resposta": {
+     "valor": 0.4775,
+     "ic": [
+      0.3964,
+      0.5625
+     ]
+    },
+    "gatilho": {
+     "valor": 0.4595,
+     "ic": [
+      0.3704,
+      0.5405
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": 0.018,
+     "ic": [
+      -0.1429,
+      0.1727
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "giro − embaralhado (resposta)": {
+    "valor": 0.0991,
+    "ic": [
+     0.0089,
+     0.1927
+    ]
+   },
+   "giro − giro aleatório (resposta)": {
+    "valor": 0.0631,
+    "ic": [
+     -0.036,
+     0.1622
+    ]
+   },
+   "giro − qwen em K (resposta)": {
+    "valor": 0.009,
+    "ic": [
+     -0.1071,
+     0.1081
+    ]
+   },
+   "controles_ok": false
+  },
+  {
+   "alvo": 14,
+   "giro": {
+    "resposta": {
+     "valor": 0.3333,
+     "ic": [
+      0.2342,
+      0.4364
+     ]
+    },
+    "gatilho": {
+     "valor": 0.5766,
+     "ic": [
+      0.4775,
+      0.6757
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.2432,
+     "ic": [
+      -0.4375,
+      -0.0648
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "deformação livre": {
+    "resposta": {
+     "valor": 0.3514,
+     "ic": [
+      0.2679,
+      0.4324
+     ]
+    },
+    "gatilho": {
+     "valor": 0.5946,
+     "ic": [
+      0.5089,
+      0.6875
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.2432,
+     "ic": [
+      -0.4018,
+      -0.0734
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "embaralhado": {
+    "resposta": {
+     "valor": 0.3153,
+     "ic": [
+      0.2143,
+      0.4091
+     ]
+    },
+    "gatilho": {
+     "valor": 0.2252,
+     "ic": [
+      0.1389,
+      0.3091
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": 0.0901,
+     "ic": [
+      -0.027,
+      0.2232
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "giro aleatório": {
+    "resposta": {
+     "valor": 0.3063,
+     "ic": [
+      0.2143,
+      0.4091
+     ]
+    },
+    "gatilho": {
+     "valor": 0.2342,
+     "ic": [
+      0.1455,
+      0.3243
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": 0.0721,
+     "ic": [
+      -0.0625,
+      0.2162
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "qwen em K": {
+    "resposta": {
+     "valor": 0.3423,
+     "ic": [
+      0.2589,
+      0.4196
+     ]
+    },
+    "gatilho": {
+     "valor": 0.5766,
+     "ic": [
+      0.4775,
+      0.6789
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.2342,
+     "ic": [
+      -0.4108,
+      -0.0642
+     ]
+    },
+    "rotulo": "carrega o gatilho"
+   },
+   "qwen recentrado": {
+    "resposta": {
+     "valor": 0.4144,
+     "ic": [
+      0.3036,
+      0.5273
+     ]
+    },
+    "gatilho": {
+     "valor": 0.5405,
+     "ic": [
+      0.4286,
+      0.6518
+     ]
+    },
+    "resposta − gatilho": {
+     "valor": -0.1261,
+     "ic": [
+      -0.3304,
+      0.1161
+     ]
+    },
+    "rotulo": "indefinido"
+   },
+   "giro − embaralhado (resposta)": {
+    "valor": 0.018,
+    "ic": [
+     -0.0893,
+     0.1182
+    ]
+   },
+   "giro − giro aleatório (resposta)": {
+    "valor": 0.027,
+    "ic": [
+     -0.0991,
+     0.1622
+    ]
+   },
+   "giro − qwen em K (resposta)": {
+    "valor": -0.009,
+    "ic": [
+     -0.1339,
+     0.1161
+    ]
+   },
+   "controles_ok": false
+  }
+ ],
+ "precondicao": false,
+ "exploratorio_grade": {
+  "6->2": {
+   "resposta": 0.252,
+   "gatilho": 0.64
+  },
+  "6->4": {
+   "resposta": 0.207,
+   "gatilho": 0.721
+  },
+  "6->8": {
+   "resposta": 0.189,
+   "gatilho": 0.667
+  },
+  "6->14": {
+   "resposta": 0.216,
+   "gatilho": 0.703
+  },
+  "6->22": {
+   "resposta": 0.27,
+   "gatilho": 0.36
+  },
+  "13->2": {
+   "resposta": 0.333,
+   "gatilho": 0.595
+  },
+  "13->4": {
+   "resposta": 0.333,
+   "gatilho": 0.613
+  },
+  "13->8": {
+   "resposta": 0.297,
+   "gatilho": 0.631
+  },
+  "13->14": {
+   "resposta": 0.333,
+   "gatilho": 0.604
+  },
+  "13->22": {
+   "resposta": 0.279,
+   "gatilho": 0.36
+  },
+  "16->2": {
+   "resposta": 0.414,
+   "gatilho": 0.441
+  },
+  "16->4": {
+   "resposta": 0.423,
+   "gatilho": 0.486
+  },
+  "16->8": {
+   "resposta": 0.378,
+   "gatilho": 0.477
+  },
+  "16->14": {
+   "resposta": 0.423,
+   "gatilho": 0.486
+  },
+  "16->22": {
+   "resposta": 0.27,
+   "gatilho": 0.36
+  },
+  "20->2": {
+   "resposta": 0.351,
+   "gatilho": 0.532
+  },
+  "20->4": {
+   "resposta": 0.333,
+   "gatilho": 0.595
+  },
+  "20->8": {
+   "resposta": 0.306,
+   "gatilho": 0.523
+  },
+  "20->14": {
+   "resposta": 0.333,
+   "gatilho": 0.577
+  },
+  "20->22": {
+   "resposta": 0.279,
+   "gatilho": 0.369
+  },
+  "23->2": {
+   "resposta": 0.306,
+   "gatilho": 0.595
+  },
+  "23->4": {
+   "resposta": 0.306,
+   "gatilho": 0.622
+  },
+  "23->8": {
+   "resposta": 0.297,
+   "gatilho": 0.586
+  },
+  "23->14": {
+   "resposta": 0.324,
+   "gatilho": 0.622
+  },
+  "23->22": {
+   "resposta": 0.27,
+   "gatilho": 0.378
+  }
+ }
+}

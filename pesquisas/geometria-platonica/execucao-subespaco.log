@@ -1,0 +1,15 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 11.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 16.82it/s]
+pt: medido em 277s
+
+[pt]
+  camada  6: dias: F=0.60 p=0.146 R=3.30 plano [1, 3] válida=True fecha=False | meses: F=0.83 p=0.001 R=1.83 plano [1, 2] válida=True fecha=False | números 1–7: F=0.67 p=0.139 R=3.63 plano [1, 2] | números 1–12: F=0.61 p=0.002 R=4.88 plano [1, 2]
+  camada 13: dias: F=0.54 p=0.235 R=3.55 plano [1, 3] válida=True fecha=False | meses: F=0.74 p=0.001 R=2.01 plano [1, 2] válida=True fecha=False | números 1–7: F=0.68 p=0.104 R=3.76 plano [1, 2] | números 1–12: F=0.60 p=0.004 R=6.00 plano [1, 2]
+  camada 20: dias: F=0.48 p=0.551 R=3.01 plano [1, 2] válida=True fecha=False | meses: F=0.69 p=0.001 R=1.18 plano [1, 2] válida=True fecha=True | números 1–7: F=0.62 p=0.156 R=3.97 plano [1, 2] | números 1–12: F=0.55 p=0.006 R=6.09 plano [1, 2]
+en: medido em 1131s
+
+[en]
+  camada  6: dias: F=0.91 p=0.001 R=1.65 plano [1, 2] válida=True fecha=False | meses: F=0.96 p=0.001 R=1.23 plano [1, 2] válida=True fecha=True | números 1–7: F=0.66 p=0.140 R=1.01 plano [2, 3] | números 1–12: F=0.69 p=0.001 R=5.89 plano [1, 2]
+  camada 13: dias: F=0.79 p=0.033 R=2.45 plano [1, 2] válida=True fecha=False | meses: F=0.88 p=0.001 R=1.08 plano [1, 2] válida=True fecha=True | números 1–7: F=0.65 p=0.140 R=3.67 plano [1, 2] | números 1–12: F=0.66 p=0.001 R=5.75 plano [1, 2]
+  camada 20: dias: F=0.76 p=0.020 R=2.55 plano [1, 2] válida=True fecha=False | meses: F=0.71 p=0.001 R=0.54 plano [1, 2] válida=True fecha=True | números 1–7: F=0.68 p=0.042 R=1.09 plano [2, 3] | números 1–12: F=0.62 p=0.001 R=2.07 plano [2, 4]
+
+pt: dias=False meses=True  en: dias=False meses=True  | apoio a H4: False

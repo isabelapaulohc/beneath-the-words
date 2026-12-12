@@ -1,0 +1,12 @@
+{"itens": {"conta": 420, "mundo": 479, "soma": 300}, "sabem_os_dois": {"conta": 324, "mundo": 245, "soma": 300}}
+conta, eco  : [6→6] d=-0.0027 [-0.0086, 0.0038] detector Qwen=0.60 transf=0.52 [0.4475, 0.5864] (99% sorteados 0.77)   [13→14] d=-0.0101 [-0.0169, -0.0039] detector Qwen=0.88 transf=0.97 [0.9444, 0.9907] (99% sorteados 0.90)   [20→22] d=+0.0069 [0.0012, 0.0127] detector Qwen=0.95 transf=0.68 [0.608, 0.7377] (99% sorteados 0.80)  → sem diferença
+conta, novo : [6→6] d=+0.0528 [0.0465, 0.0593] detector Qwen=0.89 transf=1.00 [1.0, 1.0] (99% sorteados 0.98)   [13→14] d=+0.0866 [0.0798, 0.0929] detector Qwen=1.00 transf=1.00 [1.0, 1.0] (99% sorteados 1.00)   [20→22] d=+0.0480 [0.0391, 0.0578] detector Qwen=1.00 transf=0.82 [0.7623, 0.8704] (99% sorteados 0.99)  → verdadeira encaixa melhor
+mundo, eco  : [6→6] d=+0.0002 [-0.0085, 0.0097] detector Qwen=0.48 transf=0.52 [0.4408, 0.6041] (99% sorteados 0.61)   [13→14] d=+0.0099 [0.0014, 0.0184] detector Qwen=0.73 transf=0.82 [0.7551, 0.8776] (99% sorteados 0.86)   [20→22] d=+0.0191 [0.0122, 0.0262] detector Qwen=0.60 transf=0.69 [0.6204, 0.7633] (99% sorteados 0.87)  → verdadeira encaixa melhor
+mundo, novo : [6→6] d=-0.0169 [-0.0297, -0.0041] detector Qwen=0.95 transf=1.00 [1.0, 1.0] (99% sorteados 0.99)   [13→14] d=+0.0241 [0.0135, 0.0338] detector Qwen=0.98 transf=0.98 [0.9592, 1.0] (99% sorteados 0.99)   [20→22] d=+0.0903 [0.0753, 0.1059] detector Qwen=0.93 transf=0.96 [0.9224, 0.9878] (99% sorteados 0.98)  → sem diferença
+soma        : [6→6] d=-0.0013 [-0.0087, 0.0062] detector Qwen=0.58 transf=0.50 [0.4267, 0.5767] (99% sorteados 0.57)   [13→14] d=-0.0021 [-0.0092, 0.0065] detector Qwen=0.56 transf=0.53 [0.4567, 0.6033] (99% sorteados 0.57)   [20→22] d=-0.0048 [-0.0174, 0.008] detector Qwen=0.55 transf=0.51 [0.4367, 0.5767] (99% sorteados 0.58)  → sem diferença
+
+H15 (por que a conta errada fica no lugar): os dois
+H15d (encaixe × detector na conta, eco): sem dissociação: nenhum dos dois vê   detector atravessa por camada: [False, True, False]
+H15s (a soma, 23 + 45 = 71): a soma errada fica no lugar (como o conhecimento prevê)
+exploratório, d(novo) − d(eco) por tipo: {"conta": [{"valor": 0.0555, "ic": [0.0499, 0.0614], "n": 324}, {"valor": 0.0967, "ic": [0.0897, 0.1031], "n": 324}, {"valor": 0.0411, "ic": [0.0336, 0.0484], "n": 324}], "mundo": [{"valor": -0.0171, "ic": [-0.0286, -0.0061], "n": 245}, {"valor": 0.0142, "ic": [0.0046, 0.0243], "n": 245}, {"valor": 0.0712, "ic": [0.0564, 0.0858], "n": 245}]}
+→ resultado-conta.json

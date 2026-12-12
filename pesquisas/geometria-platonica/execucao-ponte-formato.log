@@ -1,0 +1,36 @@
+Gemma  6 → Qwen  6: acerto giro=0.992 [0.982, 1.0]  linear=0.992 [0.98, 1.0]  R² giro=0.607 linear=0.648  g=0.94 [0.931, 0.9425]  embaralhado=0.008  → mesmo formato
+Gemma 13 → Qwen 14: acerto giro=0.984 [0.968, 0.996]  linear=0.990 [0.976, 1.0]  R² giro=0.600 linear=0.641  g=0.94 [0.9298, 0.9417]  embaralhado=0.002  → mesmo formato
+Gemma 20 → Qwen 22: acerto giro=0.978 [0.96, 0.992]  linear=0.982 [0.964, 0.996]  R² giro=0.542 linear=0.597  g=0.91 [0.9016, 0.9149]  embaralhado=0.006  → mesmo formato
+
+apoio a H8 (mesmo formato): True   apoio a H8' (formatos diferentes): False
+
+exploratório: giro por camada (profundidade relativa igual)
+   0→ 0: acerto giro=0.974 linear=0.992 R² giro=0.635 linear=0.705 g=0.90
+   1→ 1: acerto giro=0.986 linear=0.988 R² giro=0.538 linear=0.599 g=0.90
+   2→ 2: acerto giro=0.996 linear=0.992 R² giro=0.561 linear=0.618 g=0.91
+   3→ 3: acerto giro=0.990 linear=0.992 R² giro=0.620 linear=0.668 g=0.93
+   4→ 4: acerto giro=0.986 linear=0.984 R² giro=0.620 linear=0.667 g=0.93
+   5→ 5: acerto giro=0.992 linear=0.994 R² giro=0.628 linear=0.669 g=0.94
+   6→ 6: acerto giro=0.992 linear=0.992 R² giro=0.607 linear=0.648 g=0.94
+   7→ 8: acerto giro=0.990 linear=0.992 R² giro=0.611 linear=0.651 g=0.94
+   8→ 9: acerto giro=0.990 linear=0.994 R² giro=0.621 linear=0.659 g=0.94
+   9→10: acerto giro=0.992 linear=0.992 R² giro=0.616 linear=0.653 g=0.94
+  10→11: acerto giro=0.992 linear=0.996 R² giro=0.612 linear=0.650 g=0.94
+  11→12: acerto giro=0.986 linear=0.988 R² giro=0.605 linear=0.645 g=0.94
+  12→13: acerto giro=0.990 linear=0.990 R² giro=0.599 linear=0.646 g=0.93
+  13→14: acerto giro=0.984 linear=0.990 R² giro=0.600 linear=0.641 g=0.94
+  14→15: acerto giro=0.988 linear=0.988 R² giro=0.592 linear=0.637 g=0.93
+  15→16: acerto giro=0.986 linear=0.988 R² giro=0.603 linear=0.644 g=0.94
+  16→17: acerto giro=0.988 linear=0.988 R² giro=0.607 linear=0.657 g=0.92
+  17→18: acerto giro=0.986 linear=0.990 R² giro=0.618 linear=0.663 g=0.93
+  18→19: acerto giro=0.988 linear=0.988 R² giro=0.616 linear=0.663 g=0.93
+  19→20: acerto giro=0.980 linear=0.982 R² giro=0.522 linear=0.575 g=0.91
+  20→22: acerto giro=0.978 linear=0.982 R² giro=0.542 linear=0.597 g=0.91
+  21→23: acerto giro=0.982 linear=0.984 R² giro=0.581 linear=0.627 g=0.93
+  22→24: acerto giro=0.980 linear=0.984 R² giro=0.596 linear=0.613 g=0.97
+  23→25: acerto giro=0.986 linear=0.988 R² giro=0.628 linear=0.670 g=0.94
+  24→26: acerto giro=0.986 linear=0.986 R² giro=0.676 linear=0.713 g=0.95
+  25→27: acerto giro=0.980 linear=0.974 R² giro=0.655 linear=0.680 g=0.96
+  26→28: acerto giro=0.908 linear=0.970 R² giro=0.629 linear=0.774 g=0.81
+  RSA (sem ajuste): {'6->6': {'rho': 0.7934, 'nulo_99': 0.0066}, '13->14': {'rho': 0.7951, 'nulo_99': 0.0068}, '20->22': {'rho': 0.7656, 'nulo_99': 0.0069}}
+  outros K: {25: {'6->6': {'giro': 0.934, 'linear': 0.958, 'g': 0.9636, 'r2_giro': 0.7367, 'r2_linear': 0.7646}, '13->14': {'giro': 0.936, 'linear': 0.962, 'g': 0.9535, 'r2_giro': 0.7413, 'r2_linear': 0.7774}, '20->22': {'giro': 0.834, 'linear': 0.86, 'g': 0.9354, 'r2_giro': 0.6706, 'r2_linear': 0.717}}, 50: {'6->6': {'giro': 0.984, 'linear': 0.988, 'g': 0.951, 'r2_giro': 0.6652, 'r2_linear': 0.6994}, '13->14': {'giro': 0.986, 'linear': 0.984, 'g': 0.9433, 'r2_giro': 0.6681, 'r2_linear': 0.7083}, '20->22': {'giro': 0.952, 'linear': 0.962, 'g': 0.9293, 'r2_giro': 0.5976, 'r2_linear': 0.643}}, 200: {'6->6': {'giro': 1.0, 'linear': 0.998, 'g': 0.9238, 'r2_giro': 0.5697, 'r2_linear': 0.6167}, '13->14': {'giro': 0.998, 'linear': 0.996, 'g': 0.9534, 'r2_giro': 0.5698, 'r2_linear': 0.5976}, '20->22': {'giro': 0.99, 'linear': 0.99, 'g': 0.9557, 'r2_giro': 0.5388, 'r2_linear': 0.5638}}}
